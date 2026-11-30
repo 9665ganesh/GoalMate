@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+PyMuPDF
+python-docx
+pandas
+sqlalchemy
+passlib
+bcrypt
+pydantic
+reportlab

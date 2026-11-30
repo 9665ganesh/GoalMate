@@ -1,0 +1,794 @@
+project_id,skill_id,skill_name,skill_type,importance
+PRJ-C001-01,S001,Python,required,High
+PRJ-C001-01,S003,Pandas,required,Medium
+PRJ-C001-01,S336,Git,required,Low
+PRJ-C001-01,S389,Data Cleaning with Pandas,learned,High
+PRJ-C001-01,S390,Exploratory Data Analysis,learned,Medium
+PRJ-C001-01,S416,scikit-learn,learned,High
+PRJ-C001-01,S417,Linear and Logistic Regression,learned,High
+PRJ-C001-01,S426,Model Evaluation Metrics,learned,High
+PRJ-C001-01,S398,Streamlit,learned,High
+PRJ-C001-02,S001,Python,required,High
+PRJ-C001-02,S003,Pandas,required,High
+PRJ-C001-02,S002,NumPy,required,Medium
+PRJ-C001-02,S415,Machine Learning Fundamentals,required,Medium
+PRJ-C001-02,S433,Recommender Systems,learned,High
+PRJ-C001-02,S423,Feature Engineering,learned,Medium
+PRJ-C001-02,S426,Model Evaluation Metrics,learned,Medium
+PRJ-C001-02,S224,FastAPI,learned,High
+PRJ-C001-02,S356,Docker,learned,Medium
+PRJ-C001-02,S336,Git,learned,Low
+PRJ-C001-03,S001,Python,required,High
+PRJ-C001-03,S436,Deep Learning Fundamentals,required,Medium
+PRJ-C001-03,S224,FastAPI,required,Medium
+PRJ-C001-03,S356,Docker,required,Medium
+PRJ-C001-03,S482,CLIP,learned,High
+PRJ-C001-03,S488,Embeddings,learned,High
+PRJ-C001-03,S499,FAISS,learned,High
+PRJ-C001-03,S439,PyTorch,learned,Medium
+PRJ-C001-03,S469,Pillow,learned,Medium
+PRJ-C001-03,S507,Gradio,learned,Medium
+PRJ-C001-03,S426,Model Evaluation Metrics,learned,Medium
+PRJ-C002-01,S001,Python,required,High
+PRJ-C002-01,S003,Pandas,required,Medium
+PRJ-C002-01,S382,Jupyter,required,Low
+PRJ-C002-01,S390,Exploratory Data Analysis,learned,Medium
+PRJ-C002-01,S423,Feature Engineering,learned,High
+PRJ-C002-01,S417,Linear and Logistic Regression,learned,Medium
+PRJ-C002-01,S418,Decision Trees and Ensembles,learned,High
+PRJ-C002-01,S426,Model Evaluation Metrics,learned,High
+PRJ-C002-01,S425,Cross-Validation,learned,Medium
+PRJ-C002-02,S001,Python,required,High
+PRJ-C002-02,S003,Pandas,required,High
+PRJ-C002-02,S416,scikit-learn,required,Medium
+PRJ-C002-02,S426,Model Evaluation Metrics,required,Medium
+PRJ-C002-02,S431,Imbalanced-learn,learned,High
+PRJ-C002-02,S429,XGBoost,learned,High
+PRJ-C002-02,S427,Hyperparameter Tuning,learned,Medium
+PRJ-C002-02,S432,SHAP,learned,High
+PRJ-C002-02,S424,ML Pipelines,learned,Medium
+PRJ-C002-02,S425,Cross-Validation,learned,Medium
+PRJ-C002-03,S001,Python,required,High
+PRJ-C002-03,S416,scikit-learn,required,High
+PRJ-C002-03,S426,Model Evaluation Metrics,required,High
+PRJ-C002-03,S336,Git,required,Medium
+PRJ-C002-03,S424,ML Pipelines,learned,High
+PRJ-C002-03,S430,LightGBM,learned,High
+PRJ-C002-03,S428,Optuna,learned,High
+PRJ-C002-03,S427,Hyperparameter Tuning,learned,High
+PRJ-C002-03,S188,Pytest,learned,Medium
+PRJ-C002-03,S040,Python Packaging,learned,Medium
+PRJ-C002-03,S045,Typer,learned,Low
+PRJ-C003-01,S001,Python,required,Medium
+PRJ-C003-01,S003,Pandas,required,Medium
+PRJ-C003-01,S391,Probability and Statistics,required,Low
+PRJ-C003-01,S390,Exploratory Data Analysis,learned,High
+PRJ-C003-01,S394,Hypothesis Testing,learned,High
+PRJ-C003-01,S387,Statsmodels,learned,Medium
+PRJ-C003-01,S386,SciPy,learned,Medium
+PRJ-C003-01,S384,Seaborn,learned,Medium
+PRJ-C003-01,S417,Linear and Logistic Regression,learned,Medium
+PRJ-C003-02,S001,Python,required,Medium
+PRJ-C003-02,S391,Probability and Statistics,required,Medium
+PRJ-C003-02,S002,NumPy,required,Medium
+PRJ-C003-02,S395,A/B Testing,learned,High
+PRJ-C003-02,S394,Hypothesis Testing,learned,High
+PRJ-C003-02,S387,Statsmodels,learned,Medium
+PRJ-C003-02,S386,SciPy,learned,Medium
+PRJ-C003-02,S383,Matplotlib,learned,Medium
+PRJ-C003-02,S382,Jupyter,learned,Low
+PRJ-C003-03,S001,Python,required,High
+PRJ-C003-03,S003,Pandas,required,High
+PRJ-C003-03,S416,scikit-learn,required,High
+PRJ-C003-03,S394,Hypothesis Testing,required,Medium
+PRJ-C003-03,S390,Exploratory Data Analysis,learned,High
+PRJ-C003-03,S423,Feature Engineering,learned,High
+PRJ-C003-03,S429,XGBoost,learned,Medium
+PRJ-C003-03,S426,Model Evaluation Metrics,learned,High
+PRJ-C003-03,S432,SHAP,learned,Medium
+PRJ-C003-03,S425,Cross-Validation,learned,Medium
+PRJ-C003-03,S346,Technical Writing,learned,Medium
+PRJ-C004-01,S004,SQL,required,Low
+PRJ-C004-01,S322,SQL Joins,learned,High
+PRJ-C004-01,S323,SQL Window Functions,learned,Medium
+PRJ-C004-01,S311,SQLite,learned,Medium
+PRJ-C004-01,S399,Excel,learned,Medium
+PRJ-C004-01,S390,Exploratory Data Analysis,learned,Low
+PRJ-C004-02,S399,Excel,required,Medium
+PRJ-C004-02,S004,SQL,required,Medium
+PRJ-C004-02,S003,Pandas,required,Medium
+PRJ-C004-02,S389,Data Cleaning with Pandas,learned,High
+PRJ-C004-02,S402,Power BI,learned,High
+PRJ-C004-02,S403,DAX,learned,Medium
+PRJ-C004-02,S401,Tableau,learned,Low
+PRJ-C004-02,S390,Exploratory Data Analysis,learned,Medium
+PRJ-C004-02,S322,SQL Joins,learned,Low
+PRJ-C004-03,S004,SQL,required,High
+PRJ-C004-03,S322,SQL Joins,required,High
+PRJ-C004-03,S399,Excel,required,Medium
+PRJ-C004-03,S390,Exploratory Data Analysis,required,Medium
+PRJ-C004-03,S323,SQL Window Functions,learned,High
+PRJ-C004-03,S309,PostgreSQL,learned,Medium
+PRJ-C004-03,S327,SQL Views,learned,Medium
+PRJ-C004-03,S389,Data Cleaning with Pandas,learned,Medium
+PRJ-C004-03,S404,Looker Studio,learned,Medium
+PRJ-C004-03,S346,Technical Writing,learned,Medium
+PRJ-C005-01,S001,Python,required,Medium
+PRJ-C005-01,S004,SQL,required,Medium
+PRJ-C005-01,S293,HTTP and REST,required,Low
+PRJ-C005-01,S224,FastAPI,learned,High
+PRJ-C005-01,S309,PostgreSQL,learned,Medium
+PRJ-C005-01,S225,SQLAlchemy,learned,High
+PRJ-C005-01,S048,Pydantic,learned,Medium
+PRJ-C005-01,S188,Pytest,learned,Medium
+PRJ-C005-01,S336,Git,learned,Low
+PRJ-C005-02,S001,Python,required,High
+PRJ-C005-02,S004,SQL,required,Medium
+PRJ-C005-02,S293,HTTP and REST,required,Medium
+PRJ-C005-02,S336,Git,required,Medium
+PRJ-C005-02,S220,Django,learned,High
+PRJ-C005-02,S222,Django REST Framework,learned,High
+PRJ-C005-02,S221,Django ORM,learned,High
+PRJ-C005-02,S325,SQL Transactions and ACID,learned,Medium
+PRJ-C005-02,S228,Celery,learned,Medium
+PRJ-C005-02,S302,JWT,learned,Medium
+PRJ-C005-02,S197,Postman,learned,Low
+PRJ-C005-03,S324,SQL Indexing,required,Medium
+PRJ-C005-03,S356,Docker,required,Medium
+PRJ-C005-03,S294,REST API Design,required,Medium
+PRJ-C005-03,S309,PostgreSQL,required,Medium
+PRJ-C005-03,S317,Redis,learned,High
+PRJ-C005-03,S366,Nginx,learned,High
+PRJ-C005-03,S368,Prometheus,learned,High
+PRJ-C005-03,S369,Grafana,learned,Medium
+PRJ-C005-03,S357,Docker Compose,learned,High
+PRJ-C005-03,S326,SQL Query Optimization,learned,Medium
+PRJ-C005-03,S300,HTTP Caching,learned,Medium
+PRJ-C006-01,S006,JavaScript,required,Medium
+PRJ-C006-01,S124,HTML,required,Medium
+PRJ-C006-01,S125,CSS,required,Medium
+PRJ-C006-01,S142,React,required,Low
+PRJ-C006-01,S149,Next.js,learned,High
+PRJ-C006-01,S218,Prisma,learned,High
+PRJ-C006-01,S309,PostgreSQL,learned,Medium
+PRJ-C006-01,S156,Tailwind CSS,learned,Medium
+PRJ-C006-01,S301,Cookies and Sessions,learned,Medium
+PRJ-C006-01,S380,Vercel,learned,Low
+PRJ-C006-02,S142,React,required,Medium
+PRJ-C006-02,S006,JavaScript,required,Medium
+PRJ-C006-02,S004,SQL,required,Medium
+PRJ-C006-02,S336,Git,required,Medium
+PRJ-C006-02,S320,Supabase,learned,High
+PRJ-C006-02,S150,Next.js App Router,learned,High
+PRJ-C006-02,S309,PostgreSQL,learned,Medium
+PRJ-C006-02,S186,Playwright,learned,Medium
+PRJ-C006-02,S170,Zod,learned,Medium
+PRJ-C006-02,S156,Tailwind CSS,learned,Medium
+PRJ-C006-03,S142,React,required,High
+PRJ-C006-03,S004,SQL,required,Medium
+PRJ-C006-03,S149,Next.js,required,Medium
+PRJ-C006-03,S180,Stripe Payments,learned,High
+PRJ-C006-03,S308,Webhooks,learned,High
+PRJ-C006-03,S007,TypeScript,learned,Medium
+PRJ-C006-03,S218,Prisma,learned,Medium
+PRJ-C006-03,S349,OWASP Top 10,learned,Medium
+PRJ-C006-03,S340,System Design,learned,Medium
+PRJ-C006-03,S170,Zod,learned,Medium
+PRJ-C007-01,S001,Python,required,Medium
+PRJ-C007-01,S003,Pandas,required,Low
+PRJ-C007-01,S456,NLP Fundamentals,learned,High
+PRJ-C007-01,S457,Text Classification,learned,High
+PRJ-C007-01,S450,NLTK,learned,Medium
+PRJ-C007-01,S416,scikit-learn,learned,Medium
+PRJ-C007-01,S426,Model Evaluation Metrics,learned,Medium
+PRJ-C007-02,S001,Python,required,High
+PRJ-C007-02,S457,Text Classification,required,Medium
+PRJ-C007-02,S456,NLP Fundamentals,required,Medium
+PRJ-C007-02,S453,Hugging Face Transformers,learned,High
+PRJ-C007-02,S454,Hugging Face Datasets,learned,High
+PRJ-C007-02,S455,Hugging Face Tokenizers,learned,Medium
+PRJ-C007-02,S439,PyTorch,learned,Medium
+PRJ-C007-02,S426,Model Evaluation Metrics,learned,Medium
+PRJ-C007-03,S001,Python,required,High
+PRJ-C007-03,S439,PyTorch,required,Medium
+PRJ-C007-03,S453,Hugging Face Transformers,required,Medium
+PRJ-C007-03,S426,Model Evaluation Metrics,required,Medium
+PRJ-C007-03,S460,Text Summarization,learned,High
+PRJ-C007-03,S454,Hugging Face Datasets,learned,Medium
+PRJ-C007-03,S455,Hugging Face Tokenizers,learned,Medium
+PRJ-C007-03,S495,LLM Fine-Tuning with PEFT,learned,Medium
+PRJ-C007-03,S224,FastAPI,learned,Medium
+PRJ-C007-03,S356,Docker,learned,Low
+PRJ-C008-01,S001,Python,required,Medium
+PRJ-C008-01,S002,NumPy,required,Medium
+PRJ-C008-01,S473,Image Classification,learned,High
+PRJ-C008-01,S436,Deep Learning Fundamentals,learned,High
+PRJ-C008-01,S439,PyTorch,learned,Medium
+PRJ-C008-01,S438,Keras,learned,Medium
+PRJ-C008-01,S426,Model Evaluation Metrics,learned,Medium
+PRJ-C008-02,S001,Python,required,High
+PRJ-C008-02,S473,Image Classification,required,Medium
+PRJ-C008-02,S472,Ultralytics YOLO,learned,High
+PRJ-C008-02,S471,Albumentations,learned,Medium
+PRJ-C008-02,S468,OpenCV,learned,Medium
+PRJ-C008-02,S467,Computer Vision Fundamentals,learned,Medium
+PRJ-C008-02,S426,Model Evaluation Metrics,learned,Medium
+PRJ-C008-03,S001,Python,required,High
+PRJ-C008-03,S467,Computer Vision Fundamentals,required,Medium
+PRJ-C008-03,S478,Tesseract OCR,learned,High
+PRJ-C008-03,S479,EasyOCR,learned,Medium
+PRJ-C008-03,S469,Pillow,learned,Medium
+PRJ-C008-03,S468,OpenCV,learned,High
+PRJ-C008-03,S034,Python Regular Expressions,learned,Medium
+PRJ-C008-03,S224,FastAPI,learned,Medium
+PRJ-C009-01,S001,Python,required,Medium
+PRJ-C009-01,S483,Large Language Models,learned,Medium
+PRJ-C009-01,S484,Prompt Engineering,learned,High
+PRJ-C009-01,S486,OpenAI API,learned,Medium
+PRJ-C009-01,S485,Anthropic API,learned,Medium
+PRJ-C009-01,S507,Gradio,learned,High
+PRJ-C009-01,S508,Responsible AI,learned,Low
+PRJ-C009-02,S001,Python,required,High
+PRJ-C009-02,S483,Large Language Models,required,Medium
+PRJ-C009-02,S494,Retrieval-Augmented Generation,learned,High
+PRJ-C009-02,S491,LangChain,learned,High
+PRJ-C009-02,S500,Chroma,learned,High
+PRJ-C009-02,S488,Embeddings,learned,High
+PRJ-C009-02,S484,Prompt Engineering,learned,Medium
+PRJ-C009-02,S507,Gradio,learned,Medium
+PRJ-C009-03,S001,Python,required,High
+PRJ-C009-03,S483,Large Language Models,required,High
+PRJ-C009-03,S494,Retrieval-Augmented Generation,required,Medium
+PRJ-C009-03,S224,FastAPI,required,Medium
+PRJ-C009-03,S492,LangGraph,learned,High
+PRJ-C009-03,S489,Tool Use and Function Calling,learned,High
+PRJ-C009-03,S497,LangSmith,learned,High
+PRJ-C009-03,S048,Pydantic,learned,Medium
+PRJ-C009-03,S508,Responsible AI,learned,Medium
+PRJ-C009-03,S484,Prompt Engineering,learned,Medium
+PRJ-C010-01,S001,Python,required,Medium
+PRJ-C010-01,S416,scikit-learn,required,Medium
+PRJ-C010-01,S336,Git,required,Medium
+PRJ-C010-01,S510,MLflow,learned,High
+PRJ-C010-01,S512,DVC,learned,High
+PRJ-C010-01,S337,GitHub,learned,Low
+PRJ-C010-01,S424,ML Pipelines,learned,Medium
+PRJ-C010-02,S001,Python,required,High
+PRJ-C010-02,S416,scikit-learn,required,Medium
+PRJ-C010-02,S336,Git,required,Medium
+PRJ-C010-02,S514,BentoML,learned,Medium
+PRJ-C010-02,S356,Docker,learned,High
+PRJ-C010-02,S362,GitHub Actions,learned,High
+PRJ-C010-02,S188,Pytest,learned,Medium
+PRJ-C010-02,S357,Docker Compose,learned,Medium
+PRJ-C010-02,S424,ML Pipelines,learned,Medium
+PRJ-C010-03,S001,Python,required,High
+PRJ-C010-03,S356,Docker,required,High
+PRJ-C010-03,S224,FastAPI,required,Medium
+PRJ-C010-03,S517,Evidently AI,learned,High
+PRJ-C010-03,S368,Prometheus,learned,High
+PRJ-C010-03,S369,Grafana,learned,High
+PRJ-C010-03,S510,MLflow,learned,High
+PRJ-C010-03,S357,Docker Compose,learned,Medium
+PRJ-C010-03,S362,GitHub Actions,learned,Medium
+PRJ-C011-01,S001,Python,required,Medium
+PRJ-C011-01,S311,SQLite,learned,Medium
+PRJ-C011-01,S188,Pytest,learned,High
+PRJ-C011-01,S024,Python Modules and Packages,learned,Medium
+PRJ-C011-01,S025,Python File I/O,learned,Low
+PRJ-C011-01,S336,Git,learned,Medium
+PRJ-C011-01,S045,Typer,learned,Medium
+PRJ-C011-02,S001,Python,required,High
+PRJ-C011-02,S022,Python OOP,required,High
+PRJ-C011-02,S336,Git,required,Medium
+PRJ-C011-02,S338,Data Structures and Algorithms,required,Medium
+PRJ-C011-02,S339,Design Patterns,learned,High
+PRJ-C011-02,S188,Pytest,learned,Medium
+PRJ-C011-02,S345,Code Review,learned,Medium
+PRJ-C011-02,S346,Technical Writing,learned,Medium
+PRJ-C011-03,S001,Python,required,High
+PRJ-C011-03,S338,Data Structures and Algorithms,required,High
+PRJ-C011-03,S343,Computer Networks,learned,Medium
+PRJ-C011-03,S342,Operating Systems,learned,Medium
+PRJ-C011-03,S340,System Design,learned,High
+PRJ-C011-03,S031,Python asyncio,learned,High
+PRJ-C011-03,S035,Python Profiling,learned,Medium
+PRJ-C011-03,S346,Technical Writing,learned,Medium
+PRJ-C011-03,S348,Linux,learned,Medium
+PRJ-C012-01,S336,Git,required,Low
+PRJ-C012-01,S124,HTML,learned,High
+PRJ-C012-01,S125,CSS,learned,High
+PRJ-C012-01,S126,CSS Flexbox,learned,High
+PRJ-C012-01,S127,CSS Grid,learned,High
+PRJ-C012-01,S129,Responsive Web Design,learned,High
+PRJ-C012-01,S130,Web Accessibility,learned,Medium
+PRJ-C012-01,S174,Lighthouse,learned,Medium
+PRJ-C012-01,S381,Netlify,learned,Low
+PRJ-C012-02,S006,JavaScript,required,High
+PRJ-C012-02,S132,ES6+ Features,required,Medium
+PRJ-C012-02,S142,React,required,Medium
+PRJ-C012-02,S134,Fetch API,required,Medium
+PRJ-C012-02,S143,React Hooks,learned,High
+PRJ-C012-02,S148,TanStack Query,learned,High
+PRJ-C012-02,S145,React Router,learned,Medium
+PRJ-C012-02,S133,Asynchronous JavaScript,learned,Medium
+PRJ-C012-02,S184,React Testing Library,learned,Medium
+PRJ-C012-02,S160,Vite,learned,Low
+PRJ-C012-03,S142,React,required,High
+PRJ-C012-03,S125,CSS,required,High
+PRJ-C012-03,S166,Storybook,learned,High
+PRJ-C012-03,S007,TypeScript,learned,Medium
+PRJ-C012-03,S183,Vitest,learned,Medium
+PRJ-C012-03,S184,React Testing Library,learned,Medium
+PRJ-C012-03,S130,Web Accessibility,learned,High
+PRJ-C012-03,S156,Tailwind CSS,learned,Medium
+PRJ-C012-03,S160,Vite,learned,Medium
+PRJ-C012-03,S172,Web Performance Optimization,learned,Medium
+PRJ-C013-01,S014,Kotlin,required,Low
+PRJ-C013-01,S522,Android Development,learned,High
+PRJ-C013-01,S523,Android Studio,learned,Medium
+PRJ-C013-01,S526,Android Room,learned,High
+PRJ-C013-01,S525,Android Architecture Components,learned,Medium
+PRJ-C013-01,S532,Material Design,learned,Medium
+PRJ-C013-02,S014,Kotlin,required,Medium
+PRJ-C013-02,S522,Android Development,required,Medium
+PRJ-C013-02,S526,Android Room,required,Medium
+PRJ-C013-02,S524,Jetpack Compose,learned,High
+PRJ-C013-02,S527,Jetpack Navigation,learned,Medium
+PRJ-C013-02,S528,Hilt,learned,High
+PRJ-C013-02,S529,WorkManager,learned,High
+PRJ-C013-02,S525,Android Architecture Components,learned,Medium
+PRJ-C013-02,S120,Kotlin Coroutines,learned,Medium
+PRJ-C013-03,S524,Jetpack Compose,required,Medium
+PRJ-C013-03,S526,Android Room,required,Medium
+PRJ-C013-03,S120,Kotlin Coroutines,required,Medium
+PRJ-C013-03,S528,Hilt,required,Medium
+PRJ-C013-03,S530,Retrofit,learned,High
+PRJ-C013-03,S531,OkHttp,learned,Medium
+PRJ-C013-03,S525,Android Architecture Components,learned,Medium
+PRJ-C013-03,S529,WorkManager,learned,Medium
+PRJ-C013-03,S527,Jetpack Navigation,learned,Low
+PRJ-C013-03,S533,Google Play Console,learned,Low
+PRJ-C014-01,S015,Swift,required,Low
+PRJ-C014-01,S536,SwiftUI,learned,High
+PRJ-C014-01,S535,Xcode,learned,Medium
+PRJ-C014-01,S541,Apple Human Interface Guidelines,learned,Medium
+PRJ-C014-01,S123,Swift Package Manager,learned,Low
+PRJ-C014-02,S015,Swift,required,Medium
+PRJ-C014-02,S536,SwiftUI,required,Medium
+PRJ-C014-02,S535,Xcode,required,Medium
+PRJ-C014-02,S540,SwiftData,learned,High
+PRJ-C014-02,S541,Apple Human Interface Guidelines,learned,Medium
+PRJ-C014-02,S538,Combine,learned,Low
+PRJ-C014-03,S536,SwiftUI,required,High
+PRJ-C014-03,S535,Xcode,required,High
+PRJ-C014-03,S122,Swift Concurrency,learned,High
+PRJ-C014-03,S539,Core Data,learned,High
+PRJ-C014-03,S543,TestFlight,learned,Medium
+PRJ-C014-03,S542,App Store Connect,learned,Medium
+PRJ-C014-03,S123,Swift Package Manager,learned,Medium
+PRJ-C015-01,S336,Git,required,Low
+PRJ-C015-01,S544,Flutter,learned,High
+PRJ-C015-01,S016,Dart,learned,Medium
+PRJ-C015-01,S532,Material Design,learned,Medium
+PRJ-C015-01,S311,SQLite,learned,Medium
+PRJ-C015-02,S544,Flutter,required,Medium
+PRJ-C015-02,S016,Dart,required,Medium
+PRJ-C015-02,S336,Git,required,Medium
+PRJ-C015-02,S545,Riverpod,learned,High
+PRJ-C015-02,S305,Firebase Authentication,learned,High
+PRJ-C015-02,S321,Firebase,learned,High
+PRJ-C015-02,S532,Material Design,learned,Medium
+PRJ-C015-03,S006,JavaScript,required,High
+PRJ-C015-03,S142,React,required,High
+PRJ-C015-03,S007,TypeScript,required,Medium
+PRJ-C015-03,S294,REST API Design,required,Medium
+PRJ-C015-03,S547,React Native,learned,High
+PRJ-C015-03,S548,Expo,learned,High
+PRJ-C015-03,S534,Firebase Cloud Messaging,learned,Medium
+PRJ-C015-03,S550,Fastlane,learned,Low
+PRJ-C015-03,S305,Firebase Authentication,learned,Medium
+PRJ-C015-03,S148,TanStack Query,learned,Medium
+PRJ-C016-01,S005,Java,required,Low
+PRJ-C016-01,S049,Java OOP,learned,High
+PRJ-C016-01,S050,Java Collections,learned,High
+PRJ-C016-01,S053,Java Exception Handling,learned,Medium
+PRJ-C016-01,S058,JDBC,learned,High
+PRJ-C016-01,S190,JUnit,learned,Medium
+PRJ-C016-01,S244,Maven,learned,Low
+PRJ-C016-02,S049,Java OOP,required,High
+PRJ-C016-02,S004,SQL,required,Medium
+PRJ-C016-02,S293,HTTP and REST,required,Medium
+PRJ-C016-02,S244,Maven,required,Medium
+PRJ-C016-02,S232,Spring Boot,learned,High
+PRJ-C016-02,S233,Spring Data JPA,learned,High
+PRJ-C016-02,S237,Hibernate,learned,Medium
+PRJ-C016-02,S234,Spring Security,learned,High
+PRJ-C016-02,S246,Flyway,learned,Medium
+PRJ-C016-02,S192,Testcontainers,learned,Medium
+PRJ-C016-02,S243,springdoc OpenAPI,learned,Low
+PRJ-C016-02,S190,JUnit,learned,Medium
+PRJ-C016-03,S232,Spring Boot,required,High
+PRJ-C016-03,S233,Spring Data JPA,required,Medium
+PRJ-C016-03,S356,Docker,required,Medium
+PRJ-C016-03,S294,REST API Design,required,Medium
+PRJ-C016-03,S341,Microservices Architecture,learned,High
+PRJ-C016-03,S235,Spring Cloud,learned,High
+PRJ-C016-03,S242,Resilience4j,learned,High
+PRJ-C016-03,S357,Docker Compose,learned,Medium
+PRJ-C016-03,S340,System Design,learned,Medium
+PRJ-C016-03,S244,Maven,learned,Low
+PRJ-C017-01,S001,Python,required,Medium
+PRJ-C017-01,S025,Python File I/O,learned,High
+PRJ-C017-01,S027,Python Standard Library,learned,Medium
+PRJ-C017-01,S045,Typer,learned,High
+PRJ-C017-01,S033,Python Logging,learned,Medium
+PRJ-C017-01,S188,Pytest,learned,Medium
+PRJ-C017-01,S036,Python Virtual Environments,learned,Low
+PRJ-C017-02,S001,Python,required,High
+PRJ-C017-02,S025,Python File I/O,required,Medium
+PRJ-C017-02,S004,SQL,required,Low
+PRJ-C017-02,S026,Python Exception Handling,required,Medium
+PRJ-C017-02,S041,Requests,learned,High
+PRJ-C017-02,S043,Beautiful Soup,learned,High
+PRJ-C017-02,S311,SQLite,learned,Medium
+PRJ-C017-02,S034,Python Regular Expressions,learned,Medium
+PRJ-C017-02,S033,Python Logging,learned,Medium
+PRJ-C017-02,S383,Matplotlib,learned,Low
+PRJ-C017-03,S001,Python,required,High
+PRJ-C017-03,S022,Python OOP,required,Medium
+PRJ-C017-03,S026,Python Exception Handling,required,Medium
+PRJ-C017-03,S041,Requests,required,Medium
+PRJ-C017-03,S031,Python asyncio,learned,High
+PRJ-C017-03,S042,httpx,learned,High
+PRJ-C017-03,S048,Pydantic,learned,High
+PRJ-C017-03,S029,Python Type Hints,learned,Medium
+PRJ-C017-03,S047,mypy,learned,Medium
+PRJ-C017-03,S046,Ruff,learned,Medium
+PRJ-C017-03,S040,Python Packaging,learned,Medium
+PRJ-C017-03,S188,Pytest,learned,Medium
+PRJ-C018-01,S010,C#,required,Low
+PRJ-C018-01,S061,LINQ,learned,High
+PRJ-C018-01,S259,Entity Framework Core,learned,High
+PRJ-C018-01,S249,.NET,learned,Medium
+PRJ-C018-01,S193,xUnit,learned,Medium
+PRJ-C018-01,S264,NuGet,learned,Low
+PRJ-C018-01,S265,Visual Studio,learned,Low
+PRJ-C018-02,S010,C#,required,Medium
+PRJ-C018-02,S259,Entity Framework Core,required,Medium
+PRJ-C018-02,S293,HTTP and REST,required,Medium
+PRJ-C018-02,S004,SQL,required,Medium
+PRJ-C018-02,S251,ASP.NET Core Web API,learned,High
+PRJ-C018-02,S256,ASP.NET Core Identity,learned,High
+PRJ-C018-02,S302,JWT,learned,Medium
+PRJ-C018-02,S268,FluentValidation,learned,Medium
+PRJ-C018-02,S261,.NET Dependency Injection,learned,Medium
+PRJ-C018-02,S296,Swagger,learned,Low
+PRJ-C018-03,S250,ASP.NET Core,required,Medium
+PRJ-C018-03,S259,Entity Framework Core,required,Medium
+PRJ-C018-03,S062,C# async and await,required,Medium
+PRJ-C018-03,S261,.NET Dependency Injection,required,Medium
+PRJ-C018-03,S255,Blazor,learned,High
+PRJ-C018-03,S257,SignalR,learned,High
+PRJ-C018-03,S267,Serilog,learned,Medium
+PRJ-C018-03,S193,xUnit,learned,Medium
+PRJ-C018-03,S377,Microsoft Azure,learned,Low
+PRJ-C019-01,S013,PHP,required,Low
+PRJ-C019-01,S124,HTML,required,Medium
+PRJ-C019-01,S004,SQL,required,Low
+PRJ-C019-01,S111,PHP PDO,learned,High
+PRJ-C019-01,S112,PHP Sessions and Cookies,learned,Medium
+PRJ-C019-01,S113,PHP Security,learned,High
+PRJ-C019-01,S310,MySQL,learned,Medium
+PRJ-C019-01,S115,Composer,learned,Low
+PRJ-C019-02,S110,PHP OOP,required,Medium
+PRJ-C019-02,S310,MySQL,required,Medium
+PRJ-C019-02,S115,Composer,required,Medium
+PRJ-C019-02,S124,HTML,required,Medium
+PRJ-C019-02,S271,Laravel,learned,High
+PRJ-C019-02,S272,Laravel Eloquent,learned,High
+PRJ-C019-02,S273,Laravel Blade,learned,Medium
+PRJ-C019-02,S275,Laravel Sanctum,learned,Medium
+PRJ-C019-02,S274,Laravel Artisan,learned,Medium
+PRJ-C019-02,S196,Laravel Testing,learned,Medium
+PRJ-C019-03,S271,Laravel,required,High
+PRJ-C019-03,S272,Laravel Eloquent,required,High
+PRJ-C019-03,S310,MySQL,required,Medium
+PRJ-C019-03,S275,Laravel Sanctum,required,Medium
+PRJ-C019-03,S276,Laravel Queues,learned,High
+PRJ-C019-03,S119,Pest,learned,High
+PRJ-C019-03,S117,PHPStan,learned,Medium
+PRJ-C019-03,S118,PHPUnit,learned,Medium
+PRJ-C019-03,S326,SQL Query Optimization,learned,Medium
+PRJ-C019-03,S114,PSR Standards,learned,Medium
+PRJ-C019-03,S317,Redis,learned,Low
+PRJ-C020-01,S336,Git,required,Low
+PRJ-C020-01,S063,Go Tour and Basics,learned,Medium
+PRJ-C020-01,S070,Go Concurrency Patterns,learned,High
+PRJ-C020-01,S068,Go net/http,learned,High
+PRJ-C020-01,S071,Go Testing,learned,Medium
+PRJ-C020-01,S288,Cobra,learned,Medium
+PRJ-C020-01,S065,Go Modules,learned,Medium
+PRJ-C020-02,S063,Go Tour and Basics,required,High
+PRJ-C020-02,S004,SQL,required,Medium
+PRJ-C020-02,S293,HTTP and REST,required,Medium
+PRJ-C020-02,S282,Gin,learned,High
+PRJ-C020-02,S286,GORM,learned,High
+PRJ-C020-02,S069,Go context Package,learned,Medium
+PRJ-C020-02,S290,Zap Logger,learned,Medium
+PRJ-C020-02,S356,Docker,learned,Medium
+PRJ-C020-02,S289,golangci-lint,learned,Low
+PRJ-C020-02,S309,PostgreSQL,learned,Medium
+PRJ-C020-03,S063,Go Tour and Basics,required,High
+PRJ-C020-03,S068,Go net/http,required,High
+PRJ-C020-03,S065,Go Modules,required,Medium
+PRJ-C020-03,S070,Go Concurrency Patterns,learned,High
+PRJ-C020-03,S072,Go Profiling with pprof,learned,High
+PRJ-C020-03,S067,Go Standard Library,learned,Medium
+PRJ-C020-03,S368,Prometheus,learned,Medium
+PRJ-C020-03,S343,Computer Networks,learned,Medium
+PRJ-C020-03,S071,Go Testing,learned,Medium
+PRJ-C021-01,S336,Git,required,Low
+PRJ-C021-01,S073,Rust Ownership and Borrowing,learned,High
+PRJ-C021-01,S074,Rust Error Handling,learned,High
+PRJ-C021-01,S085,Clap,learned,Medium
+PRJ-C021-01,S084,Serde,learned,Medium
+PRJ-C021-01,S081,Cargo,learned,Medium
+PRJ-C021-01,S077,Rust Testing,learned,Medium
+PRJ-C021-02,S073,Rust Ownership and Borrowing,required,High
+PRJ-C021-02,S074,Rust Error Handling,required,Medium
+PRJ-C021-02,S075,Rust Generics and Traits,required,Medium
+PRJ-C021-02,S004,SQL,required,Medium
+PRJ-C021-02,S087,Axum,learned,High
+PRJ-C021-02,S083,Tokio,learned,High
+PRJ-C021-02,S089,SQLx,learned,High
+PRJ-C021-02,S079,Async Rust,learned,High
+PRJ-C021-02,S084,Serde,learned,Medium
+PRJ-C021-02,S077,Rust Testing,learned,Medium
+PRJ-C021-03,S079,Async Rust,required,High
+PRJ-C021-03,S083,Tokio,required,Medium
+PRJ-C021-03,S075,Rust Generics and Traits,required,Medium
+PRJ-C021-03,S074,Rust Error Handling,required,Medium
+PRJ-C021-03,S086,Rayon,learned,High
+PRJ-C021-03,S076,Rust Lifetimes,learned,Medium
+PRJ-C021-03,S077,Rust Testing,learned,Medium
+PRJ-C021-03,S082,Clippy,learned,Medium
+PRJ-C021-03,S081,Cargo,learned,Medium
+PRJ-C022-01,S009,C++,required,Low
+PRJ-C022-01,S095,C++ STL Containers,learned,High
+PRJ-C022-01,S096,C++ STL Algorithms,learned,Medium
+PRJ-C022-01,S098,C++ Memory Management and Smart Pointers,learned,High
+PRJ-C022-01,S101,CMake,learned,Medium
+PRJ-C022-01,S107,Google Test,learned,Medium
+PRJ-C022-02,S095,C++ STL Containers,required,High
+PRJ-C022-02,S338,Data Structures and Algorithms,required,Medium
+PRJ-C022-02,S098,C++ Memory Management and Smart Pointers,required,Medium
+PRJ-C022-02,S097,C++ Templates,learned,Medium
+PRJ-C022-02,S096,C++ STL Algorithms,learned,High
+PRJ-C022-02,S107,Google Test,learned,High
+PRJ-C022-02,S101,CMake,learned,Medium
+PRJ-C022-02,S108,Valgrind,learned,Medium
+PRJ-C022-02,S100,C++ Core Guidelines,learned,Medium
+PRJ-C022-03,S095,C++ STL Containers,required,High
+PRJ-C022-03,S098,C++ Memory Management and Smart Pointers,required,High
+PRJ-C022-03,S101,CMake,required,Medium
+PRJ-C022-03,S099,C++ Multithreading,learned,High
+PRJ-C022-03,S109,GDB,learned,High
+PRJ-C022-03,S108,Valgrind,learned,High
+PRJ-C022-03,S100,C++ Core Guidelines,learned,Medium
+PRJ-C022-03,S107,Google Test,learned,Medium
+PRJ-C023-01,S006,JavaScript,required,Medium
+PRJ-C023-01,S293,HTTP and REST,required,Low
+PRJ-C023-01,S198,Node.js,learned,High
+PRJ-C023-01,S203,Express.js,learned,High
+PRJ-C023-01,S133,Asynchronous JavaScript,learned,Medium
+PRJ-C023-01,S199,Node.js Event Loop,learned,Medium
+PRJ-C023-01,S182,Jest,learned,Medium
+PRJ-C023-01,S197,Postman,learned,Low
+PRJ-C023-02,S198,Node.js,required,High
+PRJ-C023-02,S203,Express.js,required,Medium
+PRJ-C023-02,S133,Asynchronous JavaScript,required,Medium
+PRJ-C023-02,S314,MongoDB,required,Low
+PRJ-C023-02,S210,Socket.IO,learned,High
+PRJ-C023-02,S302,JWT,learned,High
+PRJ-C023-02,S317,Redis,learned,Medium
+PRJ-C023-02,S204,Express Middleware,learned,Medium
+PRJ-C023-02,S219,Mongoose,learned,Medium
+PRJ-C023-02,S138,WebSockets,learned,Medium
+PRJ-C023-03,S198,Node.js,required,High
+PRJ-C023-03,S007,TypeScript,required,Medium
+PRJ-C023-03,S317,Redis,required,Medium
+PRJ-C023-03,S356,Docker,required,Medium
+PRJ-C023-03,S213,BullMQ,learned,High
+PRJ-C023-03,S205,NestJS,learned,Medium
+PRJ-C023-03,S200,Node.js Streams,learned,Medium
+PRJ-C023-03,S202,Node.js Cluster and Worker Threads,learned,Medium
+PRJ-C023-03,S357,Docker Compose,learned,Medium
+PRJ-C023-03,S218,Prisma,learned,Medium
+PRJ-C023-03,S368,Prometheus,learned,Low
+PRJ-C024-01,S006,JavaScript,required,Medium
+PRJ-C024-01,S124,HTML,required,Medium
+PRJ-C024-01,S125,CSS,required,Medium
+PRJ-C024-01,S314,MongoDB,learned,High
+PRJ-C024-01,S219,Mongoose,learned,High
+PRJ-C024-01,S203,Express.js,learned,High
+PRJ-C024-01,S142,React,learned,Medium
+PRJ-C024-01,S134,Fetch API,learned,Medium
+PRJ-C024-01,S198,Node.js,learned,Medium
+PRJ-C024-02,S142,React,required,Medium
+PRJ-C024-02,S203,Express.js,required,Medium
+PRJ-C024-02,S314,MongoDB,required,Medium
+PRJ-C024-02,S219,Mongoose,required,Medium
+PRJ-C024-02,S302,JWT,learned,High
+PRJ-C024-02,S146,Redux Toolkit,learned,Medium
+PRJ-C024-02,S204,Express Middleware,learned,High
+PRJ-C024-02,S145,React Router,learned,Medium
+PRJ-C024-02,S212,Helmet,learned,Medium
+PRJ-C024-02,S315,MongoDB Aggregation Pipeline,learned,Low
+PRJ-C024-03,S142,React,required,High
+PRJ-C024-03,S203,Express.js,required,High
+PRJ-C024-03,S314,MongoDB,required,High
+PRJ-C024-03,S302,JWT,required,Medium
+PRJ-C024-03,S180,Stripe Payments,learned,High
+PRJ-C024-03,S308,Webhooks,learned,Medium
+PRJ-C024-03,S146,Redux Toolkit,learned,Medium
+PRJ-C024-03,S185,Cypress,learned,Medium
+PRJ-C024-03,S182,Jest,learned,Medium
+PRJ-C024-03,S349,OWASP Top 10,learned,Medium
+PRJ-C024-03,S219,Mongoose,learned,Medium
+PRJ-C025-01,S124,HTML,required,Medium
+PRJ-C025-01,S125,CSS,required,Medium
+PRJ-C025-01,S006,JavaScript,required,Low
+PRJ-C025-01,S131,DOM Manipulation,learned,High
+PRJ-C025-01,S132,ES6+ Features,learned,Medium
+PRJ-C025-01,S134,Fetch API,learned,Medium
+PRJ-C025-01,S135,Web Storage API,learned,High
+PRJ-C025-01,S336,Git,learned,Low
+PRJ-C025-01,S337,GitHub,learned,Low
+PRJ-C025-02,S124,HTML,required,Medium
+PRJ-C025-02,S125,CSS,required,Medium
+PRJ-C025-02,S006,JavaScript,required,Medium
+PRJ-C025-02,S129,Responsive Web Design,required,Medium
+PRJ-C025-02,S155,Astro,learned,High
+PRJ-C025-02,S175,SEO Fundamentals,learned,High
+PRJ-C025-02,S173,Core Web Vitals,learned,High
+PRJ-C025-02,S174,Lighthouse,learned,High
+PRJ-C025-02,S172,Web Performance Optimization,learned,Medium
+PRJ-C025-02,S156,Tailwind CSS,learned,Medium
+PRJ-C025-02,S381,Netlify,learned,Low
+PRJ-C025-03,S006,JavaScript,required,High
+PRJ-C025-03,S133,Asynchronous JavaScript,required,High
+PRJ-C025-03,S134,Fetch API,required,Medium
+PRJ-C025-03,S135,Web Storage API,required,Medium
+PRJ-C025-03,S171,Progressive Web Apps,learned,High
+PRJ-C025-03,S136,Service Workers,learned,High
+PRJ-C025-03,S172,Web Performance Optimization,learned,Medium
+PRJ-C025-03,S160,Vite,learned,Medium
+PRJ-C025-03,S174,Lighthouse,learned,Medium
+PRJ-C025-03,S165,Chrome DevTools,learned,Medium
+PRJ-C025-03,S203,Express.js,learned,Low
+PRJ-C026-01,S006,JavaScript,required,Low
+PRJ-C026-01,S294,REST API Design,learned,High
+PRJ-C026-01,S295,OpenAPI Specification,learned,High
+PRJ-C026-01,S296,Swagger,learned,Medium
+PRJ-C026-01,S197,Postman,learned,High
+PRJ-C026-01,S293,HTTP and REST,learned,Medium
+PRJ-C026-02,S006,JavaScript,required,Medium
+PRJ-C026-02,S004,SQL,required,Medium
+PRJ-C026-02,S294,REST API Design,required,Medium
+PRJ-C026-02,S297,GraphQL,learned,High
+PRJ-C026-02,S298,Apollo GraphQL,learned,High
+PRJ-C026-02,S302,JWT,learned,Medium
+PRJ-C026-02,S309,PostgreSQL,learned,Medium
+PRJ-C026-02,S198,Node.js,learned,Medium
+PRJ-C026-02,S197,Postman,learned,Low
+PRJ-C026-03,S294,REST API Design,required,High
+PRJ-C026-03,S302,JWT,required,Medium
+PRJ-C026-03,S317,Redis,required,Medium
+PRJ-C026-03,S309,PostgreSQL,required,Medium
+PRJ-C026-03,S303,OAuth 2.0,learned,High
+PRJ-C026-03,S306,API Rate Limiting and Throttling,learned,High
+PRJ-C026-03,S307,API Versioning,learned,High
+PRJ-C026-03,S308,Webhooks,learned,High
+PRJ-C026-03,S350,OWASP API Security,learned,High
+PRJ-C026-03,S295,OpenAPI Specification,learned,Medium
+PRJ-C026-03,S299,CORS,learned,Medium
+PRJ-C027-01,S008,C,required,Low
+PRJ-C027-01,S551,Arduino,learned,High
+PRJ-C027-01,S565,I2C Protocol,learned,High
+PRJ-C027-01,S569,Electronics Fundamentals,learned,Medium
+PRJ-C027-01,S556,PlatformIO,learned,Low
+PRJ-C027-01,S567,UART Serial Communication,learned,Medium
+PRJ-C027-02,S008,C,required,Medium
+PRJ-C027-02,S567,UART Serial Communication,required,Medium
+PRJ-C027-02,S565,I2C Protocol,required,Medium
+PRJ-C027-02,S551,Arduino,required,Medium
+PRJ-C027-02,S557,FreeRTOS,learned,High
+PRJ-C027-02,S553,ESP32 and ESP-IDF,learned,Medium
+PRJ-C027-02,S556,PlatformIO,learned,Medium
+PRJ-C027-02,S566,SPI Protocol,learned,Low
+PRJ-C027-02,S559,ARM Cortex-M,learned,Low
+PRJ-C027-03,S008,C,required,High
+PRJ-C027-03,S557,FreeRTOS,required,Medium
+PRJ-C027-03,S559,ARM Cortex-M,required,Medium
+PRJ-C027-03,S348,Linux,required,Medium
+PRJ-C027-03,S558,Zephyr RTOS,learned,High
+PRJ-C027-03,S564,MCUboot,learned,High
+PRJ-C027-03,S563,OpenOCD and JTAG Debugging,learned,Medium
+PRJ-C027-03,S353,Cryptography Basics,learned,Medium
+PRJ-C027-03,S560,Embedded Linux with Buildroot,learned,Low
+PRJ-C028-01,S001,Python,required,Low
+PRJ-C028-01,S569,Electronics Fundamentals,required,Low
+PRJ-C028-01,S571,MQTT,learned,High
+PRJ-C028-01,S572,Eclipse Mosquitto,learned,Medium
+PRJ-C028-01,S553,ESP32 and ESP-IDF,learned,Medium
+PRJ-C028-01,S555,MicroPython,learned,Medium
+PRJ-C028-01,S574,Node-RED,learned,Low
+PRJ-C028-02,S571,MQTT,required,Medium
+PRJ-C028-02,S348,Linux,required,Medium
+PRJ-C028-02,S001,Python,required,Medium
+PRJ-C028-02,S356,Docker,required,Low
+PRJ-C028-02,S552,Raspberry Pi,learned,Medium
+PRJ-C028-02,S574,Node-RED,learned,High
+PRJ-C028-02,S334,InfluxDB,learned,High
+PRJ-C028-02,S369,Grafana,learned,High
+PRJ-C028-02,S357,Docker Compose,learned,Medium
+PRJ-C028-02,S572,Eclipse Mosquitto,learned,Medium
+PRJ-C028-03,S571,MQTT,required,High
+PRJ-C028-03,S001,Python,required,High
+PRJ-C028-03,S372,AWS,required,Medium
+PRJ-C028-03,S309,PostgreSQL,required,Medium
+PRJ-C028-03,S580,AWS IoT Core,learned,High
+PRJ-C028-03,S335,TimescaleDB,learned,High
+PRJ-C028-03,S373,AWS Lambda,learned,Medium
+PRJ-C028-03,S355,IoT Security,learned,High
+PRJ-C028-03,S369,Grafana,learned,Medium
+PRJ-C028-03,S422,Anomaly Detection,learned,Low
+PRJ-C029-01,S001,Python,required,Medium
+PRJ-C029-01,S602,Pygame,learned,High
+PRJ-C029-01,S347,Game Programming Patterns,learned,Medium
+PRJ-C029-01,S022,Python OOP,learned,Medium
+PRJ-C029-01,S336,Git,learned,Low
+PRJ-C029-02,S010,C#,required,Medium
+PRJ-C029-02,S583,Unity,required,Low
+PRJ-C029-02,S336,Git,required,Medium
+PRJ-C029-02,S584,Unity Scripting API,learned,High
+PRJ-C029-02,S585,Unity Physics,learned,High
+PRJ-C029-02,S586,Unity Animation,learned,Medium
+PRJ-C029-02,S588,Unity NavMesh and AI Navigation,learned,Medium
+PRJ-C029-02,S587,Unity UI Toolkit,learned,Medium
+PRJ-C029-02,S589,Unity Profiler,learned,Medium
+PRJ-C029-03,S584,Unity Scripting API,required,High
+PRJ-C029-03,S585,Unity Physics,required,Medium
+PRJ-C029-03,S010,C#,required,High
+PRJ-C029-03,S343,Computer Networks,required,Medium
+PRJ-C029-03,S593,Unity Netcode,learned,High
+PRJ-C029-03,S589,Unity Profiler,learned,Medium
+PRJ-C029-03,S347,Game Programming Patterns,learned,Medium
+PRJ-C029-03,S346,Technical Writing,learned,Low
+PRJ-C030-01,S006,JavaScript,required,Medium
+PRJ-C030-01,S612,Ethereum,required,Low
+PRJ-C030-01,S018,Solidity,learned,High
+PRJ-C030-01,S618,Hardhat,learned,High
+PRJ-C030-01,S621,OpenZeppelin Contracts,learned,High
+PRJ-C030-01,S616,ERC Token Standards,learned,Medium
+PRJ-C030-01,S620,Remix IDE,learned,Low
+PRJ-C030-01,S627,MetaMask,learned,Medium
+PRJ-C030-02,S018,Solidity,required,Medium
+PRJ-C030-02,S618,Hardhat,required,Medium
+PRJ-C030-02,S006,JavaScript,required,Medium
+PRJ-C030-02,S142,React,required,Medium
+PRJ-C030-02,S623,ethers.js,learned,High
+PRJ-C030-02,S627,MetaMask,learned,Medium
+PRJ-C030-02,S612,Ethereum,learned,Medium
+PRJ-C030-02,S354,Smart Contract Security,learned,Medium
+PRJ-C030-03,S018,Solidity,required,High
+PRJ-C030-03,S616,ERC Token Standards,required,Medium
+PRJ-C030-03,S618,Hardhat,required,Medium
+PRJ-C030-03,S612,Ethereum,required,Medium
+PRJ-C030-03,S619,Foundry,learned,High
+PRJ-C030-03,S622,Slither,learned,High
+PRJ-C030-03,S354,Smart Contract Security,learned,High
+PRJ-C030-03,S629,IPFS,learned,Medium
+PRJ-C030-03,S625,viem,learned,Medium
+PRJ-C030-03,S621,OpenZeppelin Contracts,learned,Medium

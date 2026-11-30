@@ -1,0 +1,1099 @@
+﻿alias_id,alias,skill_id,canonical_skill
+A001,py,S001,Python
+A002,python3,S001,Python
+A003,numpy,S002,NumPy
+A004,np,S002,NumPy
+A005,pandas,S003,Pandas
+A006,pd,S003,Pandas
+A007,sql,S004,SQL
+A008,postgres,S019,PostgreSQL
+A009,postgresql,S019,PostgreSQL
+A010,sklearn,S006,Scikit-learn
+A011,scikit learn,S006,Scikit-learn
+A012,pytorch,S007,PyTorch
+A013,torch,S007,PyTorch
+A014,opencv,S009,Computer Vision
+A015,cv,S009,Computer Vision
+A016,fast api,S010,FastAPI
+A017,reactjs,S011,React
+A018,github,S012,Git/GitHub
+A019,docker containers,S013,Docker
+A020,retrieval augmented generation,S014,RAG
+A021,python programming,S001,Python
+A022,python language,S001,Python
+A023,python 3,S001,Python
+A024,numerical python,S002,NumPy
+A025,pandas library,S003,Pandas
+A026,dataframes,S003,Pandas
+A027,structured query language,S004,SQL
+A028,sql queries,S004,SQL
+A029,ansi sql,S004,SQL
+A030,ml,S005,Machine Learning
+A031,machine learning algorithms,S005,Machine Learning
+A032,ml algorithms,S005,Machine Learning
+A033,scikit-learn,S006,Scikit-learn
+A034,sk-learn,S006,Scikit-learn
+A035,scikitlearn,S006,Scikit-learn
+A036,py torch,S007,PyTorch
+A037,natural language processing,S008,NLP
+A038,image processing,S009,Computer Vision
+A039,opencv python,S009,Computer Vision
+A040,cv2,S009,Computer Vision
+A041,fast-api,S010,FastAPI
+A042,react.js,S011,React
+A043,react js,S011,React
+A044,git,S012,Git/GitHub
+A045,git hub,S012,Git/GitHub
+A046,version control,S012,Git/GitHub
+A047,git version control,S012,Git/GitHub
+A048,docker engine,S013,Docker
+A049,dockerfile,S013,Docker
+A050,containerization,S013,Docker
+A051,rag pipeline,S014,RAG
+A052,rag systems,S014,RAG
+A053,retrieval-augmented generation,S014,RAG
+A054,llm apps,S015,LLM Application Development
+A055,llm application,S015,LLM Application Development
+A056,llm integration,S015,LLM Application Development
+A057,llm development,S015,LLM Application Development
+A058,llm-based applications,S015,LLM Application Development
+A059,stats,S016,Statistics
+A060,statistical analysis,S016,Statistics
+A061,statistical methods,S016,Statistics
+A062,descriptive statistics,S016,Statistics
+A063,flask framework,S017,Flask
+A064,flask api,S017,Flask
+A065,pyplot,S018,Matplotlib
+A066,matplotlib.pyplot,S018,Matplotlib
+A067,postgres sql,S019,PostgreSQL
+A068,postgresql database,S019,PostgreSQL
+A069,psql,S019,PostgreSQL
+A070,postgre sql,S019,PostgreSQL
+A071,ml ops,S020,MLOps
+A072,machine learning operations,S020,MLOps
+A073,mlflow,S020,MLOps
+A074,ml pipelines,S020,MLOps
+A075,c language,S021,C
+A076,c programming,S021,C
+A077,c++,S022,C++
+A078,cpp,S022,C++
+A079,c plus plus,S022,C++
+A080,cplusplus,S022,C++
+A081,java,S023,Java
+A082,core java,S023,Java
+A083,java se,S023,Java
+A084,jdk,S023,Java
+A085,javascript,S024,JavaScript
+A086,js,S024,JavaScript
+A087,es6,S024,JavaScript
+A088,ecmascript,S024,JavaScript
+A089,vanilla js,S024,JavaScript
+A090,typescript,S025,TypeScript
+A091,typescript lang,S025,TypeScript
+A092,golang,S026,Go
+A093,go lang,S026,Go
+A094,rust,S027,Rust
+A095,rust lang,S027,Rust
+A096,rustlang,S027,Rust
+A097,kotlin,S028,Kotlin
+A098,kotlin lang,S028,Kotlin
+A099,swift,S029,Swift
+A100,swift lang,S029,Swift
+A101,php,S030,PHP
+A102,php7,S030,PHP
+A103,php8,S030,PHP
+A104,ruby,S031,Ruby
+A105,ruby lang,S031,Ruby
+A106,c#,S032,C#
+A107,csharp,S032,C#
+A108,c sharp,S032,C#
+A109,c-sharp,S032,C#
+A110,scala,S033,Scala
+A111,scala lang,S033,Scala
+A112,r language,S034,R
+A113,r programming,S034,R
+A114,rstudio,S034,R
+A115,dart,S035,Dart
+A116,dart lang,S035,Dart
+A117,bash,S036,Bash
+A118,shell scripting,S036,Bash
+A119,shell,S036,Bash
+A120,bash scripting,S036,Bash
+A121,sh,S036,Bash
+A122,matlab,S037,MATLAB
+A123,matlab programming,S037,MATLAB
+A124,data structures,S038,Data Structures
+A125,datastructures,S038,Data Structures
+A126,dsa,S038,Data Structures
+A127,data structure,S038,Data Structures
+A128,algorithms,S039,Algorithms
+A129,algorithm,S039,Algorithms
+A130,algo,S039,Algorithms
+A131,competitive programming,S039,Algorithms
+A132,object-oriented programming,S040,Object-Oriented Programming
+A133,object-orientedprogramming,S040,Object-Oriented Programming
+A134,object oriented programming,S040,Object-Oriented Programming
+A135,oop,S040,Object-Oriented Programming
+A136,oops,S040,Object-Oriented Programming
+A137,design patterns,S041,Design Patterns
+A138,designpatterns,S041,Design Patterns
+A139,gof patterns,S041,Design Patterns
+A140,software design patterns,S041,Design Patterns
+A141,system design,S042,System Design
+A142,systemdesign,S042,System Design
+A143,hld,S042,System Design
+A144,high level design,S042,System Design
+A145,distributed systems design,S042,System Design
+A146,computer networks,S043,Computer Networks
+A147,computernetworks,S043,Computer Networks
+A148,networking,S043,Computer Networks
+A149,tcp/ip,S043,Computer Networks
+A150,computer networking,S043,Computer Networks
+A151,operating systems,S044,Operating Systems
+A152,operatingsystems,S044,Operating Systems
+A153,os concepts,S044,Operating Systems
+A154,database design,S045,Database Design
+A155,databasedesign,S045,Database Design
+A156,database modeling,S045,Database Design
+A157,er modeling,S045,Database Design
+A158,normalization,S045,Database Design
+A159,dbms,S045,Database Design
+A160,linear algebra,S046,Linear Algebra
+A161,linearalgebra,S046,Linear Algebra
+A162,linear algebra for ml,S046,Linear Algebra
+A163,matrices,S046,Linear Algebra
+A164,calculus,S047,Calculus
+A165,multivariable calculus,S047,Calculus
+A166,probability,S048,Probability
+A167,probability theory,S048,Probability
+A168,probability and statistics,S048,Probability
+A169,exploratory data analysis,S049,Exploratory Data Analysis
+A170,exploratorydataanalysis,S049,Exploratory Data Analysis
+A171,eda,S049,Exploratory Data Analysis
+A172,data exploration,S049,Exploratory Data Analysis
+A173,data cleaning,S050,Data Cleaning
+A174,datacleaning,S050,Data Cleaning
+A175,data wrangling,S050,Data Cleaning
+A176,data preprocessing,S050,Data Cleaning
+A177,data preparation,S050,Data Cleaning
+A178,data cleansing,S050,Data Cleaning
+A179,feature engineering,S051,Feature Engineering
+A180,featureengineering,S051,Feature Engineering
+A181,feature extraction,S051,Feature Engineering
+A182,feature selection,S051,Feature Engineering
+A183,a/b testing,S052,A/B Testing
+A184,a/btesting,S052,A/B Testing
+A185,a b testing,S052,A/B Testing
+A186,ab testing,S052,A/B Testing
+A187,split testing,S052,A/B Testing
+A188,experimentation,S052,A/B Testing
+A189,hypothesis testing,S053,Hypothesis Testing
+A190,hypothesistesting,S053,Hypothesis Testing
+A191,statistical testing,S053,Hypothesis Testing
+A192,t-test,S053,Hypothesis Testing
+A193,time series analysis,S054,Time Series Analysis
+A194,timeseriesanalysis,S054,Time Series Analysis
+A195,time series,S054,Time Series Analysis
+A196,time series forecasting,S054,Time Series Analysis
+A197,forecasting,S054,Time Series Analysis
+A198,seaborn,S055,Seaborn
+A199,sns,S055,Seaborn
+A200,plotly,S056,Plotly
+A201,plotly dash,S056,Plotly
+A202,plotly express,S056,Plotly
+A203,power bi,S057,Power BI
+A204,powerbi,S057,Power BI
+A205,power-bi,S057,Power BI
+A206,microsoft power bi,S057,Power BI
+A207,tableau,S058,Tableau
+A208,tableau desktop,S058,Tableau
+A209,microsoft excel,S059,Microsoft Excel
+A210,microsoftexcel,S059,Microsoft Excel
+A211,excel,S059,Microsoft Excel
+A212,ms excel,S059,Microsoft Excel
+A213,advanced excel,S059,Microsoft Excel
+A214,spreadsheets,S059,Microsoft Excel
+A215,data storytelling,S060,Data Storytelling
+A216,datastorytelling,S060,Data Storytelling
+A217,dashboard design,S060,Data Storytelling
+A218,dashboarding,S060,Data Storytelling
+A219,streamlit,S061,Streamlit
+A220,streamlit apps,S061,Streamlit
+A221,gradio,S062,Gradio
+A222,gradio ui,S062,Gradio
+A223,polars,S063,Polars
+A224,polars dataframe,S063,Polars
+A225,dask,S064,Dask
+A226,dask dataframe,S064,Dask
+A227,ray,S065,Ray
+A228,ray serve,S065,Ray
+A229,ray tune,S065,Ray
+A230,deep learning,S066,Deep Learning
+A231,deeplearning,S066,Deep Learning
+A232,dl,S066,Deep Learning
+A233,neural networks,S066,Deep Learning
+A234,neural network,S066,Deep Learning
+A235,tensorflow,S067,TensorFlow
+A236,tf,S067,TensorFlow
+A237,tensorflow2,S067,TensorFlow
+A238,tensor flow,S067,TensorFlow
+A239,keras,S068,Keras
+A240,tf.keras,S068,Keras
+A241,keras api,S068,Keras
+A242,jax,S069,JAX
+A243,jax flax,S069,JAX
+A244,convolutional neural networks,S070,Convolutional Neural Networks
+A245,convolutionalneuralnetworks,S070,Convolutional Neural Networks
+A246,cnn,S070,Convolutional Neural Networks
+A247,cnns,S070,Convolutional Neural Networks
+A248,convnets,S070,Convolutional Neural Networks
+A249,recurrent neural networks,S071,Recurrent Neural Networks
+A250,recurrentneuralnetworks,S071,Recurrent Neural Networks
+A251,rnn,S071,Recurrent Neural Networks
+A252,lstm,S071,Recurrent Neural Networks
+A253,gru,S071,Recurrent Neural Networks
+A254,transformers,S072,Transformers
+A255,transformer models,S072,Transformers
+A256,attention mechanism,S072,Transformers
+A257,bert,S072,Transformers
+A258,gpt architecture,S072,Transformers
+A259,hugging face,S073,Hugging Face
+A260,huggingface,S073,Hugging Face
+A261,hf transformers,S073,Hugging Face
+A262,hugging face transformers,S073,Hugging Face
+A263,reinforcement learning,S074,Reinforcement Learning
+A264,reinforcementlearning,S074,Reinforcement Learning
+A265,rl,S074,Reinforcement Learning
+A266,deep reinforcement learning,S074,Reinforcement Learning
+A267,q-learning,S074,Reinforcement Learning
+A268,generative adversarial networks,S075,Generative Adversarial Networks
+A269,generativeadversarialnetworks,S075,Generative Adversarial Networks
+A270,gan,S075,Generative Adversarial Networks
+A271,gans,S075,Generative Adversarial Networks
+A272,diffusion models,S076,Diffusion Models
+A273,diffusionmodels,S076,Diffusion Models
+A274,stable diffusion,S076,Diffusion Models
+A275,diffusers,S076,Diffusion Models
+A276,autoencoders,S077,Autoencoders
+A277,vae,S077,Autoencoders
+A278,variational autoencoder,S077,Autoencoders
+A279,graph neural networks,S078,Graph Neural Networks
+A280,graphneuralnetworks,S078,Graph Neural Networks
+A281,gnn,S078,Graph Neural Networks
+A282,gnns,S078,Graph Neural Networks
+A283,pytorch geometric,S078,Graph Neural Networks
+A284,unsupervised learning,S079,Unsupervised Learning
+A285,unsupervisedlearning,S079,Unsupervised Learning
+A286,clustering,S079,Unsupervised Learning
+A287,k-means,S079,Unsupervised Learning
+A288,pca,S079,Unsupervised Learning
+A289,dimensionality reduction,S079,Unsupervised Learning
+A290,supervised learning,S080,Supervised Learning
+A291,supervisedlearning,S080,Supervised Learning
+A292,classification,S080,Supervised Learning
+A293,regression,S080,Supervised Learning
+A294,ensemble methods,S081,Ensemble Methods
+A295,ensemblemethods,S081,Ensemble Methods
+A296,random forest,S081,Ensemble Methods
+A297,gradient boosting,S081,Ensemble Methods
+A298,boosting,S081,Ensemble Methods
+A299,bagging,S081,Ensemble Methods
+A300,xgboost,S082,XGBoost
+A301,xgb,S082,XGBoost
+A302,lightgbm,S083,LightGBM
+A303,lgbm,S083,LightGBM
+A304,light gbm,S083,LightGBM
+A305,model evaluation,S084,Model Evaluation
+A306,modelevaluation,S084,Model Evaluation
+A307,model validation,S084,Model Evaluation
+A308,cross validation,S084,Model Evaluation
+A309,evaluation metrics,S084,Model Evaluation
+A310,model metrics,S084,Model Evaluation
+A311,hyperparameter tuning,S085,Hyperparameter Tuning
+A312,hyperparametertuning,S085,Hyperparameter Tuning
+A313,hyperparameter optimization,S085,Hyperparameter Tuning
+A314,grid search,S085,Hyperparameter Tuning
+A315,optuna,S085,Hyperparameter Tuning
+A316,explainable ai,S086,Explainable AI
+A317,explainableai,S086,Explainable AI
+A318,xai,S086,Explainable AI
+A319,shap,S086,Explainable AI
+A320,lime,S086,Explainable AI
+A321,model interpretability,S086,Explainable AI
+A322,recommender systems,S087,Recommender Systems
+A323,recommendersystems,S087,Recommender Systems
+A324,recommendation systems,S087,Recommender Systems
+A325,recommendation engine,S087,Recommender Systems
+A326,collaborative filtering,S087,Recommender Systems
+A327,anomaly detection,S088,Anomaly Detection
+A328,anomalydetection,S088,Anomaly Detection
+A329,outlier detection,S088,Anomaly Detection
+A330,fraud detection,S088,Anomaly Detection
+A331,spacy,S089,spaCy
+A332,spacy nlp,S089,spaCy
+A333,nltk,S090,NLTK
+A334,nltk toolkit,S090,NLTK
+A335,text classification,S091,Text Classification
+A336,textclassification,S091,Text Classification
+A337,sentiment analysis,S091,Text Classification
+A338,text categorization,S091,Text Classification
+A339,named entity recognition,S092,Named Entity Recognition
+A340,namedentityrecognition,S092,Named Entity Recognition
+A341,ner,S092,Named Entity Recognition
+A342,entity extraction,S092,Named Entity Recognition
+A343,information extraction,S092,Named Entity Recognition
+A344,machine translation,S093,Machine Translation
+A345,machinetranslation,S093,Machine Translation
+A346,neural machine translation,S093,Machine Translation
+A347,nmt,S093,Machine Translation
+A348,speech recognition,S094,Speech Recognition
+A349,speechrecognition,S094,Speech Recognition
+A350,asr,S094,Speech Recognition
+A351,speech to text,S094,Speech Recognition
+A352,whisper,S094,Speech Recognition
+A353,image classification,S095,Image Classification
+A354,imageclassification,S095,Image Classification
+A355,image recognition,S095,Image Classification
+A356,object detection,S096,Object Detection
+A357,objectdetection,S096,Object Detection
+A358,yolo,S096,Object Detection
+A359,object recognition,S096,Object Detection
+A360,faster rcnn,S096,Object Detection
+A361,image segmentation,S097,Image Segmentation
+A362,imagesegmentation,S097,Image Segmentation
+A363,semantic segmentation,S097,Image Segmentation
+A364,instance segmentation,S097,Image Segmentation
+A365,unet,S097,Image Segmentation
+A366,face recognition,S098,Face Recognition
+A367,facerecognition,S098,Face Recognition
+A368,face detection,S098,Face Recognition
+A369,facial recognition,S098,Face Recognition
+A370,ocr,S099,OCR
+A371,optical character recognition,S099,OCR
+A372,tesseract,S099,OCR
+A373,large language models,S100,Large Language Models
+A374,largelanguagemodels,S100,Large Language Models
+A375,llms,S100,Large Language Models
+A376,llm,S100,Large Language Models
+A377,large language model,S100,Large Language Models
+A378,gpt,S100,Large Language Models
+A379,foundation models,S100,Large Language Models
+A380,generative ai,S101,Generative AI
+A381,generativeai,S101,Generative AI
+A382,genai,S101,Generative AI
+A383,gen ai,S101,Generative AI
+A384,gen-ai,S101,Generative AI
+A385,generative artificial intelligence,S101,Generative AI
+A386,prompt engineering,S102,Prompt Engineering
+A387,promptengineering,S102,Prompt Engineering
+A388,prompt design,S102,Prompt Engineering
+A389,prompting,S102,Prompt Engineering
+A390,prompts,S102,Prompt Engineering
+A391,chain of thought,S102,Prompt Engineering
+A392,embeddings,S103,Embeddings
+A393,vector embeddings,S103,Embeddings
+A394,text embeddings,S103,Embeddings
+A395,sentence embeddings,S103,Embeddings
+A396,word2vec,S103,Embeddings
+A397,vector databases,S104,Vector Databases
+A398,vectordatabases,S104,Vector Databases
+A399,vector db,S104,Vector Databases
+A400,vector store,S104,Vector Databases
+A401,vector search,S104,Vector Databases
+A402,vectordb,S104,Vector Databases
+A403,pinecone,S105,Pinecone
+A404,pinecone db,S105,Pinecone
+A405,chromadb,S106,ChromaDB
+A406,chroma,S106,ChromaDB
+A407,chroma db,S106,ChromaDB
+A408,faiss,S107,FAISS
+A409,faiss index,S107,FAISS
+A410,langchain,S108,LangChain
+A411,langchain framework,S108,LangChain
+A412,lang chain,S108,LangChain
+A413,llamaindex,S109,LlamaIndex
+A414,llama index,S109,LlamaIndex
+A415,llama-index,S109,LlamaIndex
+A416,langgraph,S110,LangGraph
+A417,lang graph,S110,LangGraph
+A418,ai agents,S111,AI Agents
+A419,aiagents,S111,AI Agents
+A420,agentic ai,S111,AI Agents
+A421,llm agents,S111,AI Agents
+A422,ai agent,S111,AI Agents
+A423,agent frameworks,S111,AI Agents
+A424,function calling,S112,Function Calling
+A425,functioncalling,S112,Function Calling
+A426,tool calling,S112,Function Calling
+A427,tool use,S112,Function Calling
+A428,openai api,S113,OpenAI API
+A429,openaiapi,S113,OpenAI API
+A430,openai,S113,OpenAI API
+A431,chatgpt api,S113,OpenAI API
+A432,gpt api,S113,OpenAI API
+A433,fine-tuning,S114,Fine-tuning
+A434,fine tuning,S114,Fine-tuning
+A435,finetuning,S114,Fine-tuning
+A436,model fine-tuning,S114,Fine-tuning
+A437,sft,S114,Fine-tuning
+A438,peft and lora,S115,PEFT and LoRA
+A439,peftandlora,S115,PEFT and LoRA
+A440,lora,S115,PEFT and LoRA
+A441,qlora,S115,PEFT and LoRA
+A442,peft,S115,PEFT and LoRA
+A443,parameter efficient fine tuning,S115,PEFT and LoRA
+A444,llm evaluation,S116,LLM Evaluation
+A445,llmevaluation,S116,LLM Evaluation
+A446,llm evals,S116,LLM Evaluation
+A447,rag evaluation,S116,LLM Evaluation
+A448,ragas,S116,LLM Evaluation
+A449,llm serving,S117,LLM Serving
+A450,llmserving,S117,LLM Serving
+A451,vllm,S117,LLM Serving
+A452,llm inference,S117,LLM Serving
+A453,llm deployment,S117,LLM Serving
+A454,multimodal ai,S118,Multimodal AI
+A455,multimodalai,S118,Multimodal AI
+A456,multimodal models,S118,Multimodal AI
+A457,vision language models,S118,Multimodal AI
+A458,vlm,S118,Multimodal AI
+A459,ai ethics,S119,AI Ethics
+A460,aiethics,S119,AI Ethics
+A461,responsible ai,S119,AI Ethics
+A462,ai safety,S119,AI Ethics
+A463,ai governance,S119,AI Ethics
+A464,ai fairness,S119,AI Ethics
+A465,weights and biases,S120,Weights and Biases
+A466,weightsandbiases,S120,Weights and Biases
+A467,wandb,S120,Weights and Biases
+A468,w&b,S120,Weights and Biases
+A469,weights & biases,S120,Weights and Biases
+A470,dvc,S121,DVC
+A471,data version control,S121,DVC
+A472,kubeflow,S122,Kubeflow
+A473,kubeflow pipelines,S122,Kubeflow
+A474,onnx,S123,ONNX
+A475,onnx runtime,S123,ONNX
+A476,model deployment,S124,Model Deployment
+A477,modeldeployment,S124,Model Deployment
+A478,ml deployment,S124,Model Deployment
+A479,model serving,S124,Model Deployment
+A480,model inference,S124,Model Deployment
+A481,model monitoring,S125,Model Monitoring
+A482,modelmonitoring,S125,Model Monitoring
+A483,data drift,S125,Model Monitoring
+A484,model drift,S125,Model Monitoring
+A485,ml monitoring,S125,Model Monitoring
+A486,feature stores,S126,Feature Stores
+A487,featurestores,S126,Feature Stores
+A488,feast,S126,Feature Stores
+A489,feature store,S126,Feature Stores
+A490,html,S127,HTML
+A491,html5,S127,HTML
+A492,hypertext markup language,S127,HTML
+A493,css,S128,CSS
+A494,css3,S128,CSS
+A495,stylesheets,S128,CSS
+A496,cascading style sheets,S128,CSS
+A497,responsive design,S129,Responsive Design
+A498,responsivedesign,S129,Responsive Design
+A499,responsive web design,S129,Responsive Design
+A500,media queries,S129,Responsive Design
+A501,flexbox,S129,Responsive Design
+A502,css grid,S129,Responsive Design
+A503,tailwind css,S130,Tailwind CSS
+A504,tailwindcss,S130,Tailwind CSS
+A505,tailwind,S130,Tailwind CSS
+A506,bootstrap,S131,Bootstrap
+A507,bootstrap 5,S131,Bootstrap
+A508,bootstrap css,S131,Bootstrap
+A509,sass,S132,Sass
+A510,scss,S132,Sass
+A511,next.js,S133,Next.js
+A512,nextjs,S133,Next.js
+A513,next js,S133,Next.js
+A514,vue,S134,Vue
+A515,vue.js,S134,Vue
+A516,vuejs,S134,Vue
+A517,vue js,S134,Vue
+A518,vue 3,S134,Vue
+A519,angular,S135,Angular
+A520,angularjs,S135,Angular
+A521,angular 2+,S135,Angular
+A522,angular framework,S135,Angular
+A523,svelte,S136,Svelte
+A524,sveltekit,S136,Svelte
+A525,redux,S137,Redux
+A526,redux toolkit,S137,Redux
+A527,rtk,S137,Redux
+A528,state management,S138,State Management
+A529,statemanagement,S138,State Management
+A530,zustand,S138,State Management
+A531,context api,S138,State Management
+A532,mobx,S138,State Management
+A533,web accessibility,S139,Web Accessibility
+A534,webaccessibility,S139,Web Accessibility
+A535,a11y,S139,Web Accessibility
+A536,wcag,S139,Web Accessibility
+A537,accessibility,S139,Web Accessibility
+A538,web performance,S140,Web Performance
+A539,webperformance,S140,Web Performance
+A540,core web vitals,S140,Web Performance
+A541,frontend performance,S140,Web Performance
+A542,webpack and vite,S141,Webpack and Vite
+A543,webpackandvite,S141,Webpack and Vite
+A544,webpack,S141,Webpack and Vite
+A545,vite,S141,Webpack and Vite
+A546,bundler,S141,Webpack and Vite
+A547,babel,S141,Webpack and Vite
+A548,progressive web apps,S142,Progressive Web Apps
+A549,progressivewebapps,S142,Progressive Web Apps
+A550,pwa,S142,Progressive Web Apps
+A551,pwas,S142,Progressive Web Apps
+A552,service workers,S142,Progressive Web Apps
+A553,node.js,S143,Node.js
+A554,nodejs,S143,Node.js
+A555,node js,S143,Node.js
+A556,node,S143,Node.js
+A557,expressjs,S144,Express
+A558,express.js,S144,Express
+A559,express js,S144,Express
+A560,nestjs,S145,NestJS
+A561,nest.js,S145,NestJS
+A562,nest js,S145,NestJS
+A563,django,S146,Django
+A564,django framework,S146,Django
+A565,django rest framework,S146,Django
+A566,drf,S146,Django
+A567,spring boot,S147,Spring Boot
+A568,springboot,S147,Spring Boot
+A569,spring framework,S147,Spring Boot
+A570,spring,S147,Spring Boot
+A571,asp.net core,S148,ASP.NET Core
+A572,asp.netcore,S148,ASP.NET Core
+A573,aspnet core,S148,ASP.NET Core
+A574,asp.net,S148,ASP.NET Core
+A575,dotnet,S148,ASP.NET Core
+A576,.net core,S148,ASP.NET Core
+A577,.net,S148,ASP.NET Core
+A578,laravel,S149,Laravel
+A579,laravel php,S149,Laravel
+A580,ruby on rails,S150,Ruby on Rails
+A581,rubyonrails,S150,Ruby on Rails
+A582,rails,S150,Ruby on Rails
+A583,ror,S150,Ruby on Rails
+A584,rest api,S151,REST API
+A585,restapi,S151,REST API
+A586,rest,S151,REST API
+A587,restful api,S151,REST API
+A588,restful apis,S151,REST API
+A589,rest apis,S151,REST API
+A590,api development,S151,REST API
+A591,graphql,S152,GraphQL
+A592,graph ql,S152,GraphQL
+A593,apollo graphql,S152,GraphQL
+A594,websockets,S153,WebSockets
+A595,websocket,S153,WebSockets
+A596,socket.io,S153,WebSockets
+A597,real-time communication,S153,WebSockets
+A598,grpc,S154,gRPC
+A599,protobuf,S154,gRPC
+A600,protocol buffers,S154,gRPC
+A601,microservices,S155,Microservices
+A602,microservice architecture,S155,Microservices
+A603,microservices architecture,S155,Microservices
+A604,authentication and authorization,S156,Authentication and Authorization
+A605,authenticationandauthorization,S156,Authentication and Authorization
+A606,jwt,S156,Authentication and Authorization
+A607,oauth,S156,Authentication and Authorization
+A608,oauth2,S156,Authentication and Authorization
+A609,authentication,S156,Authentication and Authorization
+A610,auth,S156,Authentication and Authorization
+A611,rbac,S156,Authentication and Authorization
+A612,api security,S157,API Security
+A613,apisecurity,S157,API Security
+A614,api authentication,S157,API Security
+A615,api rate limiting,S157,API Security
+A616,sqlalchemy,S158,SQLAlchemy
+A617,sqlalchemy orm,S158,SQLAlchemy
+A618,prisma,S159,Prisma
+A619,prisma orm,S159,Prisma
+A620,celery,S160,Celery
+A621,celery tasks,S160,Celery
+A622,rabbitmq,S161,RabbitMQ
+A623,rabbit mq,S161,RabbitMQ
+A624,message queue,S161,RabbitMQ
+A625,message queues,S161,RabbitMQ
+A626,apache kafka,S162,Apache Kafka
+A627,apachekafka,S162,Apache Kafka
+A628,kafka,S162,Apache Kafka
+A629,kafka streams,S162,Apache Kafka
+A630,event streaming,S162,Apache Kafka
+A631,caching,S163,Caching
+A632,cache,S163,Caching
+A633,caching strategies,S163,Caching
+A634,cdn,S163,Caching
+A635,serverless,S164,Serverless
+A636,serverless architecture,S164,Serverless
+A637,faas,S164,Serverless
+A638,lambda functions,S164,Serverless
+A639,mysql,S165,MySQL
+A640,my sql,S165,MySQL
+A641,mysql database,S165,MySQL
+A642,sqlite,S166,SQLite
+A643,sqlite3,S166,SQLite
+A644,sql server,S167,SQL Server
+A645,sqlserver,S167,SQL Server
+A646,mssql,S167,SQL Server
+A647,ms sql server,S167,SQL Server
+A648,t-sql,S167,SQL Server
+A649,tsql,S167,SQL Server
+A650,microsoft sql server,S167,SQL Server
+A651,oracle database,S168,Oracle Database
+A652,oracledatabase,S168,Oracle Database
+A653,oracle sql,S168,Oracle Database
+A654,pl/sql,S168,Oracle Database
+A655,plsql,S168,Oracle Database
+A656,oracle db,S168,Oracle Database
+A657,mongodb,S169,MongoDB
+A658,mongo,S169,MongoDB
+A659,mongo db,S169,MongoDB
+A660,redis,S170,Redis
+A661,redis cache,S170,Redis
+A662,elasticsearch,S171,Elasticsearch
+A663,elastic search,S171,Elasticsearch
+A664,elk stack,S171,Elasticsearch
+A665,elk,S171,Elasticsearch
+A666,cassandra,S172,Cassandra
+A667,apache cassandra,S172,Cassandra
+A668,neo4j,S173,Neo4j
+A669,graph database,S173,Neo4j
+A670,cypher,S173,Neo4j
+A671,dynamodb,S174,DynamoDB
+A672,dynamo db,S174,DynamoDB
+A673,aws dynamodb,S174,DynamoDB
+A674,firebase,S175,Firebase
+A675,firebase firestore,S175,Firebase
+A676,firestore,S175,Firebase
+A677,supabase,S176,Supabase
+A678,supabase db,S176,Supabase
+A679,advanced sql,S177,Advanced SQL
+A680,advancedsql,S177,Advanced SQL
+A681,window functions,S177,Advanced SQL
+A682,sql joins,S177,Advanced SQL
+A683,sql optimization,S177,Advanced SQL
+A684,query optimization,S177,Advanced SQL
+A685,ctes,S177,Advanced SQL
+A686,database administration,S178,Database Administration
+A687,databaseadministration,S178,Database Administration
+A688,dba,S178,Database Administration
+A689,db administration,S178,Database Administration
+A690,database management,S178,Database Administration
+A691,data modeling,S179,Data Modeling
+A692,datamodeling,S179,Data Modeling
+A693,dimensional modeling,S179,Data Modeling
+A694,star schema,S179,Data Modeling
+A695,data warehousing,S180,Data Warehousing
+A696,datawarehousing,S180,Data Warehousing
+A697,data warehouse,S180,Data Warehousing
+A698,dwh,S180,Data Warehousing
+A699,olap,S180,Data Warehousing
+A700,etl,S181,ETL
+A701,etl pipelines,S181,ETL
+A702,elt,S181,ETL
+A703,data pipelines,S181,ETL
+A704,data pipeline,S181,ETL
+A705,apache spark,S182,Apache Spark
+A706,apachespark,S182,Apache Spark
+A707,spark,S182,Apache Spark
+A708,pyspark,S182,Apache Spark
+A709,spark sql,S182,Apache Spark
+A710,hadoop,S183,Hadoop
+A711,hdfs,S183,Hadoop
+A712,mapreduce,S183,Hadoop
+A713,big data,S183,Hadoop
+A714,apache airflow,S184,Apache Airflow
+A715,apacheairflow,S184,Apache Airflow
+A716,airflow,S184,Apache Airflow
+A717,airflow dags,S184,Apache Airflow
+A718,dbt,S185,dbt
+A719,data build tool,S185,dbt
+A720,dbt core,S185,dbt
+A721,snowflake,S186,Snowflake
+A722,snowflake db,S186,Snowflake
+A723,snowflake data warehouse,S186,Snowflake
+A724,bigquery,S187,BigQuery
+A725,google bigquery,S187,BigQuery
+A726,bq,S187,BigQuery
+A727,data lakes,S188,Data Lakes
+A728,datalakes,S188,Data Lakes
+A729,data lake,S188,Data Lakes
+A730,lakehouse,S188,Data Lakes
+A731,delta lake,S188,Data Lakes
+A732,git/github workflows,S189,Git/GitHub Workflows
+A733,git/githubworkflows,S189,Git/GitHub Workflows
+A734,git github workflows,S189,Git/GitHub Workflows
+A735,git flow,S189,Git/GitHub Workflows
+A736,pull requests,S189,Git/GitHub Workflows
+A737,git branching,S189,Git/GitHub Workflows
+A738,code review,S189,Git/GitHub Workflows
+A739,github actions,S190,GitHub Actions
+A740,githubactions,S190,GitHub Actions
+A741,gh actions,S190,GitHub Actions
+A742,github workflows,S190,GitHub Actions
+A743,gitlab ci,S191,GitLab CI
+A744,gitlabci,S191,GitLab CI
+A745,gitlab,S191,GitLab CI
+A746,gitlab ci/cd,S191,GitLab CI
+A747,linux,S192,Linux
+A748,linux commands,S192,Linux
+A749,ubuntu,S192,Linux
+A750,unix,S192,Linux
+A751,linux administration,S192,Linux
+A752,linux cli,S192,Linux
+A753,kubernetes,S193,Kubernetes
+A754,k8s,S193,Kubernetes
+A755,kube,S193,Kubernetes
+A756,kubernetes orchestration,S193,Kubernetes
+A757,helm,S194,Helm
+A758,helm charts,S194,Helm
+A759,docker compose,S195,Docker Compose
+A760,dockercompose,S195,Docker Compose
+A761,docker-compose,S195,Docker Compose
+A762,ci/cd,S196,CI/CD
+A763,ci cd,S196,CI/CD
+A764,cicd,S196,CI/CD
+A765,continuous integration,S196,CI/CD
+A766,continuous delivery,S196,CI/CD
+A767,continuous deployment,S196,CI/CD
+A768,terraform,S197,Terraform
+A769,iac,S197,Terraform
+A770,infrastructure as code,S197,Terraform
+A771,ansible,S198,Ansible
+A772,ansible playbooks,S198,Ansible
+A773,jenkins,S199,Jenkins
+A774,jenkins pipeline,S199,Jenkins
+A775,jenkinsfile,S199,Jenkins
+A776,argocd,S200,ArgoCD
+A777,argo cd,S200,ArgoCD
+A778,gitops,S200,ArgoCD
+A779,nginx,S201,Nginx
+A780,nginx server,S201,Nginx
+A781,reverse proxy,S201,Nginx
+A782,load balancer,S201,Nginx
+A783,load balancing,S201,Nginx
+A784,prometheus,S202,Prometheus
+A785,prometheus monitoring,S202,Prometheus
+A786,grafana,S203,Grafana
+A787,grafana dashboards,S203,Grafana
+A788,opentelemetry,S204,OpenTelemetry
+A789,otel,S204,OpenTelemetry
+A790,observability,S204,OpenTelemetry
+A791,distributed tracing,S204,OpenTelemetry
+A792,logging and monitoring,S204,OpenTelemetry
+A793,site reliability engineering,S205,Site Reliability Engineering
+A794,sitereliabilityengineering,S205,Site Reliability Engineering
+A795,sre,S205,Site Reliability Engineering
+A796,incident management,S205,Site Reliability Engineering
+A797,slo,S205,Site Reliability Engineering
+A798,on-call,S205,Site Reliability Engineering
+A799,shell automation,S206,Shell Automation
+A800,shellautomation,S206,Shell Automation
+A801,cron jobs,S206,Shell Automation
+A802,automation scripts,S206,Shell Automation
+A803,scripting,S206,Shell Automation
+A804,cloud computing,S207,Cloud Computing
+A805,cloudcomputing,S207,Cloud Computing
+A806,cloud fundamentals,S207,Cloud Computing
+A807,cloud basics,S207,Cloud Computing
+A808,iaas paas saas,S207,Cloud Computing
+A809,aws,S208,AWS
+A810,amazon web services,S208,AWS
+A811,aws cloud,S208,AWS
+A812,ec2,S208,AWS
+A813,s3,S208,AWS
+A814,aws lambda,S208,AWS
+A815,azure,S209,Azure
+A816,microsoft azure,S209,Azure
+A817,azure cloud,S209,Azure
+A818,azure devops,S209,Azure
+A819,google cloud,S210,Google Cloud
+A820,googlecloud,S210,Google Cloud
+A821,gcp,S210,Google Cloud
+A822,google cloud platform,S210,Google Cloud
+A823,gcloud,S210,Google Cloud
+A824,aws sagemaker,S211,AWS SageMaker
+A825,awssagemaker,S211,AWS SageMaker
+A826,sagemaker,S211,AWS SageMaker
+A827,amazon sagemaker,S211,AWS SageMaker
+A828,vertex ai,S212,Vertex AI
+A829,vertexai,S212,Vertex AI
+A830,google vertex ai,S212,Vertex AI
+A831,azure machine learning,S213,Azure Machine Learning
+A832,azuremachinelearning,S213,Azure Machine Learning
+A833,azure ml,S213,Azure Machine Learning
+A834,azureml,S213,Azure Machine Learning
+A835,cloud security,S214,Cloud Security
+A836,cloudsecurity,S214,Cloud Security
+A837,aws security,S214,Cloud Security
+A838,cloud security posture,S214,Cloud Security
+A839,iam,S214,Cloud Security
+A840,network security,S215,Network Security
+A841,networksecurity,S215,Network Security
+A842,firewalls,S215,Network Security
+A843,vpn,S215,Network Security
+A844,ids/ips,S215,Network Security
+A845,network defense,S215,Network Security
+A846,web security,S216,Web Security
+A847,websecurity,S216,Web Security
+A848,web application security,S216,Web Security
+A849,xss,S216,Web Security
+A850,csrf,S216,Web Security
+A851,sql injection,S216,Web Security
+A852,appsec,S216,Web Security
+A853,owasp,S217,OWASP
+A854,owasp top 10,S217,OWASP
+A855,owasp top ten,S217,OWASP
+A856,cryptography,S218,Cryptography
+A857,encryption,S218,Cryptography
+A858,tls,S218,Cryptography
+A859,ssl,S218,Cryptography
+A860,pki,S218,Cryptography
+A861,hashing,S218,Cryptography
+A862,penetration testing,S219,Penetration Testing
+A863,penetrationtesting,S219,Penetration Testing
+A864,pentesting,S219,Penetration Testing
+A865,pen testing,S219,Penetration Testing
+A866,pentest,S219,Penetration Testing
+A867,ethical hacking,S220,Ethical Hacking
+A868,ethicalhacking,S220,Ethical Hacking
+A869,ethical hacker,S220,Ethical Hacking
+A870,white hat hacking,S220,Ethical Hacking
+A871,security testing,S221,Security Testing
+A872,securitytesting,S221,Security Testing
+A873,vulnerability assessment,S221,Security Testing
+A874,sast,S221,Security Testing
+A875,dast,S221,Security Testing
+A876,security audit,S221,Security Testing
+A877,burp suite,S222,Burp Suite
+A878,burpsuite,S222,Burp Suite
+A879,burp,S222,Burp Suite
+A880,nmap,S223,Nmap
+A881,nmap scanning,S223,Nmap
+A882,wireshark,S224,Wireshark
+A883,packet analysis,S224,Wireshark
+A884,packet sniffing,S224,Wireshark
+A885,metasploit,S225,Metasploit
+A886,metasploit framework,S225,Metasploit
+A887,msfconsole,S225,Metasploit
+A888,siem,S226,SIEM
+A889,splunk,S226,SIEM
+A890,security information and event management,S226,SIEM
+A891,siem tools,S226,SIEM
+A892,incident response,S227,Incident Response
+A893,incidentresponse,S227,Incident Response
+A894,security incident response,S227,Incident Response
+A895,dfir,S227,Incident Response
+A896,malware analysis,S228,Malware Analysis
+A897,malwareanalysis,S228,Malware Analysis
+A898,reverse engineering malware,S228,Malware Analysis
+A899,malware reverse engineering,S228,Malware Analysis
+A900,digital forensics,S229,Digital Forensics
+A901,digitalforensics,S229,Digital Forensics
+A902,computer forensics,S229,Digital Forensics
+A903,forensics,S229,Digital Forensics
+A904,threat modeling,S230,Threat Modeling
+A905,threatmodeling,S230,Threat Modeling
+A906,stride,S230,Threat Modeling
+A907,threat analysis,S230,Threat Modeling
+A908,security compliance,S231,Security Compliance
+A909,securitycompliance,S231,Security Compliance
+A910,iso 27001,S231,Security Compliance
+A911,soc 2,S231,Security Compliance
+A912,gdpr,S231,Security Compliance
+A913,grc,S231,Security Compliance
+A914,compliance,S231,Security Compliance
+A915,devsecops,S232,DevSecOps
+A916,devsecops practices,S232,DevSecOps
+A917,shift left security,S232,DevSecOps
+A918,android development,S233,Android Development
+A919,androiddevelopment,S233,Android Development
+A920,android,S233,Android Development
+A921,android sdk,S233,Android Development
+A922,android studio,S233,Android Development
+A923,android app development,S233,Android Development
+A924,jetpack compose,S234,Jetpack Compose
+A925,jetpackcompose,S234,Jetpack Compose
+A926,compose,S234,Jetpack Compose
+A927,android compose,S234,Jetpack Compose
+A928,ios development,S235,iOS Development
+A929,iosdevelopment,S235,iOS Development
+A930,ios,S235,iOS Development
+A931,ios app development,S235,iOS Development
+A932,xcode,S235,iOS Development
+A933,swiftui,S236,SwiftUI
+A934,swift ui,S236,SwiftUI
+A935,flutter,S237,Flutter
+A936,flutter sdk,S237,Flutter
+A937,flutter dart,S237,Flutter
+A938,react native,S238,React Native
+A939,reactnative,S238,React Native
+A940,mobile app testing,S239,Mobile App Testing
+A941,mobileapptesting,S239,Mobile App Testing
+A942,appium,S239,Mobile App Testing
+A943,mobile testing,S239,Mobile App Testing
+A944,software testing,S240,Software Testing
+A945,softwaretesting,S240,Software Testing
+A946,manual testing,S240,Software Testing
+A947,test cases,S240,Software Testing
+A948,test design,S240,Software Testing
+A949,qa fundamentals,S240,Software Testing
+A950,software testing life cycle,S240,Software Testing
+A951,stlc,S240,Software Testing
+A952,unit testing,S241,Unit Testing
+A953,unittesting,S241,Unit Testing
+A954,unit tests,S241,Unit Testing
+A955,tdd,S241,Unit Testing
+A956,test driven development,S241,Unit Testing
+A957,pytest,S242,pytest
+A958,py.test,S242,pytest
+A959,pytest framework,S242,pytest
+A960,junit,S243,JUnit
+A961,junit5,S243,JUnit
+A962,junit 5,S243,JUnit
+A963,selenium,S244,Selenium
+A964,selenium webdriver,S244,Selenium
+A965,selenium testing,S244,Selenium
+A966,playwright,S245,Playwright
+A967,playwright testing,S245,Playwright
+A968,cypress,S246,Cypress
+A969,cypress.io,S246,Cypress
+A970,postman,S247,Postman
+A971,postman api,S247,Postman
+A972,test automation,S248,Test Automation
+A973,testautomation,S248,Test Automation
+A974,automation testing,S248,Test Automation
+A975,qa automation,S248,Test Automation
+A976,test automation frameworks,S248,Test Automation
+A977,performance testing,S249,Performance Testing
+A978,performancetesting,S249,Performance Testing
+A979,jmeter,S249,Performance Testing
+A980,load testing,S249,Performance Testing
+A981,stress testing,S249,Performance Testing
+A982,k6,S249,Performance Testing
+A983,agile and scrum,S250,Agile and Scrum
+A984,agileandscrum,S250,Agile and Scrum
+A985,agile,S250,Agile and Scrum
+A986,scrum,S250,Agile and Scrum
+A987,kanban,S250,Agile and Scrum
+A988,sprint planning,S250,Agile and Scrum
+A989,jira,S251,Jira
+A990,jira software,S251,Jira
+A991,atlassian jira,S251,Jira
+A992,requirements analysis,S252,Requirements Analysis
+A993,requirementsanalysis,S252,Requirements Analysis
+A994,requirement gathering,S252,Requirements Analysis
+A995,brd,S252,Requirements Analysis
+A996,user stories,S252,Requirements Analysis
+A997,business requirements,S252,Requirements Analysis
+A998,srs,S252,Requirements Analysis
+A999,business analysis,S253,Business Analysis
+A1000,businessanalysis,S253,Business Analysis
+A1001,business analytics,S253,Business Analysis
+A1002,process analysis,S253,Business Analysis
+A1003,process modeling,S253,Business Analysis
+A1004,bpmn,S253,Business Analysis
+A1005,product management,S254,Product Management
+A1006,productmanagement,S254,Product Management
+A1007,product manager skills,S254,Product Management
+A1008,roadmapping,S254,Product Management
+A1009,product roadmap,S254,Product Management
+A1010,project management,S255,Project Management
+A1011,projectmanagement,S255,Project Management
+A1012,pmp,S255,Project Management
+A1013,project planning,S255,Project Management
+A1014,project coordination,S255,Project Management
+A1015,technical writing,S256,Technical Writing
+A1016,technicalwriting,S256,Technical Writing
+A1017,documentation writing,S256,Technical Writing
+A1018,api documentation,S256,Technical Writing
+A1019,communication skills,S257,Communication Skills
+A1020,communicationskills,S257,Communication Skills
+A1021,communication,S257,Communication Skills
+A1022,presentation skills,S257,Communication Skills
+A1023,stakeholder communication,S257,Communication Skills
+A1024,problem solving,S258,Problem Solving
+A1025,problemsolving,S258,Problem Solving
+A1026,analytical thinking,S258,Problem Solving
+A1027,critical thinking,S258,Problem Solving
+A1028,ui/ux design,S259,UI/UX Design
+A1029,ui/uxdesign,S259,UI/UX Design
+A1030,ui ux design,S259,UI/UX Design
+A1031,ux design,S259,UI/UX Design
+A1032,ui design,S259,UI/UX Design
+A1033,user experience,S259,UI/UX Design
+A1034,user interface design,S259,UI/UX Design
+A1035,wireframing,S259,UI/UX Design
+A1036,figma,S260,Figma
+A1037,figma design,S260,Figma
+A1038,figma prototyping,S260,Figma
+A1039,user research,S261,User Research
+A1040,userresearch,S261,User Research
+A1041,usability testing,S261,User Research
+A1042,ux research,S261,User Research
+A1043,unity,S262,Unity
+A1044,unity3d,S262,Unity
+A1045,unity engine,S262,Unity
+A1046,unreal engine,S263,Unreal Engine
+A1047,unrealengine,S263,Unreal Engine
+A1048,ue5,S263,Unreal Engine
+A1049,unreal,S263,Unreal Engine
+A1050,unreal engine 5,S263,Unreal Engine
+A1051,game development,S264,Game Development
+A1052,gamedevelopment,S264,Game Development
+A1053,game programming,S264,Game Development
+A1054,game dev,S264,Game Development
+A1055,gamedev,S264,Game Development
+A1056,solidity,S265,Solidity
+A1057,solidity smart contracts,S265,Solidity
+A1058,blockchain,S266,Blockchain
+A1059,blockchain technology,S266,Blockchain
+A1060,web3,S266,Blockchain
+A1061,smart contracts,S266,Blockchain
+A1062,ethereum,S266,Blockchain
+A1063,embedded systems,S267,Embedded Systems
+A1064,embeddedsystems,S267,Embedded Systems
+A1065,embedded c,S267,Embedded Systems
+A1066,embedded programming,S267,Embedded Systems
+A1067,microcontrollers,S267,Embedded Systems
+A1068,firmware,S267,Embedded Systems
+A1069,arduino,S268,Arduino
+A1070,arduino ide,S268,Arduino
+A1071,arduino programming,S268,Arduino
+A1072,raspberry pi,S269,Raspberry Pi
+A1073,raspberrypi,S269,Raspberry Pi
+A1074,rpi,S269,Raspberry Pi
+A1075,iot,S270,IoT
+A1076,internet of things,S270,IoT
+A1077,iot development,S270,IoT
+A1078,robotics,S271,Robotics
+A1079,ros,S271,Robotics
+A1080,ros2,S271,Robotics
+A1081,robot operating system,S271,Robotics
+A1082,edge ai,S272,Edge AI
+A1083,edgeai,S272,Edge AI
+A1084,tinyml,S272,Edge AI
+A1085,tensorflow lite,S272,Edge AI
+A1086,tflite,S272,Edge AI
+A1087,on-device ml,S272,Edge AI
+A1088,quantum computing,S273,Quantum Computing
+A1089,quantumcomputing,S273,Quantum Computing
+A1090,qiskit,S273,Quantum Computing
+A1091,quantum programming,S273,Quantum Computing
+A1092,maven,S274,Maven
+A1093,apache maven,S274,Maven
+A1094,maven build,S274,Maven
+A1095,gradle,S274,Maven
+A1096,mqtt,S275,MQTT
+A1097,mqtt protocol,S275,MQTT
+A1098,mosquitto,S275,MQTT

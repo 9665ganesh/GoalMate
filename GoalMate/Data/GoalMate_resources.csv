@@ -1,0 +1,666 @@
+﻿resource_id,skill_id,title,resource_type,platform,level,url,documentation_url,free,estimated_hours,video_url,video_search_url,language,url_check
+R001,S001,Python Official Tutorial,Documentation,Python,Beginner,https://docs.python.org/3/tutorial/,https://docs.python.org/3/,Yes,20,,,English,unverified
+R002,S002,NumPy Learn,Tutorial,NumPy,Beginner,https://numpy.org/learn/,https://numpy.org/doc/stable/,Yes,10,,,English,unverified
+R003,S003,10 minutes to pandas,Tutorial,pandas,Beginner,https://pandas.pydata.org/docs/user_guide/10min.html,https://pandas.pydata.org/docs/,Yes,8,,,English,unverified
+R004,S004,PostgreSQL SQL Tutorial,Documentation,PostgreSQL,Beginner,https://www.postgresql.org/docs/current/tutorial-sql.html,https://www.postgresql.org/docs/current/,Yes,15,,,English,unverified
+R005,S006,Scikit-learn User Guide,Documentation,scikit-learn,Intermediate,https://scikit-learn.org/stable/user_guide.html,https://scikit-learn.org/stable/documentation.html,Yes,30,,,English,unverified
+R006,S007,PyTorch Tutorials,Tutorial,PyTorch,Intermediate,https://docs.pytorch.org/tutorials/,https://docs.pytorch.org/docs/stable/,Yes,30,,,English,unverified
+R007,S008,Hugging Face NLP Course,Course,Hugging Face,Intermediate,https://huggingface.co/learn/nlp-course/chapter1/1,https://huggingface.co/docs/transformers/index,Yes,40,,,English,unverified
+R008,S009,OpenCV Python Tutorials,Tutorial,OpenCV,Intermediate,https://docs.opencv.org/4.x/d6/d00/tutorial_py_root.html,https://docs.opencv.org/4.x/,Yes,25,,,English,unverified
+R009,S010,FastAPI Tutorial,Documentation,FastAPI,Intermediate,https://fastapi.tiangolo.com/tutorial/,https://fastapi.tiangolo.com/,Yes,18,,,English,unverified
+R010,S011,React Learn,Tutorial,React,Intermediate,https://react.dev/learn,https://react.dev/learn,Yes,20,,,English,unverified
+R011,S012,GitHub Skills,Course,GitHub,Beginner,https://skills.github.com/,https://docs.github.com/en/get-started/start-your-journey,Yes,12,,,English,unverified
+R012,S013,Docker Get Started,Tutorial,Docker,Intermediate,https://docs.docker.com/get-started/,https://docs.docker.com/,Yes,18,,,English,unverified
+R013,S014,LangChain RAG Concepts,Documentation,LangChain,Intermediate,https://python.langchain.com/docs/concepts/rag/,https://python.langchain.com/docs/concepts/rag/,Yes,20,,,English,unverified
+R014,S015,Transformers Documentation,Documentation,Hugging Face,Intermediate,https://huggingface.co/docs/transformers/index,https://huggingface.co/docs/transformers/index,Yes,30,,,English,unverified
+R015,S016,SciPy Statistics Tutorial,Tutorial,SciPy,Intermediate,https://docs.scipy.org/doc/scipy/tutorial/stats.html,https://docs.scipy.org/doc/scipy/tutorial/stats.html,Yes,18,,,English,unverified
+R016,S017,Flask Quickstart,Documentation,Flask,Beginner,https://flask.palletsprojects.com/en/stable/quickstart/,https://flask.palletsprojects.com/en/stable/,Yes,12,,,English,unverified
+R017,S018,Matplotlib Getting Started,Tutorial,Matplotlib,Beginner,https://matplotlib.org/stable/users/explain/quick_start.html,https://matplotlib.org/stable/users/index.html,Yes,10,,,English,unverified
+R018,S019,PostgreSQL Documentation,Documentation,PostgreSQL,Intermediate,https://www.postgresql.org/docs/current/,https://www.postgresql.org/docs/current/,Yes,15,,,English,unverified
+R019,S020,MLflow Machine Learning Guide,Documentation,MLflow,Advanced,https://mlflow.org/docs/latest/ml/,https://mlflow.org/docs/latest/ml/,Yes,25,,,English,unverified
+R020,S005,Scikit-learn Intro to ML,Course,scikit-learn,Intermediate,https://scikit-learn.org/stable/getting_started.html,https://scikit-learn.org/stable/user_guide.html,Yes,22,,,English,unverified
+R021,S001,Python Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Python+full+course,English,unverified
+R022,S001,Python Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Python+crash+course,English,unverified
+R023,S001,Python Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Python+project+tutorial+playlist,English,unverified
+R024,S002,NumPy Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=NumPy+full+course,English,unverified
+R025,S002,NumPy Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=NumPy+crash+course,English,unverified
+R026,S002,NumPy Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=NumPy+project+tutorial+playlist,English,unverified
+R027,S003,Pandas Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Pandas+full+course,English,unverified
+R028,S003,Pandas Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Pandas+crash+course,English,unverified
+R029,S003,Pandas Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Pandas+project+tutorial+playlist,English,unverified
+R030,S004,SQL Official Documentation,Documentation,postgresql.org,Beginner,https://www.postgresql.org/docs/current/sql.html,https://www.postgresql.org/docs/current/sql.html,Yes,10,,,English,unverified
+R031,S004,SQL Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=SQL+full+course,English,unverified
+R032,S004,SQL Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=SQL+crash+course,English,unverified
+R033,S004,SQL Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=SQL+project+tutorial+playlist,English,unverified
+R034,S005,Machine Learning Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Machine+Learning+full+course,English,unverified
+R035,S005,Machine Learning Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Machine+Learning+crash+course,English,unverified
+R036,S005,Machine Learning Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Machine+Learning+project+tutorial+playlist,English,unverified
+R037,S006,Scikit-learn Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Scikit-learn+full+course,English,unverified
+R038,S006,Scikit-learn Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Scikit-learn+crash+course,English,unverified
+R039,S006,Scikit-learn Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Scikit-learn+project+tutorial+playlist,English,unverified
+R040,S007,PyTorch Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=PyTorch+full+course,English,unverified
+R041,S007,PyTorch Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=PyTorch+crash+course,English,unverified
+R042,S007,PyTorch Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=PyTorch+project+tutorial+playlist,English,unverified
+R043,S008,NLP Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=NLP+full+course,English,unverified
+R044,S008,NLP Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=NLP+crash+course,English,unverified
+R045,S008,NLP Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=NLP+project+tutorial+playlist,English,unverified
+R046,S009,Computer Vision Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Computer+Vision+full+course,English,unverified
+R047,S009,Computer Vision Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Computer+Vision+crash+course,English,unverified
+R048,S009,Computer Vision Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Computer+Vision+project+tutorial+playlist,English,unverified
+R049,S010,FastAPI Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=FastAPI+full+course,English,unverified
+R050,S010,FastAPI Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=FastAPI+crash+course,English,unverified
+R051,S010,FastAPI Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=FastAPI+project+tutorial+playlist,English,unverified
+R052,S011,React Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=React+full+course,English,unverified
+R053,S011,React Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=React+crash+course,English,unverified
+R054,S011,React Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=React+project+tutorial+playlist,English,unverified
+R055,S012,Git/GitHub Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Git%2FGitHub+full+course,English,unverified
+R056,S012,Git/GitHub Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Git%2FGitHub+crash+course,English,unverified
+R057,S012,Git/GitHub Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Git%2FGitHub+project+tutorial+playlist,English,unverified
+R058,S013,Docker Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Docker+full+course,English,unverified
+R059,S013,Docker Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Docker+crash+course,English,unverified
+R060,S013,Docker Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Docker+project+tutorial+playlist,English,unverified
+R061,S014,RAG Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=RAG+full+course,English,unverified
+R062,S014,RAG Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=RAG+crash+course,English,unverified
+R063,S014,RAG Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=RAG+project+tutorial+playlist,English,unverified
+R064,S015,LLM Application Development Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=LLM+Application+Development+full+course,English,unverified
+R065,S016,Statistics Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Statistics+full+course,English,unverified
+R066,S016,Statistics Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Statistics+crash+course,English,unverified
+R067,S016,Statistics Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Statistics+project+tutorial+playlist,English,unverified
+R068,S017,Flask Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Flask+full+course,English,unverified
+R069,S018,Matplotlib Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Matplotlib+full+course,English,unverified
+R070,S019,PostgreSQL Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=PostgreSQL+full+course,English,unverified
+R071,S019,PostgreSQL Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=PostgreSQL+crash+course,English,unverified
+R072,S019,PostgreSQL Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=PostgreSQL+project+tutorial+playlist,English,unverified
+R073,S020,MLOps Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=MLOps+full+course,English,unverified
+R074,S020,MLOps Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=MLOps+crash+course,English,unverified
+R075,S020,MLOps Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Advanced,,,Yes,10,,https://www.youtube.com/results?search_query=MLOps+project+tutorial+playlist,English,unverified
+R076,S021,C Official Documentation,Documentation,en.cppreference.com,Beginner,https://en.cppreference.com/w/c,https://en.cppreference.com/w/c,Yes,10,,,English,unverified
+R077,S021,C Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=C+full+course,English,unverified
+R078,S021,C Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=C+crash+course,English,unverified
+R079,S021,C Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=C+project+tutorial+playlist,English,unverified
+R080,S022,C++ Official Documentation,Documentation,en.cppreference.com,Intermediate,https://en.cppreference.com/w/cpp,https://en.cppreference.com/w/cpp,Yes,20,,,English,unverified
+R081,S022,C++ Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=C%2B%2B+full+course,English,unverified
+R082,S022,C++ Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=C%2B%2B+crash+course,English,unverified
+R083,S022,C++ Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=C%2B%2B+project+tutorial+playlist,English,unverified
+R084,S023,Java Official Documentation,Documentation,docs.oracle.com,Intermediate,https://docs.oracle.com/en/java/javase/,https://docs.oracle.com/en/java/javase/,Yes,20,,,English,unverified
+R085,S023,Java Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Java+full+course,English,unverified
+R086,S023,Java Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Java+crash+course,English,unverified
+R087,S023,Java Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Java+project+tutorial+playlist,English,unverified
+R088,S024,JavaScript Official Documentation,Documentation,developer.mozilla.org,Beginner,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,Yes,10,,,English,unverified
+R089,S024,JavaScript Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=JavaScript+full+course,English,unverified
+R090,S024,JavaScript Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=JavaScript+crash+course,English,unverified
+R091,S024,JavaScript Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=JavaScript+project+tutorial+playlist,English,unverified
+R092,S025,TypeScript Official Documentation,Documentation,typescriptlang.org,Intermediate,https://www.typescriptlang.org/docs/,https://www.typescriptlang.org/docs/,Yes,20,,,English,unverified
+R093,S025,TypeScript Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=TypeScript+full+course,English,unverified
+R094,S025,TypeScript Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=TypeScript+crash+course,English,unverified
+R095,S025,TypeScript Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=TypeScript+project+tutorial+playlist,English,unverified
+R096,S026,Go Official Documentation,Documentation,go.dev,Intermediate,https://go.dev/doc/,https://go.dev/doc/,Yes,20,,,English,unverified
+R097,S026,Go Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Go+full+course,English,unverified
+R098,S026,Go Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Go+crash+course,English,unverified
+R099,S026,Go Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Go+project+tutorial+playlist,English,unverified
+R100,S027,Rust Official Documentation,Documentation,doc.rust-lang.org,Advanced,https://doc.rust-lang.org/book/,https://doc.rust-lang.org/book/,Yes,30,,,English,unverified
+R101,S027,Rust Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Rust+full+course,English,unverified
+R102,S027,Rust Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Rust+crash+course,English,unverified
+R103,S027,Rust Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Advanced,,,Yes,10,,https://www.youtube.com/results?search_query=Rust+project+tutorial+playlist,English,unverified
+R104,S028,Kotlin Official Documentation,Documentation,kotlinlang.org,Intermediate,https://kotlinlang.org/docs/home.html,https://kotlinlang.org/docs/home.html,Yes,20,,,English,unverified
+R105,S028,Kotlin Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Kotlin+full+course,English,unverified
+R106,S028,Kotlin Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Kotlin+crash+course,English,unverified
+R107,S028,Kotlin Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Kotlin+project+tutorial+playlist,English,unverified
+R108,S029,Swift Official Documentation,Documentation,swift.org,Intermediate,https://www.swift.org/documentation/,https://www.swift.org/documentation/,Yes,20,,,English,unverified
+R109,S029,Swift Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Swift+full+course,English,unverified
+R110,S029,Swift Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Swift+crash+course,English,unverified
+R111,S029,Swift Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Swift+project+tutorial+playlist,English,unverified
+R112,S030,PHP Official Documentation,Documentation,php.net,Beginner,https://www.php.net/docs.php,https://www.php.net/docs.php,Yes,10,,,English,unverified
+R113,S030,PHP Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=PHP+full+course,English,unverified
+R114,S030,PHP Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=PHP+crash+course,English,unverified
+R115,S030,PHP Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=PHP+project+tutorial+playlist,English,unverified
+R116,S031,Ruby Official Documentation,Documentation,ruby-lang.org,Beginner,https://www.ruby-lang.org/en/documentation/,https://www.ruby-lang.org/en/documentation/,Yes,10,,,English,unverified
+R117,S031,Ruby Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Ruby+full+course,English,unverified
+R118,S032,C# Official Documentation,Documentation,learn.microsoft.com,Intermediate,https://learn.microsoft.com/en-us/dotnet/csharp/,https://learn.microsoft.com/en-us/dotnet/csharp/,Yes,20,,,English,unverified
+R119,S032,C# Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=C%23+full+course,English,unverified
+R120,S032,C# Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=C%23+crash+course,English,unverified
+R121,S032,C# Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=C%23+project+tutorial+playlist,English,unverified
+R122,S033,Scala Official Documentation,Documentation,docs.scala-lang.org,Advanced,https://docs.scala-lang.org/,https://docs.scala-lang.org/,Yes,30,,,English,unverified
+R123,S033,Scala Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Scala+full+course,English,unverified
+R124,S034,R Official Documentation,Documentation,cran.r-project.org,Intermediate,https://cran.r-project.org/manuals.html,https://cran.r-project.org/manuals.html,Yes,20,,,English,unverified
+R125,S034,R Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=R+full+course,English,unverified
+R126,S035,Dart Official Documentation,Documentation,dart.dev,Intermediate,https://dart.dev/guides,https://dart.dev/guides,Yes,20,,,English,unverified
+R127,S035,Dart Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Dart+full+course,English,unverified
+R128,S036,Bash Official Documentation,Documentation,gnu.org,Beginner,https://www.gnu.org/software/bash/manual/,https://www.gnu.org/software/bash/manual/,Yes,10,,,English,unverified
+R129,S036,Bash Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Bash+full+course,English,unverified
+R130,S037,MATLAB Official Documentation,Documentation,mathworks.com,Intermediate,https://www.mathworks.com/help/matlab/,https://www.mathworks.com/help/matlab/,Yes,20,,,English,unverified
+R131,S037,MATLAB Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=MATLAB+full+course,English,unverified
+R132,S038,Data Structures Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Data+Structures+full+course,English,unverified
+R133,S038,Data Structures Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Data+Structures+crash+course,English,unverified
+R134,S038,Data Structures Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Data+Structures+project+tutorial+playlist,English,unverified
+R135,S039,Algorithms Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Algorithms+full+course,English,unverified
+R136,S039,Algorithms Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Algorithms+crash+course,English,unverified
+R137,S039,Algorithms Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Algorithms+project+tutorial+playlist,English,unverified
+R138,S040,Object-Oriented Programming Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Object-Oriented+Programming+full+course,English,unverified
+R139,S041,Design Patterns Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Design+Patterns+full+course,English,unverified
+R140,S042,System Design Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=System+Design+full+course,English,unverified
+R141,S042,System Design Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=System+Design+crash+course,English,unverified
+R142,S042,System Design Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Advanced,,,Yes,10,,https://www.youtube.com/results?search_query=System+Design+project+tutorial+playlist,English,unverified
+R143,S043,Computer Networks Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Computer+Networks+full+course,English,unverified
+R144,S044,Operating Systems Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Operating+Systems+full+course,English,unverified
+R145,S045,Database Design Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Database+Design+full+course,English,unverified
+R146,S046,Linear Algebra Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Linear+Algebra+full+course,English,unverified
+R147,S047,Calculus Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Calculus+full+course,English,unverified
+R148,S048,Probability Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Probability+full+course,English,unverified
+R149,S049,Exploratory Data Analysis Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Exploratory+Data+Analysis+full+course,English,unverified
+R150,S050,Data Cleaning Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Data+Cleaning+full+course,English,unverified
+R151,S051,Feature Engineering Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Feature+Engineering+full+course,English,unverified
+R152,S052,A/B Testing Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=A%2FB+Testing+full+course,English,unverified
+R153,S053,Hypothesis Testing Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Hypothesis+Testing+full+course,English,unverified
+R154,S054,Time Series Analysis Official Documentation,Documentation,statsmodels.org,Advanced,https://www.statsmodels.org/stable/index.html,https://www.statsmodels.org/stable/index.html,Yes,30,,,English,unverified
+R155,S054,Time Series Analysis Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Time+Series+Analysis+full+course,English,unverified
+R156,S055,Seaborn Official Documentation,Documentation,seaborn.pydata.org,Beginner,https://seaborn.pydata.org/,https://seaborn.pydata.org/,Yes,10,,,English,unverified
+R157,S055,Seaborn Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Seaborn+full+course,English,unverified
+R158,S056,Plotly Official Documentation,Documentation,plotly.com,Intermediate,https://plotly.com/python/,https://plotly.com/python/,Yes,20,,,English,unverified
+R159,S056,Plotly Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Plotly+full+course,English,unverified
+R160,S057,Power BI Official Documentation,Documentation,learn.microsoft.com,Beginner,https://learn.microsoft.com/en-us/power-bi/,https://learn.microsoft.com/en-us/power-bi/,Yes,10,,,English,unverified
+R161,S057,Power BI Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Power+BI+full+course,English,unverified
+R162,S057,Power BI Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Power+BI+crash+course,English,unverified
+R163,S057,Power BI Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Power+BI+project+tutorial+playlist,English,unverified
+R164,S058,Tableau Official Documentation,Documentation,help.tableau.com,Beginner,https://help.tableau.com/current/pro/desktop/en-us/default.htm,https://help.tableau.com/current/pro/desktop/en-us/default.htm,Yes,10,,,English,unverified
+R165,S058,Tableau Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Tableau+full+course,English,unverified
+R166,S058,Tableau Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Tableau+crash+course,English,unverified
+R167,S058,Tableau Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Tableau+project+tutorial+playlist,English,unverified
+R168,S059,Microsoft Excel Official Documentation,Documentation,support.microsoft.com,Beginner,https://support.microsoft.com/excel,https://support.microsoft.com/excel,Yes,10,,,English,unverified
+R169,S059,Microsoft Excel Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Microsoft+Excel+full+course,English,unverified
+R170,S059,Microsoft Excel Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Microsoft+Excel+crash+course,English,unverified
+R171,S059,Microsoft Excel Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Microsoft+Excel+project+tutorial+playlist,English,unverified
+R172,S060,Data Storytelling Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Data+Storytelling+full+course,English,unverified
+R173,S061,Streamlit Official Documentation,Documentation,docs.streamlit.io,Beginner,https://docs.streamlit.io/,https://docs.streamlit.io/,Yes,10,,,English,unverified
+R174,S061,Streamlit Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Streamlit+full+course,English,unverified
+R175,S062,Gradio Official Documentation,Documentation,gradio.app,Beginner,https://www.gradio.app/docs,https://www.gradio.app/docs,Yes,10,,,English,unverified
+R176,S062,Gradio Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Gradio+full+course,English,unverified
+R177,S063,Polars Official Documentation,Documentation,docs.pola.rs,Intermediate,https://docs.pola.rs/,https://docs.pola.rs/,Yes,20,,,English,unverified
+R178,S063,Polars Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Polars+full+course,English,unverified
+R179,S064,Dask Official Documentation,Documentation,docs.dask.org,Advanced,https://docs.dask.org/,https://docs.dask.org/,Yes,30,,,English,unverified
+R180,S064,Dask Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Dask+full+course,English,unverified
+R181,S065,Ray Official Documentation,Documentation,docs.ray.io,Advanced,https://docs.ray.io/,https://docs.ray.io/,Yes,30,,,English,unverified
+R182,S065,Ray Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Ray+full+course,English,unverified
+R183,S066,Deep Learning Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Deep+Learning+full+course,English,unverified
+R184,S066,Deep Learning Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Deep+Learning+crash+course,English,unverified
+R185,S066,Deep Learning Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Deep+Learning+project+tutorial+playlist,English,unverified
+R186,S067,TensorFlow Official Documentation,Documentation,tensorflow.org,Intermediate,https://www.tensorflow.org/learn,https://www.tensorflow.org/learn,Yes,20,,,English,unverified
+R187,S067,TensorFlow Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=TensorFlow+full+course,English,unverified
+R188,S067,TensorFlow Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=TensorFlow+crash+course,English,unverified
+R189,S067,TensorFlow Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=TensorFlow+project+tutorial+playlist,English,unverified
+R190,S068,Keras Official Documentation,Documentation,keras.io,Beginner,https://keras.io/guides/,https://keras.io/guides/,Yes,10,,,English,unverified
+R191,S068,Keras Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Keras+full+course,English,unverified
+R192,S069,JAX Official Documentation,Documentation,docs.jax.dev,Advanced,https://docs.jax.dev/,https://docs.jax.dev/,Yes,30,,,English,unverified
+R193,S069,JAX Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=JAX+full+course,English,unverified
+R194,S070,Convolutional Neural Networks Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Convolutional+Neural+Networks+full+course,English,unverified
+R195,S071,Recurrent Neural Networks Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Recurrent+Neural+Networks+full+course,English,unverified
+R196,S072,Transformers Official Documentation,Documentation,huggingface.co,Advanced,https://huggingface.co/docs/transformers/index,https://huggingface.co/docs/transformers/index,Yes,30,,,English,unverified
+R197,S072,Transformers Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Transformers+full+course,English,unverified
+R198,S072,Transformers Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Transformers+crash+course,English,unverified
+R199,S072,Transformers Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Advanced,,,Yes,10,,https://www.youtube.com/results?search_query=Transformers+project+tutorial+playlist,English,unverified
+R200,S073,Hugging Face Official Documentation,Documentation,huggingface.co,Intermediate,https://huggingface.co/docs,https://huggingface.co/docs,Yes,20,,,English,unverified
+R201,S073,Hugging Face Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Hugging+Face+full+course,English,unverified
+R202,S074,Reinforcement Learning Official Documentation,Documentation,gymnasium.farama.org,Advanced,https://gymnasium.farama.org/,https://gymnasium.farama.org/,Yes,30,,,English,unverified
+R203,S074,Reinforcement Learning Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Reinforcement+Learning+full+course,English,unverified
+R204,S074,Reinforcement Learning Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Reinforcement+Learning+crash+course,English,unverified
+R205,S074,Reinforcement Learning Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Advanced,,,Yes,10,,https://www.youtube.com/results?search_query=Reinforcement+Learning+project+tutorial+playlist,English,unverified
+R206,S075,Generative Adversarial Networks Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Generative+Adversarial+Networks+full+course,English,unverified
+R207,S076,Diffusion Models Official Documentation,Documentation,huggingface.co,Advanced,https://huggingface.co/docs/diffusers,https://huggingface.co/docs/diffusers,Yes,30,,,English,unverified
+R208,S076,Diffusion Models Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Diffusion+Models+full+course,English,unverified
+R209,S077,Autoencoders Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Autoencoders+full+course,English,unverified
+R210,S078,Graph Neural Networks Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Graph+Neural+Networks+full+course,English,unverified
+R211,S079,Unsupervised Learning Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Unsupervised+Learning+full+course,English,unverified
+R212,S080,Supervised Learning Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Supervised+Learning+full+course,English,unverified
+R213,S081,Ensemble Methods Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Ensemble+Methods+full+course,English,unverified
+R214,S082,XGBoost Official Documentation,Documentation,xgboost.readthedocs.io,Intermediate,https://xgboost.readthedocs.io/,https://xgboost.readthedocs.io/,Yes,20,,,English,unverified
+R215,S082,XGBoost Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=XGBoost+full+course,English,unverified
+R216,S083,LightGBM Official Documentation,Documentation,lightgbm.readthedocs.io,Intermediate,https://lightgbm.readthedocs.io/,https://lightgbm.readthedocs.io/,Yes,20,,,English,unverified
+R217,S083,LightGBM Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=LightGBM+full+course,English,unverified
+R218,S084,Model Evaluation Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Model+Evaluation+full+course,English,unverified
+R219,S085,Hyperparameter Tuning Official Documentation,Documentation,optuna.readthedocs.io,Intermediate,https://optuna.readthedocs.io/,https://optuna.readthedocs.io/,Yes,20,,,English,unverified
+R220,S085,Hyperparameter Tuning Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Hyperparameter+Tuning+full+course,English,unverified
+R221,S086,Explainable AI Official Documentation,Documentation,shap.readthedocs.io,Advanced,https://shap.readthedocs.io/,https://shap.readthedocs.io/,Yes,30,,,English,unverified
+R222,S086,Explainable AI Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Explainable+AI+full+course,English,unverified
+R223,S087,Recommender Systems Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Recommender+Systems+full+course,English,unverified
+R224,S088,Anomaly Detection Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Anomaly+Detection+full+course,English,unverified
+R225,S089,spaCy Official Documentation,Documentation,spacy.io,Intermediate,https://spacy.io/usage,https://spacy.io/usage,Yes,20,,,English,unverified
+R226,S089,spaCy Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=spaCy+full+course,English,unverified
+R227,S090,NLTK Official Documentation,Documentation,nltk.org,Beginner,https://www.nltk.org/,https://www.nltk.org/,Yes,10,,,English,unverified
+R228,S090,NLTK Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=NLTK+full+course,English,unverified
+R229,S091,Text Classification Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Text+Classification+full+course,English,unverified
+R230,S092,Named Entity Recognition Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Named+Entity+Recognition+full+course,English,unverified
+R231,S093,Machine Translation Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Machine+Translation+full+course,English,unverified
+R232,S094,Speech Recognition Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Speech+Recognition+full+course,English,unverified
+R233,S095,Image Classification Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Image+Classification+full+course,English,unverified
+R234,S096,Object Detection Official Documentation,Documentation,docs.ultralytics.com,Advanced,https://docs.ultralytics.com/,https://docs.ultralytics.com/,Yes,30,,,English,unverified
+R235,S096,Object Detection Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Object+Detection+full+course,English,unverified
+R236,S097,Image Segmentation Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Image+Segmentation+full+course,English,unverified
+R237,S098,Face Recognition Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Face+Recognition+full+course,English,unverified
+R238,S099,OCR Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=OCR+full+course,English,unverified
+R239,S100,Large Language Models Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Large+Language+Models+full+course,English,unverified
+R240,S100,Large Language Models Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Large+Language+Models+crash+course,English,unverified
+R241,S100,Large Language Models Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Advanced,,,Yes,10,,https://www.youtube.com/results?search_query=Large+Language+Models+project+tutorial+playlist,English,unverified
+R242,S101,Generative AI Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Generative+AI+full+course,English,unverified
+R243,S101,Generative AI Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Generative+AI+crash+course,English,unverified
+R244,S101,Generative AI Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Generative+AI+project+tutorial+playlist,English,unverified
+R245,S102,Prompt Engineering Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Prompt+Engineering+full+course,English,unverified
+R246,S102,Prompt Engineering Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Prompt+Engineering+crash+course,English,unverified
+R247,S102,Prompt Engineering Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Prompt+Engineering+project+tutorial+playlist,English,unverified
+R248,S103,Embeddings Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Embeddings+full+course,English,unverified
+R249,S103,Embeddings Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Embeddings+crash+course,English,unverified
+R250,S103,Embeddings Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Embeddings+project+tutorial+playlist,English,unverified
+R251,S104,Vector Databases Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Vector+Databases+full+course,English,unverified
+R252,S104,Vector Databases Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Vector+Databases+crash+course,English,unverified
+R253,S104,Vector Databases Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Vector+Databases+project+tutorial+playlist,English,unverified
+R254,S105,Pinecone Official Documentation,Documentation,docs.pinecone.io,Intermediate,https://docs.pinecone.io/,https://docs.pinecone.io/,Yes,20,,,English,unverified
+R255,S105,Pinecone Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Pinecone+full+course,English,unverified
+R256,S106,ChromaDB Official Documentation,Documentation,docs.trychroma.com,Beginner,https://docs.trychroma.com/,https://docs.trychroma.com/,Yes,10,,,English,unverified
+R257,S106,ChromaDB Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=ChromaDB+full+course,English,unverified
+R258,S107,FAISS Official Documentation,Documentation,github.com,Intermediate,https://github.com/facebookresearch/faiss/wiki,https://github.com/facebookresearch/faiss/wiki,Yes,20,,,English,verified_http_200
+R259,S107,FAISS Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=FAISS+full+course,English,unverified
+R260,S108,LangChain Official Documentation,Documentation,python.langchain.com,Intermediate,https://python.langchain.com/docs/introduction/,https://python.langchain.com/docs/introduction/,Yes,20,,,English,unverified
+R261,S108,LangChain Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=LangChain+full+course,English,unverified
+R262,S108,LangChain Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=LangChain+crash+course,English,unverified
+R263,S108,LangChain Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=LangChain+project+tutorial+playlist,English,unverified
+R264,S109,LlamaIndex Official Documentation,Documentation,docs.llamaindex.ai,Intermediate,https://docs.llamaindex.ai/,https://docs.llamaindex.ai/,Yes,20,,,English,unverified
+R265,S109,LlamaIndex Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=LlamaIndex+full+course,English,unverified
+R266,S110,LangGraph Official Documentation,Documentation,langchain-ai.github.io,Advanced,https://langchain-ai.github.io/langgraph/,https://langchain-ai.github.io/langgraph/,Yes,30,,,English,unverified
+R267,S110,LangGraph Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=LangGraph+full+course,English,unverified
+R268,S111,AI Agents Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=AI+Agents+full+course,English,unverified
+R269,S112,Function Calling Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Function+Calling+full+course,English,unverified
+R270,S113,OpenAI API Official Documentation,Documentation,platform.openai.com,Beginner,https://platform.openai.com/docs,https://platform.openai.com/docs,Yes,10,,,English,unverified
+R271,S113,OpenAI API Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=OpenAI+API+full+course,English,unverified
+R272,S114,Fine-tuning Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Fine-tuning+full+course,English,unverified
+R273,S115,PEFT and LoRA Official Documentation,Documentation,huggingface.co,Advanced,https://huggingface.co/docs/peft,https://huggingface.co/docs/peft,Yes,30,,,English,unverified
+R274,S115,PEFT and LoRA Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=PEFT+and+LoRA+full+course,English,unverified
+R275,S116,LLM Evaluation Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=LLM+Evaluation+full+course,English,unverified
+R276,S117,LLM Serving Official Documentation,Documentation,docs.vllm.ai,Advanced,https://docs.vllm.ai/,https://docs.vllm.ai/,Yes,30,,,English,unverified
+R277,S117,LLM Serving Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=LLM+Serving+full+course,English,unverified
+R278,S118,Multimodal AI Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Multimodal+AI+full+course,English,unverified
+R279,S119,AI Ethics Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=AI+Ethics+full+course,English,unverified
+R280,S120,Weights and Biases Official Documentation,Documentation,docs.wandb.ai,Intermediate,https://docs.wandb.ai/,https://docs.wandb.ai/,Yes,20,,,English,unverified
+R281,S120,Weights and Biases Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Weights+and+Biases+full+course,English,unverified
+R282,S121,DVC Official Documentation,Documentation,dvc.org,Intermediate,https://dvc.org/doc,https://dvc.org/doc,Yes,20,,,English,unverified
+R283,S121,DVC Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=DVC+full+course,English,unverified
+R284,S122,Kubeflow Official Documentation,Documentation,kubeflow.org,Advanced,https://www.kubeflow.org/docs/,https://www.kubeflow.org/docs/,Yes,30,,,English,unverified
+R285,S122,Kubeflow Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Kubeflow+full+course,English,unverified
+R286,S123,ONNX Official Documentation,Documentation,onnx.ai,Advanced,https://onnx.ai/onnx/,https://onnx.ai/onnx/,Yes,30,,,English,unverified
+R287,S123,ONNX Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=ONNX+full+course,English,unverified
+R288,S124,Model Deployment Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Model+Deployment+full+course,English,unverified
+R289,S125,Model Monitoring Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Model+Monitoring+full+course,English,unverified
+R290,S126,Feature Stores Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Feature+Stores+full+course,English,unverified
+R291,S127,HTML Official Documentation,Documentation,developer.mozilla.org,Beginner,https://developer.mozilla.org/en-US/docs/Web/HTML,https://developer.mozilla.org/en-US/docs/Web/HTML,Yes,10,,,English,unverified
+R292,S127,HTML Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=HTML+full+course,English,unverified
+R293,S127,HTML Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=HTML+crash+course,English,unverified
+R294,S127,HTML Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=HTML+project+tutorial+playlist,English,unverified
+R295,S128,CSS Official Documentation,Documentation,developer.mozilla.org,Beginner,https://developer.mozilla.org/en-US/docs/Web/CSS,https://developer.mozilla.org/en-US/docs/Web/CSS,Yes,10,,,English,unverified
+R296,S128,CSS Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=CSS+full+course,English,unverified
+R297,S128,CSS Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=CSS+crash+course,English,unverified
+R298,S128,CSS Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=CSS+project+tutorial+playlist,English,unverified
+R299,S129,Responsive Design Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Responsive+Design+full+course,English,unverified
+R300,S130,Tailwind CSS Official Documentation,Documentation,tailwindcss.com,Beginner,https://tailwindcss.com/docs,https://tailwindcss.com/docs,Yes,10,,,English,unverified
+R301,S130,Tailwind CSS Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Tailwind+CSS+full+course,English,unverified
+R302,S131,Bootstrap Official Documentation,Documentation,getbootstrap.com,Beginner,https://getbootstrap.com/docs/,https://getbootstrap.com/docs/,Yes,10,,,English,unverified
+R303,S131,Bootstrap Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Bootstrap+full+course,English,unverified
+R304,S132,Sass Official Documentation,Documentation,sass-lang.com,Beginner,https://sass-lang.com/documentation/,https://sass-lang.com/documentation/,Yes,10,,,English,unverified
+R305,S132,Sass Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Sass+full+course,English,unverified
+R306,S133,Next.js Official Documentation,Documentation,nextjs.org,Intermediate,https://nextjs.org/docs,https://nextjs.org/docs,Yes,20,,,English,unverified
+R307,S133,Next.js Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Next.js+full+course,English,unverified
+R308,S133,Next.js Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Next.js+crash+course,English,unverified
+R309,S133,Next.js Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Next.js+project+tutorial+playlist,English,unverified
+R310,S134,Vue Official Documentation,Documentation,vuejs.org,Intermediate,https://vuejs.org/guide/introduction.html,https://vuejs.org/guide/introduction.html,Yes,20,,,English,unverified
+R311,S134,Vue Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Vue+full+course,English,unverified
+R312,S134,Vue Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Vue+crash+course,English,unverified
+R313,S134,Vue Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Vue+project+tutorial+playlist,English,unverified
+R314,S135,Angular Official Documentation,Documentation,angular.dev,Intermediate,https://angular.dev/overview,https://angular.dev/overview,Yes,20,,,English,unverified
+R315,S135,Angular Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Angular+full+course,English,unverified
+R316,S135,Angular Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Angular+crash+course,English,unverified
+R317,S135,Angular Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Angular+project+tutorial+playlist,English,unverified
+R318,S136,Svelte Official Documentation,Documentation,svelte.dev,Intermediate,https://svelte.dev/docs,https://svelte.dev/docs,Yes,20,,,English,unverified
+R319,S136,Svelte Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Svelte+full+course,English,unverified
+R320,S137,Redux Official Documentation,Documentation,redux.js.org,Intermediate,https://redux.js.org/,https://redux.js.org/,Yes,20,,,English,unverified
+R321,S137,Redux Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Redux+full+course,English,unverified
+R322,S138,State Management Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=State+Management+full+course,English,unverified
+R323,S139,Web Accessibility Official Documentation,Documentation,developer.mozilla.org,Intermediate,https://developer.mozilla.org/en-US/docs/Web/Accessibility,https://developer.mozilla.org/en-US/docs/Web/Accessibility,Yes,20,,,English,unverified
+R324,S139,Web Accessibility Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Web+Accessibility+full+course,English,unverified
+R325,S140,Web Performance Official Documentation,Documentation,web.dev,Advanced,https://web.dev/learn/performance,https://web.dev/learn/performance,Yes,30,,,English,unverified
+R326,S140,Web Performance Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Web+Performance+full+course,English,unverified
+R327,S141,Webpack and Vite Official Documentation,Documentation,vite.dev,Intermediate,https://vite.dev/guide/,https://vite.dev/guide/,Yes,20,,,English,unverified
+R328,S141,Webpack and Vite Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Webpack+and+Vite+full+course,English,unverified
+R329,S142,Progressive Web Apps Official Documentation,Documentation,web.dev,Advanced,https://web.dev/learn/pwa,https://web.dev/learn/pwa,Yes,30,,,English,unverified
+R330,S142,Progressive Web Apps Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Progressive+Web+Apps+full+course,English,unverified
+R331,S143,Node.js Official Documentation,Documentation,nodejs.org,Intermediate,https://nodejs.org/en/docs,https://nodejs.org/en/docs,Yes,20,,,English,unverified
+R332,S143,Node.js Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Node.js+full+course,English,unverified
+R333,S143,Node.js Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Node.js+crash+course,English,unverified
+R334,S143,Node.js Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Node.js+project+tutorial+playlist,English,unverified
+R335,S144,Express Official Documentation,Documentation,expressjs.com,Intermediate,https://expressjs.com/,https://expressjs.com/,Yes,20,,,English,unverified
+R336,S144,Express Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Express+full+course,English,unverified
+R337,S145,NestJS Official Documentation,Documentation,docs.nestjs.com,Advanced,https://docs.nestjs.com/,https://docs.nestjs.com/,Yes,30,,,English,unverified
+R338,S145,NestJS Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=NestJS+full+course,English,unverified
+R339,S146,Django Official Documentation,Documentation,docs.djangoproject.com,Intermediate,https://docs.djangoproject.com/en/stable/,https://docs.djangoproject.com/en/stable/,Yes,20,,,English,unverified
+R340,S146,Django Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Django+full+course,English,unverified
+R341,S146,Django Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Django+crash+course,English,unverified
+R342,S146,Django Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Django+project+tutorial+playlist,English,unverified
+R343,S147,Spring Boot Official Documentation,Documentation,docs.spring.io,Intermediate,https://docs.spring.io/spring-boot/index.html,https://docs.spring.io/spring-boot/index.html,Yes,20,,,English,unverified
+R344,S147,Spring Boot Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Spring+Boot+full+course,English,unverified
+R345,S147,Spring Boot Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Spring+Boot+crash+course,English,unverified
+R346,S147,Spring Boot Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Spring+Boot+project+tutorial+playlist,English,unverified
+R347,S148,ASP.NET Core Official Documentation,Documentation,learn.microsoft.com,Intermediate,https://learn.microsoft.com/en-us/aspnet/core/,https://learn.microsoft.com/en-us/aspnet/core/,Yes,20,,,English,unverified
+R348,S148,ASP.NET Core Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=ASP.NET+Core+full+course,English,unverified
+R349,S149,Laravel Official Documentation,Documentation,laravel.com,Intermediate,https://laravel.com/docs,https://laravel.com/docs,Yes,20,,,English,unverified
+R350,S149,Laravel Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Laravel+full+course,English,unverified
+R351,S150,Ruby on Rails Official Documentation,Documentation,guides.rubyonrails.org,Intermediate,https://guides.rubyonrails.org/,https://guides.rubyonrails.org/,Yes,20,,,English,unverified
+R352,S150,Ruby on Rails Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Ruby+on+Rails+full+course,English,unverified
+R353,S151,REST API Official Documentation,Documentation,restfulapi.net,Beginner,https://restfulapi.net/,https://restfulapi.net/,Yes,10,,,English,unverified
+R354,S151,REST API Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=REST+API+full+course,English,unverified
+R355,S152,GraphQL Official Documentation,Documentation,graphql.org,Intermediate,https://graphql.org/learn/,https://graphql.org/learn/,Yes,20,,,English,unverified
+R356,S152,GraphQL Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=GraphQL+full+course,English,unverified
+R357,S152,GraphQL Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=GraphQL+crash+course,English,unverified
+R358,S152,GraphQL Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=GraphQL+project+tutorial+playlist,English,unverified
+R359,S153,WebSockets Official Documentation,Documentation,developer.mozilla.org,Intermediate,https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API,https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API,Yes,20,,,English,unverified
+R360,S153,WebSockets Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=WebSockets+full+course,English,unverified
+R361,S154,gRPC Official Documentation,Documentation,grpc.io,Advanced,https://grpc.io/docs/,https://grpc.io/docs/,Yes,30,,,English,unverified
+R362,S154,gRPC Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=gRPC+full+course,English,unverified
+R363,S155,Microservices Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Microservices+full+course,English,unverified
+R364,S156,Authentication and Authorization Official Documentation,Documentation,oauth.net,Intermediate,https://oauth.net/2/,https://oauth.net/2/,Yes,20,,,English,unverified
+R365,S156,Authentication and Authorization Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Authentication+and+Authorization+full+course,English,unverified
+R366,S157,API Security Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=API+Security+full+course,English,unverified
+R367,S158,SQLAlchemy Official Documentation,Documentation,docs.sqlalchemy.org,Intermediate,https://docs.sqlalchemy.org/,https://docs.sqlalchemy.org/,Yes,20,,,English,unverified
+R368,S158,SQLAlchemy Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=SQLAlchemy+full+course,English,unverified
+R369,S159,Prisma Official Documentation,Documentation,prisma.io,Intermediate,https://www.prisma.io/docs,https://www.prisma.io/docs,Yes,20,,,English,unverified
+R370,S159,Prisma Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Prisma+full+course,English,unverified
+R371,S160,Celery Official Documentation,Documentation,docs.celeryq.dev,Intermediate,https://docs.celeryq.dev/,https://docs.celeryq.dev/,Yes,20,,,English,unverified
+R372,S160,Celery Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Celery+full+course,English,unverified
+R373,S161,RabbitMQ Official Documentation,Documentation,rabbitmq.com,Intermediate,https://www.rabbitmq.com/docs,https://www.rabbitmq.com/docs,Yes,20,,,English,unverified
+R374,S161,RabbitMQ Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=RabbitMQ+full+course,English,unverified
+R375,S162,Apache Kafka Official Documentation,Documentation,kafka.apache.org,Advanced,https://kafka.apache.org/documentation/,https://kafka.apache.org/documentation/,Yes,30,,,English,unverified
+R376,S162,Apache Kafka Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Apache+Kafka+full+course,English,unverified
+R377,S162,Apache Kafka Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Apache+Kafka+crash+course,English,unverified
+R378,S162,Apache Kafka Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Advanced,,,Yes,10,,https://www.youtube.com/results?search_query=Apache+Kafka+project+tutorial+playlist,English,unverified
+R379,S163,Caching Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Caching+full+course,English,unverified
+R380,S164,Serverless Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Serverless+full+course,English,unverified
+R381,S165,MySQL Official Documentation,Documentation,dev.mysql.com,Beginner,https://dev.mysql.com/doc/,https://dev.mysql.com/doc/,Yes,10,,,English,unverified
+R382,S165,MySQL Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=MySQL+full+course,English,unverified
+R383,S165,MySQL Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=MySQL+crash+course,English,unverified
+R384,S165,MySQL Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=MySQL+project+tutorial+playlist,English,unverified
+R385,S166,SQLite Official Documentation,Documentation,sqlite.org,Beginner,https://www.sqlite.org/docs.html,https://www.sqlite.org/docs.html,Yes,10,,,English,unverified
+R386,S166,SQLite Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=SQLite+full+course,English,unverified
+R387,S167,SQL Server Official Documentation,Documentation,learn.microsoft.com,Intermediate,https://learn.microsoft.com/en-us/sql/sql-server/,https://learn.microsoft.com/en-us/sql/sql-server/,Yes,20,,,English,unverified
+R388,S167,SQL Server Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=SQL+Server+full+course,English,unverified
+R389,S168,Oracle Database Official Documentation,Documentation,docs.oracle.com,Intermediate,https://docs.oracle.com/en/database/,https://docs.oracle.com/en/database/,Yes,20,,,English,unverified
+R390,S168,Oracle Database Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Oracle+Database+full+course,English,unverified
+R391,S169,MongoDB Official Documentation,Documentation,mongodb.com,Beginner,https://www.mongodb.com/docs/,https://www.mongodb.com/docs/,Yes,10,,,English,unverified
+R392,S169,MongoDB Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=MongoDB+full+course,English,unverified
+R393,S169,MongoDB Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=MongoDB+crash+course,English,unverified
+R394,S169,MongoDB Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=MongoDB+project+tutorial+playlist,English,unverified
+R395,S170,Redis Official Documentation,Documentation,redis.io,Intermediate,https://redis.io/docs/,https://redis.io/docs/,Yes,20,,,English,unverified
+R396,S170,Redis Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Redis+full+course,English,unverified
+R397,S170,Redis Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Redis+crash+course,English,unverified
+R398,S170,Redis Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Redis+project+tutorial+playlist,English,unverified
+R399,S171,Elasticsearch Official Documentation,Documentation,elastic.co,Advanced,https://www.elastic.co/guide/index.html,https://www.elastic.co/guide/index.html,Yes,30,,,English,unverified
+R400,S171,Elasticsearch Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Elasticsearch+full+course,English,unverified
+R401,S172,Cassandra Official Documentation,Documentation,cassandra.apache.org,Advanced,https://cassandra.apache.org/doc/latest/,https://cassandra.apache.org/doc/latest/,Yes,30,,,English,unverified
+R402,S172,Cassandra Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Cassandra+full+course,English,unverified
+R403,S173,Neo4j Official Documentation,Documentation,neo4j.com,Intermediate,https://neo4j.com/docs/,https://neo4j.com/docs/,Yes,20,,,English,unverified
+R404,S173,Neo4j Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Neo4j+full+course,English,unverified
+R405,S174,DynamoDB Official Documentation,Documentation,docs.aws.amazon.com,Intermediate,https://docs.aws.amazon.com/amazondynamodb/,https://docs.aws.amazon.com/amazondynamodb/,Yes,20,,,English,unverified
+R406,S174,DynamoDB Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=DynamoDB+full+course,English,unverified
+R407,S175,Firebase Official Documentation,Documentation,firebase.google.com,Beginner,https://firebase.google.com/docs,https://firebase.google.com/docs,Yes,10,,,English,unverified
+R408,S175,Firebase Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Firebase+full+course,English,unverified
+R409,S176,Supabase Official Documentation,Documentation,supabase.com,Beginner,https://supabase.com/docs,https://supabase.com/docs,Yes,10,,,English,unverified
+R410,S176,Supabase Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Supabase+full+course,English,unverified
+R411,S177,Advanced SQL Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Advanced+SQL+full+course,English,unverified
+R412,S178,Database Administration Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Database+Administration+full+course,English,unverified
+R413,S179,Data Modeling Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Data+Modeling+full+course,English,unverified
+R414,S180,Data Warehousing Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Data+Warehousing+full+course,English,unverified
+R415,S181,ETL Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=ETL+full+course,English,unverified
+R416,S182,Apache Spark Official Documentation,Documentation,spark.apache.org,Advanced,https://spark.apache.org/docs/latest/,https://spark.apache.org/docs/latest/,Yes,30,,,English,unverified
+R417,S182,Apache Spark Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Apache+Spark+full+course,English,unverified
+R418,S182,Apache Spark Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Apache+Spark+crash+course,English,unverified
+R419,S182,Apache Spark Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Advanced,,,Yes,10,,https://www.youtube.com/results?search_query=Apache+Spark+project+tutorial+playlist,English,unverified
+R420,S183,Hadoop Official Documentation,Documentation,hadoop.apache.org,Advanced,https://hadoop.apache.org/docs/stable/,https://hadoop.apache.org/docs/stable/,Yes,30,,,English,unverified
+R421,S183,Hadoop Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Hadoop+full+course,English,unverified
+R422,S184,Apache Airflow Official Documentation,Documentation,airflow.apache.org,Intermediate,https://airflow.apache.org/docs/,https://airflow.apache.org/docs/,Yes,20,,,English,unverified
+R423,S184,Apache Airflow Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Apache+Airflow+full+course,English,unverified
+R424,S185,dbt Official Documentation,Documentation,docs.getdbt.com,Intermediate,https://docs.getdbt.com/,https://docs.getdbt.com/,Yes,20,,,English,unverified
+R425,S185,dbt Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=dbt+full+course,English,unverified
+R426,S186,Snowflake Official Documentation,Documentation,docs.snowflake.com,Intermediate,https://docs.snowflake.com/,https://docs.snowflake.com/,Yes,20,,,English,unverified
+R427,S186,Snowflake Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Snowflake+full+course,English,unverified
+R428,S187,BigQuery Official Documentation,Documentation,cloud.google.com,Intermediate,https://cloud.google.com/bigquery/docs,https://cloud.google.com/bigquery/docs,Yes,20,,,English,unverified
+R429,S187,BigQuery Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=BigQuery+full+course,English,unverified
+R430,S188,Data Lakes Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Data+Lakes+full+course,English,unverified
+R431,S189,Git/GitHub Workflows Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Git%2FGitHub+Workflows+full+course,English,unverified
+R432,S190,GitHub Actions Official Documentation,Documentation,docs.github.com,Intermediate,https://docs.github.com/en/actions,https://docs.github.com/en/actions,Yes,20,,,English,unverified
+R433,S190,GitHub Actions Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=GitHub+Actions+full+course,English,unverified
+R434,S191,GitLab CI Official Documentation,Documentation,docs.gitlab.com,Intermediate,https://docs.gitlab.com/ee/ci/,https://docs.gitlab.com/ee/ci/,Yes,20,,,English,unverified
+R435,S191,GitLab CI Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=GitLab+CI+full+course,English,unverified
+R436,S192,Linux Official Documentation,Documentation,man7.org,Beginner,https://man7.org/linux/man-pages/,https://man7.org/linux/man-pages/,Yes,10,,,English,unverified
+R437,S192,Linux Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Linux+full+course,English,unverified
+R438,S192,Linux Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Linux+crash+course,English,unverified
+R439,S192,Linux Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Linux+project+tutorial+playlist,English,unverified
+R440,S193,Kubernetes Official Documentation,Documentation,kubernetes.io,Advanced,https://kubernetes.io/docs/home/,https://kubernetes.io/docs/home/,Yes,30,,,English,unverified
+R441,S193,Kubernetes Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Kubernetes+full+course,English,unverified
+R442,S193,Kubernetes Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Kubernetes+crash+course,English,unverified
+R443,S193,Kubernetes Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Advanced,,,Yes,10,,https://www.youtube.com/results?search_query=Kubernetes+project+tutorial+playlist,English,unverified
+R444,S194,Helm Official Documentation,Documentation,helm.sh,Advanced,https://helm.sh/docs/,https://helm.sh/docs/,Yes,30,,,English,unverified
+R445,S194,Helm Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Helm+full+course,English,unverified
+R446,S195,Docker Compose Official Documentation,Documentation,docs.docker.com,Intermediate,https://docs.docker.com/compose/,https://docs.docker.com/compose/,Yes,20,,,English,unverified
+R447,S195,Docker Compose Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Docker+Compose+full+course,English,unverified
+R448,S196,CI/CD Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=CI%2FCD+full+course,English,unverified
+R449,S196,CI/CD Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=CI%2FCD+crash+course,English,unverified
+R450,S196,CI/CD Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=CI%2FCD+project+tutorial+playlist,English,unverified
+R451,S197,Terraform Official Documentation,Documentation,developer.hashicorp.com,Intermediate,https://developer.hashicorp.com/terraform/docs,https://developer.hashicorp.com/terraform/docs,Yes,20,,,English,unverified
+R452,S197,Terraform Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Terraform+full+course,English,unverified
+R453,S197,Terraform Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Terraform+crash+course,English,unverified
+R454,S197,Terraform Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Terraform+project+tutorial+playlist,English,unverified
+R455,S198,Ansible Official Documentation,Documentation,docs.ansible.com,Intermediate,https://docs.ansible.com/,https://docs.ansible.com/,Yes,20,,,English,unverified
+R456,S198,Ansible Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Ansible+full+course,English,unverified
+R457,S199,Jenkins Official Documentation,Documentation,jenkins.io,Intermediate,https://www.jenkins.io/doc/,https://www.jenkins.io/doc/,Yes,20,,,English,unverified
+R458,S199,Jenkins Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Jenkins+full+course,English,unverified
+R459,S200,ArgoCD Official Documentation,Documentation,argo-cd.readthedocs.io,Advanced,https://argo-cd.readthedocs.io/,https://argo-cd.readthedocs.io/,Yes,30,,,English,unverified
+R460,S200,ArgoCD Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=ArgoCD+full+course,English,unverified
+R461,S201,Nginx Official Documentation,Documentation,nginx.org,Intermediate,https://nginx.org/en/docs/,https://nginx.org/en/docs/,Yes,20,,,English,unverified
+R462,S201,Nginx Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Nginx+full+course,English,unverified
+R463,S202,Prometheus Official Documentation,Documentation,prometheus.io,Intermediate,https://prometheus.io/docs/,https://prometheus.io/docs/,Yes,20,,,English,unverified
+R464,S202,Prometheus Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Prometheus+full+course,English,unverified
+R465,S203,Grafana Official Documentation,Documentation,grafana.com,Intermediate,https://grafana.com/docs/,https://grafana.com/docs/,Yes,20,,,English,unverified
+R466,S203,Grafana Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Grafana+full+course,English,unverified
+R467,S204,OpenTelemetry Official Documentation,Documentation,opentelemetry.io,Advanced,https://opentelemetry.io/docs/,https://opentelemetry.io/docs/,Yes,30,,,English,unverified
+R468,S204,OpenTelemetry Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=OpenTelemetry+full+course,English,unverified
+R469,S205,Site Reliability Engineering Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Site+Reliability+Engineering+full+course,English,unverified
+R470,S206,Shell Automation Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Shell+Automation+full+course,English,unverified
+R471,S207,Cloud Computing Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Cloud+Computing+full+course,English,unverified
+R472,S208,AWS Official Documentation,Documentation,docs.aws.amazon.com,Intermediate,https://docs.aws.amazon.com/,https://docs.aws.amazon.com/,Yes,20,,,English,unverified
+R473,S208,AWS Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=AWS+full+course,English,unverified
+R474,S208,AWS Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=AWS+crash+course,English,unverified
+R475,S208,AWS Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=AWS+project+tutorial+playlist,English,unverified
+R476,S209,Azure Official Documentation,Documentation,learn.microsoft.com,Intermediate,https://learn.microsoft.com/en-us/azure/,https://learn.microsoft.com/en-us/azure/,Yes,20,,,English,unverified
+R477,S209,Azure Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Azure+full+course,English,unverified
+R478,S209,Azure Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Azure+crash+course,English,unverified
+R479,S209,Azure Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Azure+project+tutorial+playlist,English,unverified
+R480,S210,Google Cloud Official Documentation,Documentation,cloud.google.com,Intermediate,https://cloud.google.com/docs,https://cloud.google.com/docs,Yes,20,,,English,unverified
+R481,S210,Google Cloud Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Google+Cloud+full+course,English,unverified
+R482,S210,Google Cloud Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Google+Cloud+crash+course,English,unverified
+R483,S210,Google Cloud Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Google+Cloud+project+tutorial+playlist,English,unverified
+R484,S211,AWS SageMaker Official Documentation,Documentation,docs.aws.amazon.com,Advanced,https://docs.aws.amazon.com/sagemaker/,https://docs.aws.amazon.com/sagemaker/,Yes,30,,,English,unverified
+R485,S211,AWS SageMaker Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=AWS+SageMaker+full+course,English,unverified
+R486,S212,Vertex AI Official Documentation,Documentation,cloud.google.com,Advanced,https://cloud.google.com/vertex-ai/docs,https://cloud.google.com/vertex-ai/docs,Yes,30,,,English,unverified
+R487,S212,Vertex AI Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Vertex+AI+full+course,English,unverified
+R488,S213,Azure Machine Learning Official Documentation,Documentation,learn.microsoft.com,Advanced,https://learn.microsoft.com/en-us/azure/machine-learning/,https://learn.microsoft.com/en-us/azure/machine-learning/,Yes,30,,,English,unverified
+R489,S213,Azure Machine Learning Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Azure+Machine+Learning+full+course,English,unverified
+R490,S214,Cloud Security Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Cloud+Security+full+course,English,unverified
+R491,S215,Network Security Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Network+Security+full+course,English,unverified
+R492,S215,Network Security Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Network+Security+crash+course,English,unverified
+R493,S215,Network Security Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Network+Security+project+tutorial+playlist,English,unverified
+R494,S216,Web Security Official Documentation,Documentation,portswigger.net,Intermediate,https://portswigger.net/web-security,https://portswigger.net/web-security,Yes,20,,,English,unverified
+R495,S216,Web Security Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Web+Security+full+course,English,unverified
+R496,S216,Web Security Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Web+Security+crash+course,English,unverified
+R497,S216,Web Security Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Web+Security+project+tutorial+playlist,English,unverified
+R498,S217,OWASP Official Documentation,Documentation,owasp.org,Intermediate,https://owasp.org/www-project-top-ten/,https://owasp.org/www-project-top-ten/,Yes,20,,,English,unverified
+R499,S217,OWASP Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=OWASP+full+course,English,unverified
+R500,S217,OWASP Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=OWASP+crash+course,English,unverified
+R501,S217,OWASP Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=OWASP+project+tutorial+playlist,English,unverified
+R502,S218,Cryptography Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Cryptography+full+course,English,unverified
+R503,S218,Cryptography Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Cryptography+crash+course,English,unverified
+R504,S218,Cryptography Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Advanced,,,Yes,10,,https://www.youtube.com/results?search_query=Cryptography+project+tutorial+playlist,English,unverified
+R505,S219,Penetration Testing Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Penetration+Testing+full+course,English,unverified
+R506,S219,Penetration Testing Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Penetration+Testing+crash+course,English,unverified
+R507,S219,Penetration Testing Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Advanced,,,Yes,10,,https://www.youtube.com/results?search_query=Penetration+Testing+project+tutorial+playlist,English,unverified
+R508,S220,Ethical Hacking Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Ethical+Hacking+full+course,English,unverified
+R509,S220,Ethical Hacking Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Ethical+Hacking+crash+course,English,unverified
+R510,S220,Ethical Hacking Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Ethical+Hacking+project+tutorial+playlist,English,unverified
+R511,S221,Security Testing Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Security+Testing+full+course,English,unverified
+R512,S222,Burp Suite Official Documentation,Documentation,portswigger.net,Intermediate,https://portswigger.net/burp/documentation,https://portswigger.net/burp/documentation,Yes,20,,,English,unverified
+R513,S222,Burp Suite Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Burp+Suite+full+course,English,unverified
+R514,S223,Nmap Official Documentation,Documentation,nmap.org,Beginner,https://nmap.org/docs.html,https://nmap.org/docs.html,Yes,10,,,English,unverified
+R515,S223,Nmap Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Nmap+full+course,English,unverified
+R516,S224,Wireshark Official Documentation,Documentation,wireshark.org,Intermediate,https://www.wireshark.org/docs/,https://www.wireshark.org/docs/,Yes,20,,,English,unverified
+R517,S224,Wireshark Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Wireshark+full+course,English,unverified
+R518,S225,Metasploit Official Documentation,Documentation,docs.metasploit.com,Advanced,https://docs.metasploit.com/,https://docs.metasploit.com/,Yes,30,,,English,unverified
+R519,S225,Metasploit Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Metasploit+full+course,English,unverified
+R520,S226,SIEM Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=SIEM+full+course,English,unverified
+R521,S227,Incident Response Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Incident+Response+full+course,English,unverified
+R522,S228,Malware Analysis Full Course (YouTube search),Video Course,YouTube (search link),Expert,,,Yes,40,,https://www.youtube.com/results?search_query=Malware+Analysis+full+course,English,unverified
+R523,S229,Digital Forensics Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Digital+Forensics+full+course,English,unverified
+R524,S230,Threat Modeling Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Threat+Modeling+full+course,English,unverified
+R525,S231,Security Compliance Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Security+Compliance+full+course,English,unverified
+R526,S232,DevSecOps Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=DevSecOps+full+course,English,unverified
+R527,S233,Android Development Official Documentation,Documentation,developer.android.com,Intermediate,https://developer.android.com/docs,https://developer.android.com/docs,Yes,20,,,English,unverified
+R528,S233,Android Development Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Android+Development+full+course,English,unverified
+R529,S233,Android Development Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Android+Development+crash+course,English,unverified
+R530,S233,Android Development Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Android+Development+project+tutorial+playlist,English,unverified
+R531,S234,Jetpack Compose Official Documentation,Documentation,developer.android.com,Intermediate,https://developer.android.com/compose,https://developer.android.com/compose,Yes,20,,,English,unverified
+R532,S234,Jetpack Compose Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Jetpack+Compose+full+course,English,unverified
+R533,S235,iOS Development Official Documentation,Documentation,developer.apple.com,Intermediate,https://developer.apple.com/documentation/,https://developer.apple.com/documentation/,Yes,20,,,English,unverified
+R534,S235,iOS Development Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=iOS+Development+full+course,English,unverified
+R535,S236,SwiftUI Official Documentation,Documentation,developer.apple.com,Intermediate,https://developer.apple.com/documentation/swiftui,https://developer.apple.com/documentation/swiftui,Yes,20,,,English,unverified
+R536,S236,SwiftUI Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=SwiftUI+full+course,English,unverified
+R537,S237,Flutter Official Documentation,Documentation,docs.flutter.dev,Intermediate,https://docs.flutter.dev/,https://docs.flutter.dev/,Yes,20,,,English,unverified
+R538,S237,Flutter Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Flutter+full+course,English,unverified
+R539,S237,Flutter Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Flutter+crash+course,English,unverified
+R540,S237,Flutter Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Flutter+project+tutorial+playlist,English,unverified
+R541,S238,React Native Official Documentation,Documentation,reactnative.dev,Intermediate,https://reactnative.dev/docs/getting-started,https://reactnative.dev/docs/getting-started,Yes,20,,,English,unverified
+R542,S238,React Native Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=React+Native+full+course,English,unverified
+R543,S239,Mobile App Testing Official Documentation,Documentation,appium.io,Intermediate,https://appium.io/docs/en/latest/,https://appium.io/docs/en/latest/,Yes,20,,,English,unverified
+R544,S239,Mobile App Testing Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Mobile+App+Testing+full+course,English,unverified
+R545,S240,Software Testing Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Software+Testing+full+course,English,unverified
+R546,S241,Unit Testing Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Unit+Testing+full+course,English,unverified
+R547,S242,pytest Official Documentation,Documentation,docs.pytest.org,Beginner,https://docs.pytest.org/,https://docs.pytest.org/,Yes,10,,,English,unverified
+R548,S242,pytest Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=pytest+full+course,English,unverified
+R549,S243,JUnit Official Documentation,Documentation,junit.org,Beginner,https://junit.org/junit5/docs/current/user-guide/,https://junit.org/junit5/docs/current/user-guide/,Yes,10,,,English,unverified
+R550,S243,JUnit Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=JUnit+full+course,English,unverified
+R551,S244,Selenium Official Documentation,Documentation,selenium.dev,Intermediate,https://www.selenium.dev/documentation/,https://www.selenium.dev/documentation/,Yes,20,,,English,unverified
+R552,S244,Selenium Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Selenium+full+course,English,unverified
+R553,S244,Selenium Crash Course (YouTube search),Video Lecture,YouTube (search link),Beginner,,,Yes,3,,https://www.youtube.com/results?search_query=Selenium+crash+course,English,unverified
+R554,S244,Selenium Project Tutorials (YouTube search),Video Playlist,YouTube (search link),Intermediate,,,Yes,10,,https://www.youtube.com/results?search_query=Selenium+project+tutorial+playlist,English,unverified
+R555,S245,Playwright Official Documentation,Documentation,playwright.dev,Intermediate,https://playwright.dev/docs/intro,https://playwright.dev/docs/intro,Yes,20,,,English,unverified
+R556,S245,Playwright Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Playwright+full+course,English,unverified
+R557,S246,Cypress Official Documentation,Documentation,docs.cypress.io,Intermediate,https://docs.cypress.io/,https://docs.cypress.io/,Yes,20,,,English,unverified
+R558,S246,Cypress Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Cypress+full+course,English,unverified
+R559,S247,Postman Official Documentation,Documentation,learning.postman.com,Beginner,https://learning.postman.com/docs/,https://learning.postman.com/docs/,Yes,10,,,English,unverified
+R560,S247,Postman Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Postman+full+course,English,unverified
+R561,S248,Test Automation Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Test+Automation+full+course,English,unverified
+R562,S249,Performance Testing Official Documentation,Documentation,jmeter.apache.org,Advanced,https://jmeter.apache.org/usermanual/index.html,https://jmeter.apache.org/usermanual/index.html,Yes,30,,,English,unverified
+R563,S249,Performance Testing Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Performance+Testing+full+course,English,unverified
+R564,S250,Agile and Scrum Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Agile+and+Scrum+full+course,English,unverified
+R565,S251,Jira Official Documentation,Documentation,support.atlassian.com,Beginner,https://support.atlassian.com/jira-software-cloud/,https://support.atlassian.com/jira-software-cloud/,Yes,10,,,English,unverified
+R566,S251,Jira Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Jira+full+course,English,unverified
+R567,S252,Requirements Analysis Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Requirements+Analysis+full+course,English,unverified
+R568,S253,Business Analysis Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Business+Analysis+full+course,English,unverified
+R569,S254,Product Management Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Product+Management+full+course,English,unverified
+R570,S255,Project Management Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Project+Management+full+course,English,unverified
+R571,S256,Technical Writing Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Technical+Writing+full+course,English,unverified
+R572,S257,Communication Skills Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Communication+Skills+full+course,English,unverified
+R573,S258,Problem Solving Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Problem+Solving+full+course,English,unverified
+R574,S259,UI/UX Design Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=UI%2FUX+Design+full+course,English,unverified
+R575,S260,Figma Official Documentation,Documentation,help.figma.com,Beginner,https://help.figma.com/,https://help.figma.com/,Yes,10,,,English,unverified
+R576,S260,Figma Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Figma+full+course,English,unverified
+R577,S261,User Research Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=User+Research+full+course,English,unverified
+R578,S262,Unity Official Documentation,Documentation,docs.unity3d.com,Intermediate,https://docs.unity3d.com/Manual/,https://docs.unity3d.com/Manual/,Yes,20,,,English,unverified
+R579,S262,Unity Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Unity+full+course,English,unverified
+R580,S263,Unreal Engine Official Documentation,Documentation,dev.epicgames.com,Advanced,https://dev.epicgames.com/documentation/en-us/unreal-engine,https://dev.epicgames.com/documentation/en-us/unreal-engine,Yes,30,,,English,unverified
+R581,S263,Unreal Engine Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Unreal+Engine+full+course,English,unverified
+R582,S264,Game Development Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Game+Development+full+course,English,unverified
+R583,S265,Solidity Official Documentation,Documentation,docs.soliditylang.org,Advanced,https://docs.soliditylang.org/,https://docs.soliditylang.org/,Yes,30,,,English,unverified
+R584,S265,Solidity Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Solidity+full+course,English,unverified
+R585,S266,Blockchain Official Documentation,Documentation,ethereum.org,Intermediate,https://ethereum.org/en/developers/docs/,https://ethereum.org/en/developers/docs/,Yes,20,,,English,unverified
+R586,S266,Blockchain Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=Blockchain+full+course,English,unverified
+R587,S267,Embedded Systems Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Embedded+Systems+full+course,English,unverified
+R588,S268,Arduino Official Documentation,Documentation,docs.arduino.cc,Beginner,https://docs.arduino.cc/,https://docs.arduino.cc/,Yes,10,,,English,unverified
+R589,S268,Arduino Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Arduino+full+course,English,unverified
+R590,S269,Raspberry Pi Official Documentation,Documentation,raspberrypi.com,Beginner,https://www.raspberrypi.com/documentation/,https://www.raspberrypi.com/documentation/,Yes,10,,,English,unverified
+R591,S269,Raspberry Pi Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Raspberry+Pi+full+course,English,unverified
+R592,S270,IoT Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=IoT+full+course,English,unverified
+R593,S271,Robotics Official Documentation,Documentation,docs.ros.org,Advanced,https://docs.ros.org/,https://docs.ros.org/,Yes,30,,,English,unverified
+R594,S271,Robotics Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Robotics+full+course,English,unverified
+R595,S272,Edge AI Official Documentation,Documentation,ai.google.dev,Advanced,https://ai.google.dev/edge/litert,https://ai.google.dev/edge/litert,Yes,30,,,English,unverified
+R596,S272,Edge AI Full Course (YouTube search),Video Course,YouTube (search link),Advanced,,,Yes,30,,https://www.youtube.com/results?search_query=Edge+AI+full+course,English,unverified
+R597,S273,Quantum Computing Full Course (YouTube search),Video Course,YouTube (search link),Expert,,,Yes,40,,https://www.youtube.com/results?search_query=Quantum+Computing+full+course,English,unverified
+R598,S274,Maven Official Documentation,Documentation,maven.apache.org,Beginner,https://maven.apache.org/guides/,https://maven.apache.org/guides/,Yes,10,,,English,unverified
+R599,S274,Maven Full Course (YouTube search),Video Course,YouTube (search link),Beginner,,,Yes,12,,https://www.youtube.com/results?search_query=Maven+full+course,English,unverified
+R600,S275,MQTT Full Course (YouTube search),Video Course,YouTube (search link),Intermediate,,,Yes,20,,https://www.youtube.com/results?search_query=MQTT+full+course,English,unverified
+R601,S001,Automate the Boring Stuff with Python,Book,automatetheboringstuff.com,Beginner,https://automatetheboringstuff.com/,,Yes,25,,,English,unverified
+R602,S001,CS50P: Introduction to Programming with Python,Video Course,Harvard CS50,Beginner,https://cs50.harvard.edu/python/,https://cs50.harvard.edu/python/,Yes,40,,,English,unverified
+R603,S001,Kaggle Learn: Python,Interactive Course,Kaggle,Beginner,https://www.kaggle.com/learn/python,https://www.kaggle.com/learn/python,Yes,5,,,English,unverified
+R604,S001,freeCodeCamp: Scientific Computing with Python,Interactive Course,freeCodeCamp,Beginner,https://www.freecodecamp.org/learn/scientific-computing-with-python/,https://www.freecodecamp.org/learn/scientific-computing-with-python/,Yes,30,,,English,unverified
+R605,S003,Kaggle Learn: Pandas,Interactive Course,Kaggle,Beginner,https://www.kaggle.com/learn/pandas,https://www.kaggle.com/learn/pandas,Yes,4,,,English,unverified
+R606,S004,Kaggle Learn: Intro to SQL,Interactive Course,Kaggle,Beginner,https://www.kaggle.com/learn/intro-to-sql,https://www.kaggle.com/learn/intro-to-sql,Yes,4,,,English,unverified
+R607,S004,CS50 SQL,Video Course,Harvard CS50,Beginner,https://cs50.harvard.edu/sql/,https://cs50.harvard.edu/sql/,Yes,30,,,English,unverified
+R608,S177,Kaggle Learn: Advanced SQL,Interactive Course,Kaggle,Intermediate,https://www.kaggle.com/learn/advanced-sql,https://www.kaggle.com/learn/advanced-sql,Yes,4,,,English,unverified
+R609,S005,Kaggle Learn: Intro to Machine Learning,Interactive Course,Kaggle,Beginner,https://www.kaggle.com/learn/intro-to-machine-learning,https://www.kaggle.com/learn/intro-to-machine-learning,Yes,3,,,English,unverified
+R610,S005,An Introduction to Statistical Learning,Book,statlearning.com,Intermediate,https://www.statlearning.com/,,Yes,60,,,English,unverified
+R611,S005,Microsoft ML for Beginners,Interactive Course,GitHub (Microsoft),Beginner,https://github.com/microsoft/ML-For-Beginners,https://github.com/microsoft/ML-For-Beginners,Yes,40,,,English,verified_http_200
+R612,S005,freeCodeCamp: Machine Learning with Python,Interactive Course,freeCodeCamp,Intermediate,https://www.freecodecamp.org/learn/machine-learning-with-python/,https://www.freecodecamp.org/learn/machine-learning-with-python/,Yes,40,,,English,unverified
+R613,S066,Kaggle Learn: Intro to Deep Learning,Interactive Course,Kaggle,Beginner,https://www.kaggle.com/learn/intro-to-deep-learning,https://www.kaggle.com/learn/intro-to-deep-learning,Yes,4,,,English,unverified
+R614,S066,Dive into Deep Learning,Book,d2l.ai,Intermediate,https://d2l.ai/,,Yes,80,,,English,unverified
+R615,S066,fast.ai Practical Deep Learning for Coders,Video Course,fast.ai,Intermediate,https://course.fast.ai/,https://course.fast.ai/,Yes,40,,,English,unverified
+R616,S066,Neural Networks and Deep Learning (online book),Book,neuralnetworksanddeeplearning.com,Intermediate,http://neuralnetworksanddeeplearning.com/,,Yes,25,,,English,unverified
+R617,S051,Kaggle Learn: Feature Engineering,Interactive Course,Kaggle,Intermediate,https://www.kaggle.com/learn/feature-engineering,https://www.kaggle.com/learn/feature-engineering,Yes,5,,,English,unverified
+R618,S009,Kaggle Learn: Computer Vision,Interactive Course,Kaggle,Intermediate,https://www.kaggle.com/learn/computer-vision,https://www.kaggle.com/learn/computer-vision,Yes,4,,,English,unverified
+R619,S009,Hugging Face Computer Vision Course,Course,Hugging Face,Intermediate,https://huggingface.co/learn/computer-vision-course,https://huggingface.co/learn/computer-vision-course,Yes,30,,,English,unverified
+R620,S008,Kaggle Learn: Natural Language Processing,Interactive Course,Kaggle,Intermediate,https://www.kaggle.com/learn/natural-language-processing,https://www.kaggle.com/learn/natural-language-processing,Yes,4,,,English,unverified
+R621,S050,Kaggle Learn: Data Cleaning,Interactive Course,Kaggle,Beginner,https://www.kaggle.com/learn/data-cleaning,https://www.kaggle.com/learn/data-cleaning,Yes,4,,,English,unverified
+R622,S054,Kaggle Learn: Time Series,Interactive Course,Kaggle,Intermediate,https://www.kaggle.com/learn/time-series,https://www.kaggle.com/learn/time-series,Yes,5,,,English,unverified
+R623,S055,Kaggle Learn: Data Visualization,Interactive Course,Kaggle,Beginner,https://www.kaggle.com/learn/data-visualization,https://www.kaggle.com/learn/data-visualization,Yes,4,,,English,unverified
+R624,S086,Kaggle Learn: Machine Learning Explainability,Interactive Course,Kaggle,Intermediate,https://www.kaggle.com/learn/machine-learning-explainability,https://www.kaggle.com/learn/machine-learning-explainability,Yes,4,,,English,unverified
+R625,S119,Kaggle Learn: Intro to AI Ethics,Interactive Course,Kaggle,Beginner,https://www.kaggle.com/learn/intro-to-ai-ethics,https://www.kaggle.com/learn/intro-to-ai-ethics,Yes,4,,,English,unverified
+R626,S074,Hugging Face Deep RL Course,Course,Hugging Face,Advanced,https://huggingface.co/learn/deep-rl-course,https://huggingface.co/learn/deep-rl-course,Yes,60,,,English,unverified
+R627,S076,Hugging Face Diffusion Models Course,Course,Hugging Face,Advanced,https://huggingface.co/learn/diffusion-course,https://huggingface.co/learn/diffusion-course,Yes,20,,,English,unverified
+R628,S094,Hugging Face Audio Course,Course,Hugging Face,Intermediate,https://huggingface.co/learn/audio-course,https://huggingface.co/learn/audio-course,Yes,30,,,English,unverified
+R629,S111,Hugging Face AI Agents Course,Course,Hugging Face,Intermediate,https://huggingface.co/learn/agents-course,https://huggingface.co/learn/agents-course,Yes,30,,,English,unverified
+R630,S111,Microsoft AI Agents for Beginners,Interactive Course,GitHub (Microsoft),Beginner,https://github.com/microsoft/ai-agents-for-beginners,https://github.com/microsoft/ai-agents-for-beginners,Yes,20,,,English,verified_http_200
+R631,S101,Microsoft Generative AI for Beginners,Interactive Course,GitHub (Microsoft),Beginner,https://github.com/microsoft/generative-ai-for-beginners,https://github.com/microsoft/generative-ai-for-beginners,Yes,30,,,English,verified_http_200
+R632,S101,DeepLearning.AI Short Courses,Video Course,DeepLearning.AI,Intermediate,https://www.deeplearning.ai/short-courses/,https://www.deeplearning.ai/short-courses/,Yes,20,,,English,unverified
+R633,S005,Microsoft AI for Beginners,Interactive Course,GitHub (Microsoft),Beginner,https://github.com/microsoft/AI-For-Beginners,https://github.com/microsoft/AI-For-Beginners,Yes,40,,,English,verified_http_200
+R634,S049,Microsoft Data Science for Beginners,Interactive Course,GitHub (Microsoft),Beginner,https://github.com/microsoft/Data-Science-For-Beginners,https://github.com/microsoft/Data-Science-For-Beginners,Yes,30,,,English,verified_http_200
+R635,S270,Microsoft IoT for Beginners,Interactive Course,GitHub (Microsoft),Beginner,https://github.com/microsoft/IoT-For-Beginners,https://github.com/microsoft/IoT-For-Beginners,Yes,30,,,English,verified_http_200
+R636,S024,Eloquent JavaScript,Book,eloquentjavascript.net,Intermediate,https://eloquentjavascript.net/,,Yes,40,,,English,unverified
+R637,S024,freeCodeCamp: JavaScript Algorithms and Data Structures,Interactive Course,freeCodeCamp,Beginner,https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/,https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/,Yes,50,,,English,unverified
+R638,S127,Microsoft Web Dev for Beginners,Interactive Course,GitHub (Microsoft),Beginner,https://github.com/microsoft/Web-Dev-For-Beginners,https://github.com/microsoft/Web-Dev-For-Beginners,Yes,40,,,English,verified_http_200
+R639,S128,freeCodeCamp: Responsive Web Design,Interactive Course,freeCodeCamp,Beginner,https://www.freecodecamp.org/learn/responsive-web-design/,https://www.freecodecamp.org/learn/responsive-web-design/,Yes,30,,,English,unverified
+R640,S011,freeCodeCamp: Front End Development Libraries,Interactive Course,freeCodeCamp,Intermediate,https://www.freecodecamp.org/learn/front-end-development-libraries/,https://www.freecodecamp.org/learn/front-end-development-libraries/,Yes,30,,,English,unverified
+R641,S143,freeCodeCamp: Back End Development and APIs,Interactive Course,freeCodeCamp,Intermediate,https://www.freecodecamp.org/learn/back-end-development-and-apis/,https://www.freecodecamp.org/learn/back-end-development-and-apis/,Yes,30,,,English,unverified
+R642,S216,PortSwigger Web Security Academy,Interactive Course,PortSwigger,Intermediate,https://portswigger.net/web-security,https://portswigger.net/web-security,Yes,50,,,English,unverified
+R643,S221,freeCodeCamp: Information Security,Interactive Course,freeCodeCamp,Intermediate,https://www.freecodecamp.org/learn/information-security/,https://www.freecodecamp.org/learn/information-security/,Yes,30,,,English,unverified
+R644,S215,CS50 Cybersecurity,Video Course,Harvard CS50,Beginner,https://cs50.harvard.edu/cybersecurity/,https://cs50.harvard.edu/cybersecurity/,Yes,20,,,English,unverified
+R645,S045,freeCodeCamp: Relational Database,Interactive Course,freeCodeCamp,Beginner,https://www.freecodecamp.org/learn/relational-database/,https://www.freecodecamp.org/learn/relational-database/,Yes,30,,,English,unverified
+R646,S049,freeCodeCamp: Data Analysis with Python,Interactive Course,freeCodeCamp,Intermediate,https://www.freecodecamp.org/learn/data-analysis-with-python/,https://www.freecodecamp.org/learn/data-analysis-with-python/,Yes,30,,,English,unverified
+R647,S012,Pro Git Book,Book,git-scm.com,Beginner,https://git-scm.com/book/en/v2,,Yes,15,,,English,unverified
+R648,S192,The Linux Command Line,Book,linuxcommand.org,Beginner,https://linuxcommand.org/tlcl.php,,Yes,25,,,English,unverified
+R649,S036,MIT Missing Semester of Your CS Education,Video Course,MIT,Beginner,https://missing.csail.mit.edu/,https://missing.csail.mit.edu/,Yes,20,,,English,unverified
+R650,S043,Beej's Guide to Network Programming,Book,beej.us,Intermediate,https://beej.us/guide/bgnet/,,Yes,20,,,English,unverified
+R651,S021,Beej's Guide to C Programming,Book,beej.us,Beginner,https://beej.us/guide/bgc/,,Yes,30,,,English,unverified
+R652,S026,Learn Go with Tests,Tutorial,GitBook,Intermediate,https://quii.gitbook.io/learn-go-with-tests,https://quii.gitbook.io/learn-go-with-tests,Yes,25,,,English,unverified
+R653,S041,Refactoring Guru: Design Patterns,Tutorial,refactoring.guru,Intermediate,https://refactoring.guru/design-patterns,https://refactoring.guru/design-patterns,Yes,15,,,English,unverified
+R654,S043,CS50: Introduction to Computer Science,Video Course,Harvard CS50,Beginner,https://cs50.harvard.edu/x/,https://cs50.harvard.edu/x/,Yes,60,,,English,unverified
+R655,S038,CS50: Introduction to Computer Science,Video Course,Harvard CS50,Beginner,https://cs50.harvard.edu/x/,https://cs50.harvard.edu/x/,Yes,60,,,English,unverified
+R656,S005,CS50 Introduction to AI with Python,Video Course,Harvard CS50,Intermediate,https://cs50.harvard.edu/ai/,https://cs50.harvard.edu/ai/,Yes,40,,,English,unverified
+R657,S049,CS50 Data Science,Video Course,Harvard CS50,Beginner,https://cs50.harvard.edu/data/,https://cs50.harvard.edu/data/,Yes,30,,,English,unverified
+R658,S127,CS50 Web Programming with Python and JavaScript,Video Course,Harvard CS50,Intermediate,https://cs50.harvard.edu/web/,https://cs50.harvard.edu/web/,Yes,60,,,English,unverified
+R659,S207,AWS Certified Cloud Practitioner,Certification,AWS,Beginner,https://aws.amazon.com/certification/certified-cloud-practitioner/,https://aws.amazon.com/certification/certified-cloud-practitioner/,No,30,,,English,unverified
+R660,S209,Microsoft Azure Fundamentals (AZ-900),Certification,Microsoft Learn,Beginner,https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/,https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/,No,25,,,English,unverified
+R661,S193,Certified Kubernetes Administrator (CKA),Certification,Linux Foundation,Advanced,https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/,https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/,No,60,,,English,unverified
+R662,S197,HashiCorp Terraform Associate,Certification,HashiCorp,Intermediate,https://developer.hashicorp.com/certifications/infrastructure-automation,https://developer.hashicorp.com/certifications/infrastructure-automation,No,30,,,English,unverified
+R663,S215,CompTIA Security+,Certification,CompTIA,Intermediate,https://www.comptia.org/certifications/security,https://www.comptia.org/certifications/security,No,60,,,English,unverified
+R664,S255,Project Management Professional (PMP),Certification,PMI,Intermediate,https://www.pmi.org/certifications/project-management-pmp,https://www.pmi.org/certifications/project-management-pmp,No,60,,,English,unverified
+R665,S057,Power BI Data Analyst Associate (PL-300),Certification,Microsoft Learn,Intermediate,https://learn.microsoft.com/en-us/credentials/certifications/power-bi-data-analyst-associate/,https://learn.microsoft.com/en-us/credentials/certifications/power-bi-data-analyst-associate/,No,40,,,English,unverified

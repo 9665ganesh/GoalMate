@@ -1,0 +1,276 @@
+﻿skill_id,skill_name,category,difficulty,description,documentation_url
+S001,Python,Programming,Beginner,General-purpose programming language widely used in AI and backend development.,https://docs.python.org/3/
+S002,NumPy,Data Science,Beginner,Numerical computing library for arrays and scientific operations.,https://numpy.org/doc/stable/
+S003,Pandas,Data Science,Beginner,Data analysis and manipulation library for Python.,https://pandas.pydata.org/docs/
+S004,SQL,Database,Beginner,Language for querying and managing relational databases.,https://www.postgresql.org/docs/current/sql.html
+S005,Machine Learning,AI/ML,Intermediate,Core concepts and algorithms for predictive modeling.,https://scikit-learn.org/stable/user_guide.html
+S006,Scikit-learn,AI/ML,Intermediate,Python library for classical machine learning.,https://scikit-learn.org/stable/documentation.html
+S007,PyTorch,Deep Learning,Intermediate,Deep learning framework for building neural networks.,https://docs.pytorch.org/docs/stable/
+S008,NLP,AI/ML,Intermediate,Techniques for processing and understanding human language.,https://huggingface.co/docs/transformers/index
+S009,Computer Vision,AI/ML,Intermediate,Methods for image and video analysis.,https://docs.opencv.org/4.x/
+S010,FastAPI,Backend,Intermediate,Python framework for building modern APIs.,https://fastapi.tiangolo.com/
+S011,React,Frontend,Intermediate,JavaScript library for building user interfaces.,https://react.dev/learn
+S012,Git/GitHub,Developer Tools,Beginner,Version control and collaborative software development workflow.,https://docs.github.com/en/get-started/start-your-journey
+S013,Docker,DevOps,Intermediate,Containerization platform for packaging and deploying applications.,https://docs.docker.com/get-started/
+S014,RAG,Generative AI,Intermediate,Retrieval-Augmented Generation for grounding LLM responses in external knowledge.,https://python.langchain.com/docs/concepts/rag/
+S015,LLM Application Development,Generative AI,Intermediate,Building applications around large language models and APIs.,https://huggingface.co/docs/transformers/index
+S016,Statistics,Data Science,Intermediate,Probability and statistical methods for data analysis and modeling.,https://docs.scipy.org/doc/scipy/tutorial/stats.html
+S017,Flask,Backend,Beginner,Lightweight Python web framework for APIs and web applications.,https://flask.palletsprojects.com/en/stable/
+S018,Matplotlib,Data Visualization,Beginner,Python library for data visualization.,https://matplotlib.org/stable/users/index.html
+S019,PostgreSQL,Database,Intermediate,Open-source relational database system.,https://www.postgresql.org/docs/current/
+S020,MLOps,Machine Learning Operations,Advanced,"Practices for reproducible, deployable and monitored ML systems.",https://mlflow.org/docs/latest/ml/
+S021,C,Programming,Beginner,Low-level procedural language for systems and embedded programming.,https://en.cppreference.com/w/c
+S022,C++,Programming,Intermediate,"Compiled language for performance-critical systems, games and competitive programming.",https://en.cppreference.com/w/cpp
+S023,Java,Programming,Intermediate,Object-oriented language for enterprise backends and Android.,https://docs.oracle.com/en/java/javase/
+S024,JavaScript,Programming,Beginner,Language of the web for browser and server development.,https://developer.mozilla.org/en-US/docs/Web/JavaScript
+S025,TypeScript,Programming,Intermediate,Typed superset of JavaScript for large-scale applications.,https://www.typescriptlang.org/docs/
+S026,Go,Programming,Intermediate,Compiled language for concurrent services and cloud tooling.,https://go.dev/doc/
+S027,Rust,Programming,Advanced,Memory-safe systems programming language.,https://doc.rust-lang.org/book/
+S028,Kotlin,Programming,Intermediate,Modern JVM language and the preferred language for Android.,https://kotlinlang.org/docs/home.html
+S029,Swift,Programming,Intermediate,Apple's language for iOS and macOS development.,https://www.swift.org/documentation/
+S030,PHP,Programming,Beginner,Server-side scripting language for web development.,https://www.php.net/docs.php
+S031,Ruby,Programming,Beginner,Dynamic language known for productivity and Rails.,https://www.ruby-lang.org/en/documentation/
+S032,C#,Programming,Intermediate,"Object-oriented language for .NET, desktop and game development.",https://learn.microsoft.com/en-us/dotnet/csharp/
+S033,Scala,Programming,Advanced,"JVM language combining object-oriented and functional programming, used with Spark.",https://docs.scala-lang.org/
+S034,R,Data Science,Intermediate,Language for statistical computing and visualization.,https://cran.r-project.org/manuals.html
+S035,Dart,Programming,Intermediate,Language used by Flutter for cross-platform apps.,https://dart.dev/guides
+S036,Bash,Programming,Beginner,Shell scripting for automation on Linux and macOS.,https://www.gnu.org/software/bash/manual/
+S037,MATLAB,Programming,Intermediate,Numerical computing environment for engineering and signal processing.,https://www.mathworks.com/help/matlab/
+S038,Data Structures,Computer Science,Beginner,"Arrays, lists, trees, graphs, hash tables and their trade-offs.",
+S039,Algorithms,Computer Science,Intermediate,"Sorting, searching, dynamic programming and complexity analysis.",
+S040,Object-Oriented Programming,Computer Science,Beginner,"Classes, inheritance, polymorphism and encapsulation.",
+S041,Design Patterns,Computer Science,Intermediate,Reusable solutions to common software design problems.,
+S042,System Design,Computer Science,Advanced,"Designing scalable, reliable distributed systems.",
+S043,Computer Networks,Computer Science,Intermediate,"TCP/IP, DNS, HTTP and network fundamentals.",
+S044,Operating Systems,Computer Science,Intermediate,"Processes, memory, scheduling and file systems.",
+S045,Database Design,Database,Intermediate,"Schema design, normalization and indexing.",
+S046,Linear Algebra,Data Science,Intermediate,"Vectors, matrices and decompositions underlying ML.",
+S047,Calculus,Data Science,Intermediate,Derivatives and optimization used in ML.,
+S048,Probability,Data Science,Intermediate,Probability theory and distributions.,
+S049,Exploratory Data Analysis,Data Science,Beginner,Profiling and visualizing data to find patterns.,
+S050,Data Cleaning,Data Science,Beginner,"Handling missing values, outliers and inconsistent data.",
+S051,Feature Engineering,AI/ML,Intermediate,Creating informative input features for ML models.,
+S052,A/B Testing,Data Science,Intermediate,Designing and analyzing controlled experiments.,
+S053,Hypothesis Testing,Data Science,Intermediate,Statistical tests and significance analysis.,
+S054,Time Series Analysis,Data Science,Advanced,Forecasting and modeling temporal data.,https://www.statsmodels.org/stable/index.html
+S055,Seaborn,Data Visualization,Beginner,Statistical visualization library built on Matplotlib.,https://seaborn.pydata.org/
+S056,Plotly,Data Visualization,Intermediate,Interactive charts and dashboards in Python.,https://plotly.com/python/
+S057,Power BI,Data Visualization,Beginner,Microsoft business intelligence and dashboard tool.,https://learn.microsoft.com/en-us/power-bi/
+S058,Tableau,Data Visualization,Beginner,Interactive visual analytics tool.,https://help.tableau.com/current/pro/desktop/en-us/default.htm
+S059,Microsoft Excel,Data Analytics,Beginner,"Spreadsheet analysis, formulas and pivot tables.",https://support.microsoft.com/excel
+S060,Data Storytelling,Data Analytics,Intermediate,Communicating insights with visuals and narrative.,
+S061,Streamlit,Data Science,Beginner,Python framework for data apps.,https://docs.streamlit.io/
+S062,Gradio,AI/ML,Beginner,Build quick ML demos and interfaces.,https://www.gradio.app/docs
+S063,Polars,Data Science,Intermediate,Fast DataFrame library written in Rust.,https://docs.pola.rs/
+S064,Dask,Data Engineering,Advanced,Parallel computing for larger-than-memory Python data.,https://docs.dask.org/
+S065,Ray,Machine Learning Operations,Advanced,Distributed computing framework for ML workloads.,https://docs.ray.io/
+S066,Deep Learning,Deep Learning,Intermediate,"Neural networks, backpropagation and modern architectures.",
+S067,TensorFlow,Deep Learning,Intermediate,Google's framework for deep learning.,https://www.tensorflow.org/learn
+S068,Keras,Deep Learning,Beginner,High-level deep learning API.,https://keras.io/guides/
+S069,JAX,Deep Learning,Advanced,Composable transformations for high-performance numerical computing.,https://docs.jax.dev/
+S070,Convolutional Neural Networks,Deep Learning,Intermediate,CNN architectures for image tasks.,
+S071,Recurrent Neural Networks,Deep Learning,Intermediate,"RNN, LSTM and GRU sequence models.",
+S072,Transformers,Deep Learning,Advanced,Attention-based architecture behind modern language and vision models.,https://huggingface.co/docs/transformers/index
+S073,Hugging Face,Generative AI,Intermediate,"Ecosystem for pretrained models, datasets and tooling.",https://huggingface.co/docs
+S074,Reinforcement Learning,AI/ML,Advanced,Agents learning through reward signals.,https://gymnasium.farama.org/
+S075,Generative Adversarial Networks,Deep Learning,Advanced,GAN architectures for image synthesis.,
+S076,Diffusion Models,Generative AI,Advanced,Image generation with diffusion architectures.,https://huggingface.co/docs/diffusers
+S077,Autoencoders,Deep Learning,Advanced,Representation learning and anomaly detection with encoders.,
+S078,Graph Neural Networks,Deep Learning,Advanced,Deep learning on graph-structured data.,
+S079,Unsupervised Learning,AI/ML,Intermediate,Clustering and dimensionality reduction.,
+S080,Supervised Learning,AI/ML,Beginner,Regression and classification with labeled data.,
+S081,Ensemble Methods,AI/ML,Intermediate,"Random forests, boosting and bagging.",
+S082,XGBoost,AI/ML,Intermediate,Gradient boosting library for tabular data.,https://xgboost.readthedocs.io/
+S083,LightGBM,AI/ML,Intermediate,Fast gradient boosting framework.,https://lightgbm.readthedocs.io/
+S084,Model Evaluation,AI/ML,Intermediate,"Metrics, validation and error analysis.",
+S085,Hyperparameter Tuning,AI/ML,Intermediate,Optimizing model hyperparameters.,https://optuna.readthedocs.io/
+S086,Explainable AI,AI/ML,Advanced,Interpreting model predictions.,https://shap.readthedocs.io/
+S087,Recommender Systems,AI/ML,Advanced,Collaborative and content-based recommendation.,
+S088,Anomaly Detection,AI/ML,Advanced,Detecting fraud and outliers.,
+S089,spaCy,AI/ML,Intermediate,Industrial-strength NLP library.,https://spacy.io/usage
+S090,NLTK,AI/ML,Beginner,Classic Python NLP toolkit.,https://www.nltk.org/
+S091,Text Classification,AI/ML,Intermediate,Classifying documents and text.,
+S092,Named Entity Recognition,AI/ML,Intermediate,Extracting entities from text.,
+S093,Machine Translation,AI/ML,Advanced,Translating text between languages.,
+S094,Speech Recognition,AI/ML,Advanced,Converting audio to text.,
+S095,Image Classification,AI/ML,Intermediate,Categorizing images with CNNs.,
+S096,Object Detection,AI/ML,Advanced,"Locating objects in images (YOLO, SSD, Faster R-CNN).",https://docs.ultralytics.com/
+S097,Image Segmentation,AI/ML,Advanced,Pixel-level image understanding.,
+S098,Face Recognition,AI/ML,Advanced,Detecting and identifying faces.,
+S099,OCR,AI/ML,Intermediate,Extracting text from images.,
+S100,Large Language Models,Generative AI,Advanced,"Architecture, training and usage of LLMs.",
+S101,Generative AI,Generative AI,Intermediate,"Models generating text, image and code.",
+S102,Prompt Engineering,Generative AI,Beginner,Designing effective prompts for LLMs.,
+S103,Embeddings,Generative AI,Intermediate,"Vector representations of text, images and data.",
+S104,Vector Databases,Generative AI,Intermediate,Databases for similarity search over embeddings.,
+S105,Pinecone,Generative AI,Intermediate,Managed vector database.,https://docs.pinecone.io/
+S106,ChromaDB,Generative AI,Beginner,Open-source embedding database.,https://docs.trychroma.com/
+S107,FAISS,Generative AI,Intermediate,Library for efficient similarity search.,https://github.com/facebookresearch/faiss/wiki
+S108,LangChain,Generative AI,Intermediate,Framework for LLM applications.,https://python.langchain.com/docs/introduction/
+S109,LlamaIndex,Generative AI,Intermediate,Framework for data-augmented LLM apps.,https://docs.llamaindex.ai/
+S110,LangGraph,Generative AI,Advanced,Graph-based orchestration for stateful agents.,https://langchain-ai.github.io/langgraph/
+S111,AI Agents,Generative AI,Advanced,Autonomous LLM agents using tools and planning.,
+S112,Function Calling,Generative AI,Intermediate,Tool use with LLM APIs.,
+S113,OpenAI API,Generative AI,Beginner,Using OpenAI models through API.,https://platform.openai.com/docs
+S114,Fine-tuning,Generative AI,Advanced,Adapting pretrained models to tasks.,
+S115,PEFT and LoRA,Generative AI,Advanced,Parameter-efficient fine-tuning.,https://huggingface.co/docs/peft
+S116,LLM Evaluation,Generative AI,Advanced,Evaluating LLM and RAG quality.,
+S117,LLM Serving,Machine Learning Operations,Advanced,Deploying LLMs with vLLM and similar engines.,https://docs.vllm.ai/
+S118,Multimodal AI,Generative AI,Advanced,"Models combining text, image and audio.",
+S119,AI Ethics,Generative AI,Beginner,Responsible and fair AI.,
+S120,Weights and Biases,Machine Learning Operations,Intermediate,Experiment tracking platform.,https://docs.wandb.ai/
+S121,DVC,Machine Learning Operations,Intermediate,Data and model version control.,https://dvc.org/doc
+S122,Kubeflow,Machine Learning Operations,Advanced,ML workflows on Kubernetes.,https://www.kubeflow.org/docs/
+S123,ONNX,Machine Learning Operations,Advanced,Interoperable model format.,https://onnx.ai/onnx/
+S124,Model Deployment,Machine Learning Operations,Intermediate,Serving trained models in production.,
+S125,Model Monitoring,Machine Learning Operations,Advanced,Tracking drift and performance in production.,
+S126,Feature Stores,Machine Learning Operations,Advanced,Managing features for training and serving.,
+S127,HTML,Frontend,Beginner,Markup language for web pages.,https://developer.mozilla.org/en-US/docs/Web/HTML
+S128,CSS,Frontend,Beginner,Styling language for the web.,https://developer.mozilla.org/en-US/docs/Web/CSS
+S129,Responsive Design,Frontend,Beginner,Layouts that adapt to screen sizes.,
+S130,Tailwind CSS,Frontend,Beginner,Utility-first CSS framework.,https://tailwindcss.com/docs
+S131,Bootstrap,Frontend,Beginner,CSS framework for responsive layouts.,https://getbootstrap.com/docs/
+S132,Sass,Frontend,Beginner,CSS preprocessor.,https://sass-lang.com/documentation/
+S133,Next.js,Frontend,Intermediate,React framework for full-stack web apps.,https://nextjs.org/docs
+S134,Vue,Frontend,Intermediate,Progressive JavaScript UI framework.,https://vuejs.org/guide/introduction.html
+S135,Angular,Frontend,Intermediate,TypeScript-based web framework.,https://angular.dev/overview
+S136,Svelte,Frontend,Intermediate,Compiler-based UI framework.,https://svelte.dev/docs
+S137,Redux,Frontend,Intermediate,State management for React.,https://redux.js.org/
+S138,State Management,Frontend,Intermediate,Managing application state in frontends.,
+S139,Web Accessibility,Frontend,Intermediate,Accessible web design.,https://developer.mozilla.org/en-US/docs/Web/Accessibility
+S140,Web Performance,Frontend,Advanced,Optimizing load speed and runtime.,https://web.dev/learn/performance
+S141,Webpack and Vite,Frontend,Intermediate,JavaScript bundlers and build tools.,https://vite.dev/guide/
+S142,Progressive Web Apps,Frontend,Advanced,Installable offline-capable web apps.,https://web.dev/learn/pwa
+S143,Node.js,Backend,Intermediate,JavaScript runtime for server-side apps.,https://nodejs.org/en/docs
+S144,Express,Backend,Intermediate,Minimal Node.js web framework.,https://expressjs.com/
+S145,NestJS,Backend,Advanced,Structured Node.js framework using TypeScript.,https://docs.nestjs.com/
+S146,Django,Backend,Intermediate,Batteries-included Python web framework.,https://docs.djangoproject.com/en/stable/
+S147,Spring Boot,Backend,Intermediate,Java framework for production services.,https://docs.spring.io/spring-boot/index.html
+S148,ASP.NET Core,Backend,Intermediate,Microsoft web framework.,https://learn.microsoft.com/en-us/aspnet/core/
+S149,Laravel,Backend,Intermediate,PHP web framework.,https://laravel.com/docs
+S150,Ruby on Rails,Backend,Intermediate,Convention-driven Ruby web framework.,https://guides.rubyonrails.org/
+S151,REST API,Backend,Beginner,Designing HTTP APIs with REST.,https://restfulapi.net/
+S152,GraphQL,Backend,Intermediate,Query language for APIs.,https://graphql.org/learn/
+S153,WebSockets,Backend,Intermediate,Real-time bidirectional communication.,https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API
+S154,gRPC,Backend,Advanced,High-performance RPC framework.,https://grpc.io/docs/
+S155,Microservices,Backend,Advanced,Service-oriented architecture.,
+S156,Authentication and Authorization,Backend,Intermediate,"Identity, JWT and access control.",https://oauth.net/2/
+S157,API Security,Cybersecurity,Intermediate,Securing APIs against abuse.,
+S158,SQLAlchemy,Backend,Intermediate,Python ORM and SQL toolkit.,https://docs.sqlalchemy.org/
+S159,Prisma,Backend,Intermediate,TypeScript ORM.,https://www.prisma.io/docs
+S160,Celery,Backend,Intermediate,Distributed task queue for Python.,https://docs.celeryq.dev/
+S161,RabbitMQ,Backend,Intermediate,Message broker.,https://www.rabbitmq.com/docs
+S162,Apache Kafka,Data Engineering,Advanced,Distributed event streaming platform.,https://kafka.apache.org/documentation/
+S163,Caching,Backend,Intermediate,Cache strategies for performance.,
+S164,Serverless,Cloud,Intermediate,Function-as-a-service architectures.,
+S165,MySQL,Database,Beginner,Popular open-source relational database.,https://dev.mysql.com/doc/
+S166,SQLite,Database,Beginner,Embedded SQL database.,https://www.sqlite.org/docs.html
+S167,SQL Server,Database,Intermediate,Microsoft relational database.,https://learn.microsoft.com/en-us/sql/sql-server/
+S168,Oracle Database,Database,Intermediate,Enterprise relational database.,https://docs.oracle.com/en/database/
+S169,MongoDB,Database,Beginner,Document-oriented NoSQL database.,https://www.mongodb.com/docs/
+S170,Redis,Database,Intermediate,In-memory data store.,https://redis.io/docs/
+S171,Elasticsearch,Database,Advanced,Search and analytics engine.,https://www.elastic.co/guide/index.html
+S172,Cassandra,Database,Advanced,Distributed wide-column database.,https://cassandra.apache.org/doc/latest/
+S173,Neo4j,Database,Intermediate,Graph database with Cypher.,https://neo4j.com/docs/
+S174,DynamoDB,Database,Intermediate,AWS NoSQL database.,https://docs.aws.amazon.com/amazondynamodb/
+S175,Firebase,Backend,Beginner,Google's backend platform.,https://firebase.google.com/docs
+S176,Supabase,Backend,Beginner,Open-source Firebase alternative on Postgres.,https://supabase.com/docs
+S177,Advanced SQL,Database,Advanced,"Window functions, CTEs and query tuning.",
+S178,Database Administration,Database,Advanced,"Backup, replication and tuning.",
+S179,Data Modeling,Data Engineering,Intermediate,Dimensional and relational data models.,
+S180,Data Warehousing,Data Engineering,Intermediate,Analytics warehouses and OLAP.,
+S181,ETL,Data Engineering,Intermediate,"Extract, transform and load pipelines.",
+S182,Apache Spark,Data Engineering,Advanced,Distributed data processing engine.,https://spark.apache.org/docs/latest/
+S183,Hadoop,Data Engineering,Advanced,Distributed storage and processing.,https://hadoop.apache.org/docs/stable/
+S184,Apache Airflow,Data Engineering,Intermediate,Workflow orchestration.,https://airflow.apache.org/docs/
+S185,dbt,Data Engineering,Intermediate,SQL-based transformation tooling.,https://docs.getdbt.com/
+S186,Snowflake,Data Engineering,Intermediate,Cloud data platform.,https://docs.snowflake.com/
+S187,BigQuery,Data Engineering,Intermediate,Google serverless warehouse.,https://cloud.google.com/bigquery/docs
+S188,Data Lakes,Data Engineering,Advanced,Lake and lakehouse architectures.,
+S189,Git/GitHub Workflows,Developer Tools,Intermediate,"Branching, pull requests and code review.",
+S190,GitHub Actions,DevOps,Intermediate,CI/CD automation on GitHub.,https://docs.github.com/en/actions
+S191,GitLab CI,DevOps,Intermediate,GitLab CI/CD pipelines.,https://docs.gitlab.com/ee/ci/
+S192,Linux,DevOps,Beginner,Linux command line and administration.,https://man7.org/linux/man-pages/
+S193,Kubernetes,DevOps,Advanced,Container orchestration platform.,https://kubernetes.io/docs/home/
+S194,Helm,DevOps,Advanced,Kubernetes package manager.,https://helm.sh/docs/
+S195,Docker Compose,DevOps,Intermediate,Multi-container local environments.,https://docs.docker.com/compose/
+S196,CI/CD,DevOps,Intermediate,Continuous integration and delivery.,
+S197,Terraform,DevOps,Intermediate,Infrastructure as code.,https://developer.hashicorp.com/terraform/docs
+S198,Ansible,DevOps,Intermediate,Configuration management automation.,https://docs.ansible.com/
+S199,Jenkins,DevOps,Intermediate,CI/CD automation server.,https://www.jenkins.io/doc/
+S200,ArgoCD,DevOps,Advanced,GitOps continuous delivery for Kubernetes.,https://argo-cd.readthedocs.io/
+S201,Nginx,DevOps,Intermediate,Web server and reverse proxy.,https://nginx.org/en/docs/
+S202,Prometheus,DevOps,Intermediate,Metrics monitoring system.,https://prometheus.io/docs/
+S203,Grafana,DevOps,Intermediate,Observability dashboards.,https://grafana.com/docs/
+S204,OpenTelemetry,DevOps,Advanced,Observability instrumentation standard.,https://opentelemetry.io/docs/
+S205,Site Reliability Engineering,DevOps,Advanced,"Reliability, SLOs and incident response.",
+S206,Shell Automation,DevOps,Intermediate,Automating ops tasks with scripts and cron.,
+S207,Cloud Computing,Cloud,Beginner,Core cloud concepts and service models.,
+S208,AWS,Cloud,Intermediate,Amazon Web Services.,https://docs.aws.amazon.com/
+S209,Azure,Cloud,Intermediate,Microsoft cloud platform.,https://learn.microsoft.com/en-us/azure/
+S210,Google Cloud,Cloud,Intermediate,Google Cloud Platform.,https://cloud.google.com/docs
+S211,AWS SageMaker,Cloud,Advanced,AWS managed ML platform.,https://docs.aws.amazon.com/sagemaker/
+S212,Vertex AI,Cloud,Advanced,Google Cloud ML platform.,https://cloud.google.com/vertex-ai/docs
+S213,Azure Machine Learning,Cloud,Advanced,Microsoft ML platform.,https://learn.microsoft.com/en-us/azure/machine-learning/
+S214,Cloud Security,Cybersecurity,Advanced,Securing cloud workloads.,
+S215,Network Security,Cybersecurity,Intermediate,"Firewalls, VPNs and network defense.",
+S216,Web Security,Cybersecurity,Intermediate,Securing web apps against attacks.,https://portswigger.net/web-security
+S217,OWASP,Cybersecurity,Intermediate,OWASP Top 10 risk categories.,https://owasp.org/www-project-top-ten/
+S218,Cryptography,Cybersecurity,Advanced,"Encryption, hashing and PKI.",
+S219,Penetration Testing,Cybersecurity,Advanced,Authorized simulated attacks.,
+S220,Ethical Hacking,Cybersecurity,Intermediate,Offensive security fundamentals.,
+S221,Security Testing,Cybersecurity,Intermediate,"SAST, DAST and vulnerability assessment.",
+S222,Burp Suite,Cybersecurity,Intermediate,Web application testing proxy.,https://portswigger.net/burp/documentation
+S223,Nmap,Cybersecurity,Beginner,Network scanner.,https://nmap.org/docs.html
+S224,Wireshark,Cybersecurity,Intermediate,Packet analyzer.,https://www.wireshark.org/docs/
+S225,Metasploit,Cybersecurity,Advanced,Exploitation framework.,https://docs.metasploit.com/
+S226,SIEM,Cybersecurity,Intermediate,Security monitoring and log analysis.,
+S227,Incident Response,Cybersecurity,Advanced,Detecting and handling incidents.,
+S228,Malware Analysis,Cybersecurity,Expert,Analyzing malicious software behavior.,
+S229,Digital Forensics,Cybersecurity,Advanced,Collecting and analyzing digital evidence.,
+S230,Threat Modeling,Cybersecurity,Advanced,Identifying threats during design.,
+S231,Security Compliance,Cybersecurity,Intermediate,"Standards such as ISO 27001, SOC 2 and GDPR.",
+S232,DevSecOps,Cybersecurity,Advanced,Integrating security into CI/CD.,
+S233,Android Development,Mobile Development,Intermediate,Building Android apps.,https://developer.android.com/docs
+S234,Jetpack Compose,Mobile Development,Intermediate,Declarative UI for Android.,https://developer.android.com/compose
+S235,iOS Development,Mobile Development,Intermediate,Building iPhone apps.,https://developer.apple.com/documentation/
+S236,SwiftUI,Mobile Development,Intermediate,Declarative UI for Apple platforms.,https://developer.apple.com/documentation/swiftui
+S237,Flutter,Mobile Development,Intermediate,Cross-platform UI toolkit.,https://docs.flutter.dev/
+S238,React Native,Mobile Development,Intermediate,Cross-platform mobile apps with React.,https://reactnative.dev/docs/getting-started
+S239,Mobile App Testing,Testing,Intermediate,Testing mobile apps.,https://appium.io/docs/en/latest/
+S240,Software Testing,Testing,Beginner,Testing fundamentals and techniques.,
+S241,Unit Testing,Testing,Beginner,Testing individual units of code.,
+S242,pytest,Testing,Beginner,Python testing framework.,https://docs.pytest.org/
+S243,JUnit,Testing,Beginner,Java testing framework.,https://junit.org/junit5/docs/current/user-guide/
+S244,Selenium,Testing,Intermediate,Browser automation testing.,https://www.selenium.dev/documentation/
+S245,Playwright,Testing,Intermediate,Modern end-to-end testing.,https://playwright.dev/docs/intro
+S246,Cypress,Testing,Intermediate,JavaScript end-to-end testing.,https://docs.cypress.io/
+S247,Postman,Testing,Beginner,API testing and documentation.,https://learning.postman.com/docs/
+S248,Test Automation,Testing,Intermediate,Automating regression suites.,
+S249,Performance Testing,Testing,Advanced,Load and stress testing.,https://jmeter.apache.org/usermanual/index.html
+S250,Agile and Scrum,Business,Beginner,Agile delivery and Scrum.,
+S251,Jira,Business,Beginner,Issue tracking and agile boards.,https://support.atlassian.com/jira-software-cloud/
+S252,Requirements Analysis,Business,Intermediate,Gathering and documenting requirements.,
+S253,Business Analysis,Business,Intermediate,Analyzing business needs and processes.,
+S254,Product Management,Business,Intermediate,Product strategy and roadmap.,
+S255,Project Management,Business,Intermediate,Planning and delivering projects.,
+S256,Technical Writing,Business,Beginner,Clear technical documentation.,
+S257,Communication Skills,Business,Beginner,Verbal and written communication.,
+S258,Problem Solving,Business,Beginner,Structured analytical problem solving.,
+S259,UI/UX Design,Design,Beginner,User interface and experience design.,
+S260,Figma,Design,Beginner,Collaborative interface design tool.,https://help.figma.com/
+S261,User Research,Design,Intermediate,Interviews and usability studies.,
+S262,Unity,Game Development,Intermediate,Game engine using C#.,https://docs.unity3d.com/Manual/
+S263,Unreal Engine,Game Development,Advanced,Game engine using C++.,https://dev.epicgames.com/documentation/en-us/unreal-engine
+S264,Game Development,Game Development,Intermediate,Core game programming concepts.,
+S265,Solidity,Blockchain,Advanced,Smart contract language for Ethereum.,https://docs.soliditylang.org/
+S266,Blockchain,Blockchain,Intermediate,Distributed ledger technology.,https://ethereum.org/en/developers/docs/
+S267,Embedded Systems,Embedded Systems,Advanced,Programming microcontrollers.,
+S268,Arduino,Embedded Systems,Beginner,Prototyping platform for microcontrollers.,https://docs.arduino.cc/
+S269,Raspberry Pi,Embedded Systems,Beginner,Single-board computer for projects.,https://www.raspberrypi.com/documentation/
+S270,IoT,Embedded Systems,Intermediate,Connected device development.,
+S271,Robotics,Embedded Systems,Advanced,Robot perception and control.,https://docs.ros.org/
+S272,Edge AI,Embedded Systems,Advanced,Running ML on edge devices.,https://ai.google.dev/edge/litert
+S273,Quantum Computing,Computer Science,Expert,Quantum algorithms and circuits.,
+S274,Maven,Developer Tools,Beginner,Build and dependency management for Java projects.,https://maven.apache.org/guides/
+S275,MQTT,Embedded Systems,Intermediate,Lightweight publish/subscribe protocol for IoT messaging.,

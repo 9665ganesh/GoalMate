@@ -1,0 +1,5 @@
+GoalMate/venv/
+GoalMate/__pycache__/
+GoalMate/engine/__pycache__/
+GoalMate/goalmate.db
+*.pyc

@@ -1,0 +1,445 @@
+milestone_id,project_id,milestone_order,milestone_title,milestone_description,estimated_days,expected_deliverable
+PRJ-C001-01-M01,PRJ-C001-01,1,Explore and clean data,"Load the UCI Heart Disease data, handle missing values and plot feature distributions.",2,Cleaned dataset and EDA notebook
+PRJ-C001-01-M02,PRJ-C001-01,2,Train baseline models,"Train logistic regression and a decision tree; compare accuracy, recall and ROC-AUC.",3,Model comparison table
+PRJ-C001-01-M03,PRJ-C001-01,3,Build the Streamlit app,Create an input form that returns a risk estimate with a clear disclaimer.,3,Working Streamlit app
+PRJ-C001-01-M04,PRJ-C001-01,4,Document and publish,Write a README covering limitations and bias; push to GitHub.,1,Public repository with README
+PRJ-C001-02-M01,PRJ-C001-02,1,Prepare the ratings data,"Load MovieLens, build user-item matrix and create time-based train/test split.",3,Data prep script and split files
+PRJ-C001-02-M02,PRJ-C001-02,2,Baseline recommenders,Implement popularity and item-item similarity baselines and evaluate precision@k.,4,Baseline evaluation report
+PRJ-C001-02-M03,PRJ-C001-02,3,Improve the model,Add matrix-factorisation or hybrid features and compare against baselines.,4,Improved model with metrics
+PRJ-C001-02-M04,PRJ-C001-02,4,Serve through FastAPI,Expose /recommend/{user_id} with input validation and response schema.,3,Running API with auto-generated docs
+PRJ-C001-02-M05,PRJ-C001-02,5,Containerise and document,"Write Dockerfile, sample requests and README with design trade-offs.",2,Docker image and README
+PRJ-C001-03-M01,PRJ-C001-03,1,Curate the image set,Select a subset of images with captions and define a retrieval evaluation set.,3,Curated dataset and eval queries
+PRJ-C001-03-M02,PRJ-C001-03,2,Generate embeddings,Encode images and captions with CLIP in batches and store vectors on disk.,4,Embedding files and extraction script
+PRJ-C001-03-M03,PRJ-C001-03,3,Build the vector index,Create FAISS indexes (flat and approximate) and compare recall versus latency.,5,Benchmark table of index types
+PRJ-C001-03-M04,PRJ-C001-03,4,Create the search API,Add text and image query endpoints with pagination and input validation.,4,FastAPI service
+PRJ-C001-03-M05,PRJ-C001-03,5,Add UI and package,"Build a Gradio front-end, containerise everything and write evaluation findings.",4,"Demo UI, Docker image, report"
+PRJ-C002-01-M01,PRJ-C002-01,1,Explore demand patterns,"Plot rentals by hour, weekday and season; check outliers.",2,EDA notebook
+PRJ-C002-01-M02,PRJ-C002-01,2,Engineer features,Create cyclic time features and weather interactions; split data chronologically.,2,Feature pipeline
+PRJ-C002-01-M03,PRJ-C002-01,3,Train and compare models,"Fit linear regression, random forest and gradient boosting with cross-validation.",3,Metrics comparison table
+PRJ-C002-01-M04,PRJ-C002-01,4,Error analysis and save model,Inspect residuals by hour and season; persist the best model with joblib.,2,Saved model and error analysis section
+PRJ-C002-02-M01,PRJ-C002-02,1,Audit the data,"Profile features, missing values and class balance; define the evaluation metric.",2,Data audit notes
+PRJ-C002-02-M02,PRJ-C002-02,2,Baseline model,Train logistic regression with stratified cross-validation and report PR-AUC.,3,Baseline metrics
+PRJ-C002-02-M03,PRJ-C002-02,3,Handle imbalance,"Compare class weights, SMOTE and threshold tuning.",4,Comparison of imbalance strategies
+PRJ-C002-02-M04,PRJ-C002-02,4,Boosted model and tuning,Train XGBoost and tune with randomised search.,4,Tuned model
+PRJ-C002-02-M05,PRJ-C002-02,5,Explain and report,Produce global and local SHAP explanations and a model card.,3,Explanation report and model card
+PRJ-C002-03-M01,PRJ-C002-03,1,Define problem and metrics,Choose business metric (e.g. recall at fixed precision) and a time-aware split.,2,Problem spec document
+PRJ-C002-03-M02,PRJ-C002-03,2,Build preprocessing pipeline,Create ColumnTransformer pipelines with encoders and imputers inside cross-validation.,4,Pipeline module with tests
+PRJ-C002-03-M03,PRJ-C002-03,3,Baseline and boosted models,Compare logistic regression and LightGBM using the pipeline.,4,Benchmark report
+PRJ-C002-03-M04,PRJ-C002-03,4,Automated tuning,Use Optuna with pruning and store study results.,5,Tuned model and Optuna study
+PRJ-C002-03-M05,PRJ-C002-03,5,Package and test,"Add Typer CLI, Pytest suite and a pyproject.toml; run on a clean environment.",5,Installable package and passing test suite
+PRJ-C003-01-M01,PRJ-C003-01,1,Load and describe,Summarise distributions and compare red and white wines.,2,Descriptive statistics section
+PRJ-C003-01-M02,PRJ-C003-01,2,Visualise relationships,Create correlation heatmaps and pair plots; note multicollinearity.,2,Visualisation section
+PRJ-C003-01-M03,PRJ-C003-01,3,Test hypotheses,Run t-tests and ANOVA on selected properties with effect sizes.,3,Hypothesis testing section
+PRJ-C003-01-M04,PRJ-C003-01,4,Regression and conclusions,"Fit OLS, check residuals and write a plain-language conclusion.",3,Final notebook and summary
+PRJ-C003-02-M01,PRJ-C003-02,1,Design the experiment,"Define metric, hypothesis, minimum detectable effect and required sample size.",2,Experiment design doc
+PRJ-C003-02-M02,PRJ-C003-02,2,Simulate data,Generate user-level conversion data with NumPy including a novelty effect.,3,Data generator script
+PRJ-C003-02-M03,PRJ-C003-02,3,Analyse results,"Run two-proportion z-test, confidence intervals and check sample-ratio mismatch.",4,Analysis notebook
+PRJ-C003-02-M04,PRJ-C003-02,4,Check pitfalls,Demonstrate peeking and multiple-testing problems with simulations.,3,Simulation of false-positive rates
+PRJ-C003-02-M05,PRJ-C003-02,5,Write the decision memo,"Summarise recommendation, risks and next steps for non-technical stakeholders.",2,One-page decision memo
+PRJ-C003-03-M01,PRJ-C003-03,1,Frame the business problem,"Define target, cost of a call versus value of a subscription and success criteria.",2,Problem framing document
+PRJ-C003-03-M02,PRJ-C003-03,2,Exploratory analysis,"Study segments by age, job and contact history; document data leakage risks (e.g. call duration).",4,EDA notebook
+PRJ-C003-03-M03,PRJ-C003-03,3,Feature engineering,Build encodings and campaign-history features inside a pipeline.,4,Feature pipeline
+PRJ-C003-03-M04,PRJ-C003-03,4,Modelling and comparison,"Train logistic regression, random forest and XGBoost with stratified CV.",5,Model benchmark
+PRJ-C003-03-M05,PRJ-C003-03,5,Business evaluation,Compute profit curves and choose a contact threshold.,3,Profit-curve analysis
+PRJ-C003-03-M06,PRJ-C003-03,6,Stakeholder report,Explain drivers with SHAP and write a concise recommendation report.,3,Final report (PDF or Markdown)
+PRJ-C004-01-M01,PRJ-C004-01,1,Explore the schema,Load Chinook into SQLite and draw an entity-relationship diagram.,1,ER diagram
+PRJ-C004-01-M02,PRJ-C004-01,2,Basic analysis queries,"Write queries for revenue by country, genre and month using joins and GROUP BY.",3,Query set with comments
+PRJ-C004-01-M03,PRJ-C004-01,3,Advanced queries,Use window functions for ranking customers and running totals.,3,Ranking and trend queries
+PRJ-C004-01-M04,PRJ-C004-01,4,Report insights,"Export results to Excel, build two charts and write five business insights.",2,Excel report with insights
+PRJ-C004-02-M01,PRJ-C004-02,1,Define questions and KPIs,List 5 stakeholder questions and the KPIs that answer them.,1,KPI definition sheet
+PRJ-C004-02-M02,PRJ-C004-02,2,Clean the data,"Remove invalid trips, fix timestamps and join taxi-zone lookup.",4,Cleaning notebook and clean file
+PRJ-C004-02-M03,PRJ-C004-02,3,Model and measures,"Create a star-style model and DAX measures for trips, fare and tip rate.",4,Data model with measures
+PRJ-C004-02-M04,PRJ-C004-02,4,Build the dashboard,"Add filters, maps/heatmaps and time-of-day charts with consistent design.",5,Interactive dashboard
+PRJ-C004-02-M05,PRJ-C004-02,5,Review and publish,Validate numbers against source data and write a user guide.,2,Validation log and guide
+PRJ-C004-03-M01,PRJ-C004-03,1,Load and clean transactions,"Import into PostgreSQL, handle cancellations and missing customer IDs.",3,Clean tables and data notes
+PRJ-C004-03-M02,PRJ-C004-03,2,Define metrics,"Specify active customer, cohort month and revenue retention precisely.",2,Metric definitions
+PRJ-C004-03-M03,PRJ-C004-03,3,Cohort retention SQL,Build monthly cohort retention using window functions and views.,5,SQL views and retention table
+PRJ-C004-03-M04,PRJ-C004-03,4,RFM segmentation,"Score recency, frequency and monetary value and label segments.",4,Segment table
+PRJ-C004-03-M05,PRJ-C004-03,5,Dashboard and recommendations,Visualise cohorts and segments and write three actionable recommendations.,4,Dashboard and memo
+PRJ-C005-01-M01,PRJ-C005-01,1,Design the schema and API,"Define tables, endpoints and error responses.",1,Schema and endpoint spec
+PRJ-C005-01-M02,PRJ-C005-01,2,Implement core endpoints,Build create and redirect endpoints with unique code generation.,3,Working shorten/redirect API
+PRJ-C005-01-M03,PRJ-C005-01,3,Add click analytics,Record clicks and expose a stats endpoint.,2,Stats endpoint
+PRJ-C005-01-M04,PRJ-C005-01,4,Test and document,Write Pytest tests and README with curl examples.,2,Test suite and README
+PRJ-C005-02-M01,PRJ-C005-02,1,Model the domain,"Design models for books, carts, orders and stock; create migrations.",3,Models and ER diagram
+PRJ-C005-02-M02,PRJ-C005-02,2,Catalogue and auth APIs,Build catalogue endpoints with filtering and JWT authentication.,4,Authenticated REST API
+PRJ-C005-02-M03,PRJ-C005-02,3,Cart and order flow,Implement order placement inside a transaction with stock checks.,4,Order endpoint with tests for race conditions
+PRJ-C005-02-M04,PRJ-C005-02,4,Background jobs,Send order confirmation through Celery and Redis.,3,Working Celery task
+PRJ-C005-02-M05,PRJ-C005-02,5,Document and test,Create Postman collection and automated tests.,3,Test suite and collection
+PRJ-C005-03-M01,PRJ-C005-03,1,Baseline service and data,Seed a database with 1M rows and expose paginated read endpoints.,3,Baseline API and seeded DB
+PRJ-C005-03-M02,PRJ-C005-03,2,Load-test the baseline,Measure p95 latency and throughput under load.,2,Baseline load-test report
+PRJ-C005-03-M03,PRJ-C005-03,3,Optimise queries,Add indexes and analyse query plans.,3,Index changes with before/after plans
+PRJ-C005-03-M04,PRJ-C005-03,4,Add Redis caching,Implement cache-aside with TTL and invalidation on updates.,4,Cached endpoints
+PRJ-C005-03-M05,PRJ-C005-03,5,Reverse proxy and metrics,Place Nginx in front and export metrics to Prometheus; build Grafana dashboard.,5,Monitoring stack
+PRJ-C005-03-M06,PRJ-C005-03,6,Final comparison,Re-run load tests and write findings and limits.,3,Performance report
+PRJ-C006-01-M01,PRJ-C006-01,1,Plan and scaffold,"Sketch screens, define data model and scaffold Next.js with Prisma.",2,Wireframes and initial repo
+PRJ-C006-01-M02,PRJ-C006-01,2,Application CRUD,Build create/edit/delete forms and list view with status filters.,3,Working CRUD pages
+PRJ-C006-01-M03,PRJ-C006-01,3,Authentication,Add sign-up/sign-in and restrict data to the owner.,3,Authenticated app
+PRJ-C006-01-M04,PRJ-C006-01,4,Deploy,Deploy to Vercel with environment variables and write a README.,2,Live URL and README
+PRJ-C006-02-M01,PRJ-C006-02,1,Requirements and data model,"Define roles, permissions and tables; draw an ER diagram.",2,Requirements and ER diagram
+PRJ-C006-02-M02,PRJ-C006-02,2,Auth and roles,Implement sign-in and role-based access using row-level security.,4,Role-protected routes
+PRJ-C006-02-M03,PRJ-C006-02,3,Event features,"Build event creation, listing, search and RSVP with validation.",5,Core features
+PRJ-C006-02-M04,PRJ-C006-02,4,Admin moderation,Add approval workflow and an admin dashboard.,3,Admin dashboard
+PRJ-C006-02-M05,PRJ-C006-02,5,Testing and deployment,Write Playwright tests for main flows and deploy.,3,E2E tests and live app
+PRJ-C006-03-M01,PRJ-C006-03,1,Design tenancy model,"Choose tenant isolation approach and schema for orgs, members and plans.",3,Architecture note and schema
+PRJ-C006-03-M02,PRJ-C006-03,2,Auth and invitations,"Implement org creation, roles and email-style invite links.",5,Org and member management
+PRJ-C006-03-M03,PRJ-C006-03,3,Billing integration,Integrate Stripe Checkout and customer portal in test mode.,5,Working checkout flow
+PRJ-C006-03-M04,PRJ-C006-03,4,Webhook handling,Process subscription webhooks idempotently and update plan status.,4,Webhook endpoint with tests
+PRJ-C006-03-M05,PRJ-C006-03,5,Plan limits and security review,Enforce plan limits and review against OWASP Top 10.,4,Limits enforcement and checklist
+PRJ-C006-03-M06,PRJ-C006-03,6,Deploy and document,Deploy with environment separation and write runbook.,3,Live app and docs
+PRJ-C007-01-M01,PRJ-C007-01,1,Inspect and clean text,"Load data, check class balance and normalise text (case, punctuation, stop words).",2,Cleaned corpus and EDA
+PRJ-C007-01-M02,PRJ-C007-01,2,TF-IDF features,Vectorise text and examine top terms for spam vs ham.,2,Feature notebook
+PRJ-C007-01-M03,PRJ-C007-01,3,Train and compare,"Train Naive Bayes, logistic regression and linear SVM; evaluate precision, recall, F1.",3,Comparison table
+PRJ-C007-01-M04,PRJ-C007-01,4,Error analysis and wrap-up,Review false positives and write a predict() helper.,2,Error analysis and helper script
+PRJ-C007-02-M01,PRJ-C007-02,1,Build the baseline,Train a TF-IDF plus logistic regression baseline and record metrics.,2,Baseline results
+PRJ-C007-02-M02,PRJ-C007-02,2,Prepare data,"Load IMDB via Datasets, tokenize and create train/validation splits.",3,Tokenised dataset pipeline
+PRJ-C007-02-M03,PRJ-C007-02,3,Fine-tune,Fine-tune a small transformer (e.g. DistilBERT) with the Trainer API.,4,Fine-tuned checkpoint
+PRJ-C007-02-M04,PRJ-C007-02,4,Evaluate and compare,"Compare accuracy, F1, speed and model size against the baseline; inspect errors.",3,Comparison report
+PRJ-C007-02-M05,PRJ-C007-02,5,Inference script,Write a batch inference script and document usage.,2,CLI inference script
+PRJ-C007-03-M01,PRJ-C007-03,1,Study the task and data,"Review the dataset, summary length statistics and evaluation metrics.",3,Task analysis notes
+PRJ-C007-03-M02,PRJ-C007-03,2,Extractive baseline,Implement a simple lead-3 / TextRank baseline and compute ROUGE.,3,Baseline scores
+PRJ-C007-03-M03,PRJ-C007-03,3,Fine-tune a summariser,Fine-tune a small seq2seq model (optionally with LoRA) on a data subset.,6,Fine-tuned model
+PRJ-C007-03-M04,PRJ-C007-03,4,Evaluate and analyse errors,Compute ROUGE and manually review 30 outputs for hallucinations.,4,Evaluation report with failure cases
+PRJ-C007-03-M05,PRJ-C007-03,5,Serve the model,Expose /summarise with length control and batch support in Docker.,4,Dockerised API
+PRJ-C008-01-M01,PRJ-C008-01,1,Load and visualise,"Load Fashion-MNIST, normalise and view sample images.",1,Data loading notebook
+PRJ-C008-01-M02,PRJ-C008-01,2,Dense baseline,Train a fully connected network and record accuracy.,2,Baseline results
+PRJ-C008-01-M03,PRJ-C008-01,3,CNN model,"Build a small CNN, add dropout and data augmentation.",3,Trained CNN
+PRJ-C008-01-M04,PRJ-C008-01,4,Evaluate and save,"Plot learning curves, confusion matrix and save the model.",2,Evaluation section and weights file
+PRJ-C008-02-M01,PRJ-C008-02,1,Prepare the dataset,Convert masks/annotations to YOLO format and split into train/val.,3,Dataset in YOLO format
+PRJ-C008-02-M02,PRJ-C008-02,2,Baseline inference,Run a pretrained YOLO on the validation images and record mAP.,2,Baseline mAP
+PRJ-C008-02-M03,PRJ-C008-02,3,Augment and fine-tune,Apply augmentations and fine-tune for several epochs.,5,Fine-tuned weights
+PRJ-C008-02-M04,PRJ-C008-02,4,Evaluate and analyse,"Review PR curves and failure cases (occlusion, small people).",3,Evaluation report
+PRJ-C008-02-M05,PRJ-C008-02,5,Video demo,Run detection on a video with OpenCV and export annotated output.,2,Annotated demo video
+PRJ-C008-03-M01,PRJ-C008-03,1,Collect and label samples,Gather receipt images and hand-label 40 samples with ground-truth fields.,4,Labelled evaluation set
+PRJ-C008-03-M02,PRJ-C008-03,2,Image preprocessing,"Implement deskew, denoise and thresholding with OpenCV and measure OCR gains.",5,Preprocessing module
+PRJ-C008-03-M03,PRJ-C008-03,3,Run and compare OCR engines,Compare Tesseract and EasyOCR on character and field accuracy.,4,OCR comparison report
+PRJ-C008-03-M04,PRJ-C008-03,4,Field extraction,"Use regex and layout heuristics to extract total, date and vendor.",5,Extraction module with tests
+PRJ-C008-03-M05,PRJ-C008-03,5,Expose as API,Wrap pipeline in FastAPI returning JSON with confidence flags.,3,Working API and README
+PRJ-C009-01-M01,PRJ-C009-01,1,Learn the API,"Make first API calls, handle keys securely and read token usage.",2,Script with secure key handling
+PRJ-C009-01-M02,PRJ-C009-01,2,Design prompts,"Write prompt templates for explain, quiz and summarise with JSON output.",3,Prompt library
+PRJ-C009-01-M03,PRJ-C009-01,3,Build the interface,Create the Gradio UI with tabs per feature and basic error handling.,3,Working app
+PRJ-C009-01-M04,PRJ-C009-01,4,Test and document,"Create 15 test inputs, review failures, and write a README with safety notes.",2,Test log and README
+PRJ-C009-02-M01,PRJ-C009-02,1,Choose and ingest documents,"Select open documentation, extract text and clean it.",2,Cleaned corpus
+PRJ-C009-02-M02,PRJ-C009-02,2,Chunk and embed,Experiment with chunk sizes and embed into a Chroma collection.,3,Populated vector store
+PRJ-C009-02-M03,PRJ-C009-02,3,Build the RAG chain,"Retrieve top-k chunks, build a grounded prompt and return citations.",4,Working RAG pipeline
+PRJ-C009-02-M04,PRJ-C009-02,4,Create an evaluation set,Write 20 questions with expected answers and measure retrieval hit rate.,3,Evaluation sheet and scores
+PRJ-C009-02-M05,PRJ-C009-02,5,Add UI and refusal behaviour,Build Gradio chat UI that says when context is insufficient.,3,Deployed demo
+PRJ-C009-03-M01,PRJ-C009-03,1,Define scope and tools,"Specify intents, tool schemas and failure behaviour for a mock shop.",3,Agent spec and tool schemas
+PRJ-C009-03-M02,PRJ-C009-03,2,Implement tools,"Build mock order, FAQ and ticket tools with Pydantic validation.",4,Tested tool module
+PRJ-C009-03-M03,PRJ-C009-03,3,Build the agent graph,"Create a LangGraph workflow with routing, tool calls and human-handoff node.",6,Working agent graph
+PRJ-C009-03-M04,PRJ-C009-03,4,Tracing and evaluation,Log runs to LangSmith and create 30 test conversations with pass/fail checks.,5,Evaluation suite and report
+PRJ-C009-03-M05,PRJ-C009-03,5,Guardrails and API,"Add input checks, refusal rules and expose the agent via FastAPI.",4,Hardened API and safety checklist
+PRJ-C010-01-M01,PRJ-C010-01,1,Set up the project,"Create repo structure, virtual environment and a baseline training script.",2,Repo with training script
+PRJ-C010-01-M02,PRJ-C010-01,2,Track experiments,"Log parameters, metrics and models to MLflow across 5 runs.",2,MLflow experiment comparison
+PRJ-C010-01-M03,PRJ-C010-01,3,Version data and pipeline,Add DVC for data and a dvc.yaml pipeline with stages.,3,Reproducible DVC pipeline
+PRJ-C010-01-M04,PRJ-C010-01,4,Reproduce and document,"Clone fresh, run dvc repro and document the workflow.",2,README with reproduction steps
+PRJ-C010-02-M01,PRJ-C010-02,1,Train and export the model,Train a model on the Adult dataset and save it with a version tag.,2,Exported model artifact
+PRJ-C010-02-M02,PRJ-C010-02,2,Build the service,Create prediction service with input validation and health endpoint.,3,Running API
+PRJ-C010-02-M03,PRJ-C010-02,3,Write tests,"Add unit and API tests with Pytest, including bad-input cases.",3,Test suite
+PRJ-C010-02-M04,PRJ-C010-02,4,Containerise,Write Dockerfile and docker-compose for local run.,3,Docker image
+PRJ-C010-02-M05,PRJ-C010-02,5,Automate with CI,"Create GitHub Actions workflow to lint, test and build the image.",3,Green CI pipeline
+PRJ-C010-03-M01,PRJ-C010-03,1,Architecture and baseline,Design the system and train a baseline model with a registered version.,4,Architecture diagram and registered model
+PRJ-C010-03-M02,PRJ-C010-03,2,Serve and instrument,Serve the model and expose latency/prediction metrics for Prometheus.,4,Instrumented service
+PRJ-C010-03-M03,PRJ-C010-03,3,Simulate drift,Generate shifted data streams to emulate production drift.,3,Drift simulation script
+PRJ-C010-03-M04,PRJ-C010-03,4,Drift reports and dashboards,Create Evidently reports and Grafana dashboards with alert rules.,5,Dashboards and alert rules
+PRJ-C010-03-M05,PRJ-C010-03,5,Automate retraining,"Trigger retraining on drift, compare candidate with champion and promote via registry.",6,Retraining workflow
+PRJ-C010-03-M06,PRJ-C010-03,6,Runbook,Write rollback steps and incident runbook.,2,Runbook document
+PRJ-C011-01-M01,PRJ-C011-01,1,Design the structure,"Plan modules (storage, domain, CLI) and commands.",1,Design sketch
+PRJ-C011-01-M02,PRJ-C011-01,2,Implement storage and domain logic,Create add/list/delete functions backed by SQLite.,3,Storage module
+PRJ-C011-01-M03,PRJ-C011-01,3,Build CLI commands,"Add commands for add, list, summary by category and month.",2,Working CLI
+PRJ-C011-01-M04,PRJ-C011-01,4,Test and document,"Write unit tests, README and use feature branches with pull requests.",3,"Tests, README and Git history"
+PRJ-C011-02-M01,PRJ-C011-02,1,Requirements and domain model,Write user stories and draw a class diagram.,3,Requirements and UML
+PRJ-C011-02-M02,PRJ-C011-02,2,Core domain and repository,Implement entities and a repository abstraction with in-memory and SQLite storage.,4,Domain layer with tests
+PRJ-C011-02-M03,PRJ-C011-02,3,Apply strategy and observer,Add pricing/discount strategies and low-stock notifications.,4,Pattern implementations
+PRJ-C011-02-M04,PRJ-C011-02,4,Interface layer,Expose features via CLI or small REST API.,3,Working interface
+PRJ-C011-02-M05,PRJ-C011-02,5,Review and refactor,Run a peer code review checklist and write 3 design-decision records.,3,Review notes and ADRs
+PRJ-C011-03-M01,PRJ-C011-03,1,Design protocol and architecture,"Define text protocol, command set and persistence strategy.",3,Design document
+PRJ-C011-03-M02,PRJ-C011-03,2,TCP server with core commands,Implement GET/SET/DEL/EXISTS with asyncio server and a test client.,5,Working server
+PRJ-C011-03-M03,PRJ-C011-03,3,Expiry (TTL),Add key expiry with lazy and periodic cleanup.,3,TTL feature with tests
+PRJ-C011-03-M04,PRJ-C011-03,4,Append-only persistence,"Log writes to disk, replay on start and compact the log.",5,Persistence and recovery tests
+PRJ-C011-03-M05,PRJ-C011-03,5,Benchmark and profile,Benchmark throughput and latency and fix the top bottleneck.,4,Benchmark report
+PRJ-C011-03-M06,PRJ-C011-03,6,Write-up,Document trade-offs versus Redis and known limitations.,2,Final design write-up
+PRJ-C012-01-M01,PRJ-C012-01,1,Wireframe and content,Sketch mobile and desktop layouts and prepare content.,1,Wireframes
+PRJ-C012-01-M02,PRJ-C012-01,2,Semantic structure,"Write semantic HTML with landmarks, alt text and headings.",2,HTML structure
+PRJ-C012-01-M03,PRJ-C012-01,3,Style and responsive layout,Build layout with Flexbox/Grid and breakpoints.,3,Responsive page
+PRJ-C012-01-M04,PRJ-C012-01,4,Audit and deploy,"Run Lighthouse, fix issues, deploy on Netlify.",2,Live page and audit notes
+PRJ-C012-02-M01,PRJ-C012-02,1,Setup and component plan,Scaffold with Vite and design the component tree.,2,Project skeleton
+PRJ-C012-02-M02,PRJ-C012-02,2,List and search,Fetch paginated data with TanStack Query and add debounced search.,4,List and search page
+PRJ-C012-02-M03,PRJ-C012-02,3,Detail page and routing,"Add detail route with types, stats and evolution info.",3,Detail page
+PRJ-C012-02-M04,PRJ-C012-02,4,Resilience and UX,"Add loading skeletons, error boundaries, and favourites in Web Storage.",3,Polished states
+PRJ-C012-02-M05,PRJ-C012-02,5,Test and deploy,Write component tests and deploy.,3,Tests and live URL
+PRJ-C012-03-M01,PRJ-C012-03,1,Define tokens and architecture,"Create design tokens (colour, spacing, type) and folder structure.",3,Token file and architecture notes
+PRJ-C012-03-M02,PRJ-C012-03,2,Build core components,Implement 6 components with props API and keyboard support.,7,Component set
+PRJ-C012-03-M03,PRJ-C012-03,3,Document in Storybook,Write stories with controls and usage guidelines.,4,Storybook site
+PRJ-C012-03-M04,PRJ-C012-03,4,Accessibility and unit tests,Test components with Testing Library and fix a11y issues.,5,Passing test suite
+PRJ-C012-03-M05,PRJ-C012-03,5,Bundle and budget,"Build library with Vite, check bundle size and tree-shaking.",3,Bundle report
+PRJ-C012-03-M06,PRJ-C012-03,6,Publish and version,"Prepare package.json, changelog and release process.",2,Release-ready package
+PRJ-C013-01-M01,PRJ-C013-01,1,Setup and screens,Create the project and design list/detail screens.,2,Navigable app skeleton
+PRJ-C013-01-M02,PRJ-C013-01,2,Room database,"Define entity, DAO and database and show notes in a list.",3,Persistent notes
+PRJ-C013-01-M03,PRJ-C013-01,3,CRUD and search,Add create/edit/delete and search with ViewModel and state.,3,Complete features
+PRJ-C013-01-M04,PRJ-C013-01,4,Polish and release build,Apply Material theme and build a signed debug/release APK.,2,APK and README
+PRJ-C013-02-M01,PRJ-C013-02,1,UX and architecture,Sketch screens and define MVVM layers.,2,Wireframes and architecture note
+PRJ-C013-02-M02,PRJ-C013-02,2,Compose UI,Build habit list and add/edit screens with state hoisting.,5,Compose screens
+PRJ-C013-02-M03,PRJ-C013-02,3,Data layer with Hilt,Add Room repository and inject with Hilt.,4,Persistence and DI
+PRJ-C013-02-M04,PRJ-C013-02,4,Reminders,Schedule daily reminders using WorkManager and notifications.,3,Working reminders
+PRJ-C013-02-M05,PRJ-C013-02,5,Testing,Write ViewModel and DAO tests.,3,Test suite
+PRJ-C013-03-M01,PRJ-C013-03,1,Architecture design,Define repository as the single source of truth and sync strategy.,3,Architecture diagram
+PRJ-C013-03-M02,PRJ-C013-03,2,Network layer,Create Retrofit API client with error mapping and caching.,4,API client
+PRJ-C013-03-M03,PRJ-C013-03,3,Local cache and repository,Cache stories in Room and expose Flow to UI.,5,Offline-first repository
+PRJ-C013-03-M04,PRJ-C013-03,4,Compose UI and paging,"Build feed with refresh, pagination and detail view.",5,Complete UI
+PRJ-C013-03-M05,PRJ-C013-03,5,Background sync,Use WorkManager for periodic sync with constraints.,3,Sync worker
+PRJ-C013-03-M06,PRJ-C013-03,6,Test and prepare release,Test repository and prepare release configuration and listing assets.,4,Tests and release checklist
+PRJ-C014-01-M01,PRJ-C014-01,1,Plan UI,Sketch the screen and list inputs/outputs.,1,Sketch
+PRJ-C014-01-M02,PRJ-C014-01,2,Build views and state,Create inputs with @State and computed totals.,3,Working calculator
+PRJ-C014-01-M03,PRJ-C014-01,3,History and polish,Persist recent splits and refine layout for different devices.,3,Complete app
+PRJ-C014-01-M04,PRJ-C014-01,4,Review guidelines,Check the app against HIG and capture screenshots.,1,Screenshots and notes
+PRJ-C014-02-M01,PRJ-C014-02,1,Model data,Define Recipe and Ingredient models with relationships.,2,Data model
+PRJ-C014-02-M02,PRJ-C014-02,2,List and detail UI,Build navigation stack with list/detail screens.,4,Navigable UI
+PRJ-C014-02-M03,PRJ-C014-02,3,Create/edit flows,Add forms with validation and image picker.,4,CRUD features
+PRJ-C014-02-M04,PRJ-C014-02,4,Search and favourites,Implement search and filtering.,3,Search feature
+PRJ-C014-02-M05,PRJ-C014-02,5,Test and refine,Write unit tests and fix accessibility issues.,3,Tests and accessibility notes
+PRJ-C014-03-M01,PRJ-C014-03,1,Architecture and API study,Review Open-Meteo API and design caching strategy.,3,Architecture note
+PRJ-C014-03-M02,PRJ-C014-03,2,Networking layer,Implement async/await client with error handling.,4,API client
+PRJ-C014-03-M03,PRJ-C014-03,3,Core Data cache,Cache forecasts and trips with refresh policy.,5,Cached data layer
+PRJ-C014-03-M04,PRJ-C014-03,4,UI and itinerary features,Build forecast view and trip planning screens.,6,Working app
+PRJ-C014-03-M05,PRJ-C014-03,5,Testing,Write tests with a mocked network layer.,3,Test suite
+PRJ-C014-03-M06,PRJ-C014-03,6,Beta release,"Archive, upload to App Store Connect and invite testers.",3,TestFlight build
+PRJ-C015-01-M01,PRJ-C015-01,1,Setup and UI sketch,Create project and plan screens.,1,Project skeleton
+PRJ-C015-01-M02,PRJ-C015-01,2,Widgets and navigation,Build deck list and card screens.,3,Navigable UI
+PRJ-C015-01-M03,PRJ-C015-01,3,State and persistence,Manage decks with state and store in local database.,3,Persistent data
+PRJ-C015-01-M04,PRJ-C015-01,4,Polish and demo,Add animations (flip) and record demo.,2,Demo video and README
+PRJ-C015-02-M01,PRJ-C015-02,1,Domain and data design,"Model users, groups, expenses and settlement logic.",2,Data model
+PRJ-C015-02-M02,PRJ-C015-02,2,Authentication,Add sign-up/sign-in with Firebase Authentication.,3,Auth flow
+PRJ-C015-02-M03,PRJ-C015-02,3,Groups and expenses,Create group and expense screens using Firestore and Riverpod.,5,Core features
+PRJ-C015-02-M04,PRJ-C015-02,4,Settlement logic,Implement and unit-test balance calculations.,3,Tested algorithm
+PRJ-C015-02-M05,PRJ-C015-02,5,Polish and release build,Handle offline/error states and build release artefacts.,3,Release build
+PRJ-C015-03-M01,PRJ-C015-03,1,Product and architecture,"Define features, screens and data model.",3,Product spec
+PRJ-C015-03-M02,PRJ-C015-03,2,Navigation and auth,Implement navigation and authentication.,5,Auth and navigation
+PRJ-C015-03-M03,PRJ-C015-03,3,Listings and search,Build listing creation with images and search/filter.,6,Listings features
+PRJ-C015-03-M04,PRJ-C015-03,4,Location and notifications,Add location access and push notifications.,5,Device integrations
+PRJ-C015-03-M05,PRJ-C015-03,5,Testing and performance,Test critical flows and fix list performance.,4,Tests and perf fixes
+PRJ-C015-03-M06,PRJ-C015-03,6,Build and distribute,Create preview builds and write release notes.,3,Distributable builds
+PRJ-C016-01-M01,PRJ-C016-01,1,Model the domain,"Design Student, Course and Grade classes with UML sketch.",1,Class diagram
+PRJ-C016-01-M02,PRJ-C016-01,2,Core logic with collections,Implement add/search/sort using collections and custom exceptions.,3,Working in-memory app
+PRJ-C016-01-M03,PRJ-C016-01,3,Persist with JDBC,Store data in a database with prepared statements.,3,Database-backed app
+PRJ-C016-01-M04,PRJ-C016-01,4,Test and package,Write JUnit tests and build with Maven.,2,Tests and runnable JAR
+PRJ-C016-02-M01,PRJ-C016-02,1,Domain and schema,Design accounts and transactions tables with Flyway migrations.,3,Migrations and ER diagram
+PRJ-C016-02-M02,PRJ-C016-02,2,REST layer,Build account endpoints with DTOs and validation.,4,Account API
+PRJ-C016-02-M03,PRJ-C016-02,3,Transfers with transactions,Implement atomic transfers and handle insufficient funds and concurrency.,4,Transfer service with tests
+PRJ-C016-02-M04,PRJ-C016-02,4,Security,Add JWT authentication and role-based authorisation.,4,Secured endpoints
+PRJ-C016-02-M05,PRJ-C016-02,5,Integration tests and docs,Add Testcontainers tests and OpenAPI docs.,3,Test suite and API docs
+PRJ-C016-03-M01,PRJ-C016-03,1,Domain decomposition,Define service boundaries and contracts.,3,Architecture document
+PRJ-C016-03-M02,PRJ-C016-03,2,Build services,"Implement order, inventory and payment services with own databases.",7,Three running services
+PRJ-C016-03-M03,PRJ-C016-03,3,Gateway and discovery,Add API gateway and service registry.,4,Gateway routing
+PRJ-C016-03-M04,PRJ-C016-03,4,Resilience,"Add circuit breaker, retry and timeout; test with failure injection.",5,Resilience tests
+PRJ-C016-03-M05,PRJ-C016-03,5,Compose and observe,Run everything with Docker Compose and add health endpoints.,3,Compose file and health checks
+PRJ-C016-03-M06,PRJ-C016-03,6,Document trade-offs,"Write about consistency, failure modes and what you would change.",2,Trade-off write-up
+PRJ-C017-01-M01,PRJ-C017-01,1,Plan commands and safety,Define commands and a dry-run/undo strategy.,1,CLI design note
+PRJ-C017-01-M02,PRJ-C017-01,2,Scan and classify,Walk directories and classify by extension and date.,2,Scanner module
+PRJ-C017-01-M03,PRJ-C017-01,3,Move and detect duplicates,Move files safely and detect duplicates with SHA-256.,3,Organiser and duplicate report
+PRJ-C017-01-M04,PRJ-C017-01,4,Test and package,Add tests with temp directories and logging.,2,Tests and README
+PRJ-C017-02-M01,PRJ-C017-02,1,Inspect target and robots rules,Read the site's terms/robots and identify selectors.,1,Scraping notes
+PRJ-C017-02-M02,PRJ-C017-02,2,Scraper,"Extract name, price and availability with retries and timeouts.",4,Scraper module
+PRJ-C017-02-M03,PRJ-C017-02,3,Store history,Save timestamped prices in SQLite avoiding duplicates.,3,Price history DB
+PRJ-C017-02-M04,PRJ-C017-02,4,Alerts and scheduling,Detect drops and send notification (email or console) on a schedule.,3,Alert system
+PRJ-C017-02-M05,PRJ-C017-02,5,Report,Plot price history and write README on ethics and limits.,3,Chart and README
+PRJ-C017-03-M01,PRJ-C017-03,1,Design the architecture,"Define sources, schemas and failure/backoff policy.",2,Architecture note
+PRJ-C017-03-M02,PRJ-C017-03,2,Async fetch layer,Implement concurrent fetching with limits and retries.,5,Async client module
+PRJ-C017-03-M03,PRJ-C017-03,3,Validation and storage,Validate with Pydantic models and store valid/invalid records separately.,4,Validated pipeline
+PRJ-C017-03-M04,PRJ-C017-03,4,"Typing, linting and tests","Add type hints, mypy, Ruff and tests with mocked HTTP.",5,Passing quality checks
+PRJ-C017-03-M05,PRJ-C017-03,5,Package and document,"Build with pyproject, add CLI and usage docs.",3,Installable package
+PRJ-C017-03-M06,PRJ-C017-03,6,Benchmark,Compare sync vs async throughput and report.,2,Benchmark results
+PRJ-C018-01-M01,PRJ-C018-01,1,Model entities,"Create product, category and stock movement classes.",1,Entity classes
+PRJ-C018-01-M02,PRJ-C018-01,2,EF Core setup,Configure DbContext and migrations.,2,Working database
+PRJ-C018-01-M03,PRJ-C018-01,3,Business logic with LINQ,"Implement search, low-stock reports and totals.",3,Reports
+PRJ-C018-01-M04,PRJ-C018-01,4,Tests and wrap-up,Write xUnit tests and README.,2,Test suite
+PRJ-C018-02-M01,PRJ-C018-02,1,Design domain,"Model patients, doctors, slots and appointments.",2,ER diagram
+PRJ-C018-02-M02,PRJ-C018-02,2,Core endpoints,Build CRUD APIs with DI and DTOs.,4,Working endpoints
+PRJ-C018-02-M03,PRJ-C018-02,3,Booking rules,Prevent overlaps with constraints and tests.,3,Booking logic with tests
+PRJ-C018-02-M04,PRJ-C018-02,4,Identity and roles,Add Identity with patient/doctor/admin roles and JWT.,4,Secured API
+PRJ-C018-02-M05,PRJ-C018-02,5,Docs and tests,Add Swagger docs and integration tests.,3,Docs and test suite
+PRJ-C018-03-M01,PRJ-C018-03,1,Design events and UI,Define order lifecycle events and dashboard screens.,3,Design notes
+PRJ-C018-03-M02,PRJ-C018-03,2,Order API and persistence,Build order service and EF Core storage.,5,Order service
+PRJ-C018-03-M03,PRJ-C018-03,3,SignalR hub,Broadcast status changes to connected clients.,4,Live updates
+PRJ-C018-03-M04,PRJ-C018-03,4,Blazor dashboard,"Build components with filters, live table and connection state.",6,Working dashboard
+PRJ-C018-03-M05,PRJ-C018-03,5,Logging and tests,Add Serilog structured logs and tests for hub and services.,4,Logs and tests
+PRJ-C018-03-M06,PRJ-C018-03,6,Deploy,Deploy to a cloud host or container and document.,3,Deployed app
+PRJ-C019-01-M01,PRJ-C019-01,1,Set up and design,"Configure local PHP and MySQL, design the table.",1,Working environment
+PRJ-C019-01-M02,PRJ-C019-01,2,Form and validation,Build form with server-side validation.,2,Validated form
+PRJ-C019-01-M03,PRJ-C019-01,3,Store safely,Insert and read with PDO prepared statements; escape output.,2,Persistent guestbook
+PRJ-C019-01-M04,PRJ-C019-01,4,CSRF and sessions,"Add CSRF tokens, rate limit posting and admin login.",3,Hardened app
+PRJ-C019-02-M01,PRJ-C019-02,1,Plan and scaffold,Define entities and scaffold the Laravel app.,2,Project skeleton
+PRJ-C019-02-M02,PRJ-C019-02,2,Models and relationships,"Create posts, categories, tags with Eloquent relationships.",3,Models and migrations
+PRJ-C019-02-M03,PRJ-C019-02,3,CRUD and Blade views,Build admin CRUD with validation and image upload.,5,Admin panel
+PRJ-C019-02-M04,PRJ-C019-02,4,API and auth,Expose JSON API with Sanctum tokens.,3,Authenticated API
+PRJ-C019-02-M05,PRJ-C019-02,5,Tests and deploy,Write feature tests and deploy.,3,Tests and live site
+PRJ-C019-03-M01,PRJ-C019-03,1,Domain design,"Model vendors, products, orders and payouts.",3,Domain and ER diagram
+PRJ-C019-03-M02,PRJ-C019-03,2,Vendor and product APIs,Implement role-based APIs with policies.,5,Vendor/product endpoints
+PRJ-C019-03-M03,PRJ-C019-03,3,Order workflow,Implement order placement with events and queued notifications.,5,Order flow
+PRJ-C019-03-M04,PRJ-C019-03,4,Optimise queries,Remove N+1 queries and add indexes.,3,Optimisation report
+PRJ-C019-03-M05,PRJ-C019-03,5,Testing and static analysis,Reach target coverage with Pest and pass PHPStan level.,5,Test and analysis results
+PRJ-C019-03-M06,PRJ-C019-03,6,Documentation,Document API and deployment steps.,2,API docs
+PRJ-C020-01-M01,PRJ-C020-01,1,Set up module and CLI,Initialise Go module and Cobra command.,1,CLI skeleton
+PRJ-C020-01-M02,PRJ-C020-01,2,Sequential checker,Implement HTTP checks with timeout.,2,Working checker
+PRJ-C020-01-M03,PRJ-C020-01,3,Add concurrency,"Use goroutines, channels and a worker pool.",3,Concurrent checker
+PRJ-C020-01-M04,PRJ-C020-01,4,Test and release,Write table-driven tests and build binaries.,2,Tests and binary
+PRJ-C020-02-M01,PRJ-C020-02,1,Design API and layout,"Plan routes, layers and folder layout.",2,API spec
+PRJ-C020-02-M02,PRJ-C020-02,2,Handlers and persistence,Implement CRUD with GORM and validation.,5,Working service
+PRJ-C020-02-M03,PRJ-C020-02,3,Context and middleware,"Add request IDs, logging, timeouts, graceful shutdown.",3,Middleware
+PRJ-C020-02-M04,PRJ-C020-02,4,Tests,Write handler tests with a test database.,3,Test suite
+PRJ-C020-02-M05,PRJ-C020-02,5,Containerise,Write multi-stage Dockerfile and compose.,2,Small Docker image
+PRJ-C020-03-M01,PRJ-C020-03,1,Design,"Define algorithms, config format and health-check protocol.",3,Design notes
+PRJ-C020-03-M02,PRJ-C020-03,2,Basic reverse proxy,Forward requests to backends using httputil.,4,Working proxy
+PRJ-C020-03-M03,PRJ-C020-03,3,Balancing strategies,Implement round-robin and least-connections safely.,4,Two strategies
+PRJ-C020-03-M04,PRJ-C020-03,4,Health checks and failover,Add active health checks and remove unhealthy backends.,4,Failover behaviour
+PRJ-C020-03-M05,PRJ-C020-03,5,Metrics and profiling,Expose Prometheus metrics and profile with pprof.,4,Metrics and profile findings
+PRJ-C020-03-M06,PRJ-C020-03,6,Benchmark,Compare with Nginx on a simple workload and report.,3,Benchmark report
+PRJ-C021-01-M01,PRJ-C021-01,1,Project setup,Create Cargo project and Clap arguments.,1,CLI skeleton
+PRJ-C021-01-M02,PRJ-C021-01,2,Parse logs,Read files line by line and parse with error handling.,3,Parser module
+PRJ-C021-01-M03,PRJ-C021-01,3,Aggregate and output,Count by level/time and serialise with Serde.,3,Summary output
+PRJ-C021-01-M04,PRJ-C021-01,4,Test and polish,Write tests and run Clippy cleanly.,2,Tests and Clippy-clean code
+PRJ-C021-02-M01,PRJ-C021-02,1,Design resources,Plan endpoints and data model.,2,API design
+PRJ-C021-02-M02,PRJ-C021-02,2,Server and routing,Create Axum router and handlers.,4,Basic API
+PRJ-C021-02-M03,PRJ-C021-02,3,Database integration,Connect SQLx with migrations and typed queries.,4,Persistent API
+PRJ-C021-02-M04,PRJ-C021-02,4,Error handling,Implement custom error type mapping to HTTP responses.,3,Consistent errors
+PRJ-C021-02-M05,PRJ-C021-02,5,Tests and containers,Add integration tests and Dockerfile.,3,Tests and image
+PRJ-C021-03-M01,PRJ-C021-03,1,Design crawler,"Plan frontier, politeness (robots, delays) and index structure.",3,Design document
+PRJ-C021-03-M02,PRJ-C021-03,2,Async fetcher,Implement bounded concurrent fetching with timeouts.,5,Fetcher module
+PRJ-C021-03-M03,PRJ-C021-03,3,Parse and extract,Extract text and links and deduplicate URLs.,4,Parser and frontier
+PRJ-C021-03-M04,PRJ-C021-03,4,Build index with Rayon,Build an inverted index in parallel.,4,Index builder
+PRJ-C021-03-M05,PRJ-C021-03,5,Search and CLI,Support ranked queries over the index.,4,Search CLI
+PRJ-C021-03-M06,PRJ-C021-03,6,Benchmark and profile,Measure memory/throughput and optimise.,3,Benchmark report
+PRJ-C022-01-M01,PRJ-C022-01,1,Design classes,"Define Book, Member and Library classes.",1,Class design
+PRJ-C022-01-M02,PRJ-C022-01,2,Implement with STL,Use containers and algorithms for search/sort.,3,Core functionality
+PRJ-C022-01-M03,PRJ-C022-01,3,Persistence,Save/load data from files with error handling.,2,File persistence
+PRJ-C022-01-M04,PRJ-C022-01,4,Build and test,Set up CMake and Google Test.,2,Build system and tests
+PRJ-C022-02-M01,PRJ-C022-02,1,Specify matching rules,Define order types and priority rules with examples.,2,Specification
+PRJ-C022-02-M02,PRJ-C022-02,2,Core data structures,Implement bid/ask books with maps and queues.,4,Order book
+PRJ-C022-02-M03,PRJ-C022-02,3,Matching logic,"Implement limit/market orders, partial fills and cancellations.",5,Matching engine
+PRJ-C022-02-M04,PRJ-C022-02,4,Test thoroughly,Write test cases for edge cases and run Valgrind for leaks.,4,Test suite and leak report
+PRJ-C022-02-M05,PRJ-C022-02,5,Benchmark,Measure orders per second and optimise one bottleneck.,3,Benchmark report
+PRJ-C022-03-M01,PRJ-C022-03,1,Baseline single-thread tool,Parse and aggregate large log files and record baseline.,4,Baseline tool and timings
+PRJ-C022-03-M02,PRJ-C022-03,2,Multi-thread pipeline,Create producer/consumer pipeline with thread pool.,5,Parallel tool
+PRJ-C022-03-M03,PRJ-C022-03,3,Debug concurrency,Find races or deadlocks using GDB/sanitizers and fix them.,4,Bug log
+PRJ-C022-03-M04,PRJ-C022-03,4,Profile and optimise,Profile hotspots and fix top issues.,4,Profiling report
+PRJ-C022-03-M05,PRJ-C022-03,5,Custom memory pool,Implement pool allocator and compare allocations/time.,5,Allocator and comparison
+PRJ-C022-03-M06,PRJ-C022-03,6,Test and document,Add tests and write performance findings.,3,Tests and write-up
+PRJ-C023-01-M01,PRJ-C023-01,1,Design endpoints,Define resources and responses for monitors and checks.,1,API spec
+PRJ-C023-01-M02,PRJ-C023-01,2,Express API and storage,Implement CRUD for monitors with persistent storage.,3,CRUD API
+PRJ-C023-01-M03,PRJ-C023-01,3,Scheduled checks,Run periodic HTTP checks with timeouts and record status and latency.,3,Scheduler module
+PRJ-C023-01-M04,PRJ-C023-01,4,Tests and docs,"Write Jest tests, handle errors centrally and write README.",2,Tests and README
+PRJ-C023-02-M01,PRJ-C023-02,1,Plan events and data,"Define socket events, rooms and message schema.",2,Event spec
+PRJ-C023-02-M02,PRJ-C023-02,2,Authentication,Add JWT login and authenticate socket connections.,3,Secure handshake
+PRJ-C023-02-M03,PRJ-C023-02,3,Rooms and messaging,"Implement rooms, history persistence and typing/presence events.",5,Working chat features
+PRJ-C023-02-M04,PRJ-C023-02,4,Scale with Redis,Run two instances with Redis adapter and verify cross-instance delivery.,3,Multi-instance demo
+PRJ-C023-02-M05,PRJ-C023-02,5,Test and harden,"Add rate limiting, input validation and a basic load test.",3,Load-test notes
+PRJ-C023-03-M01,PRJ-C023-03,1,Architecture design,"Define API, queue topology, job states and failure policy.",3,Architecture diagram
+PRJ-C023-03-M02,PRJ-C023-03,2,Upload API,Implement streaming upload endpoint and job creation.,4,Upload API
+PRJ-C023-03-M03,PRJ-C023-03,3,Worker pipeline,Process images in workers with concurrency and retries.,5,Working workers
+PRJ-C023-03-M04,PRJ-C023-03,4,Failure handling,"Add dead-letter queue, idempotency and graceful shutdown.",4,Failure-handling tests
+PRJ-C023-03-M05,PRJ-C023-03,5,Observability,"Add job metrics, structured logs and a queue dashboard.",3,Metrics and dashboard
+PRJ-C023-03-M06,PRJ-C023-03,6,Compose and load test,Package with Docker Compose and run load tests.,3,Stack and results
+PRJ-C024-01-M01,PRJ-C024-01,1,Plan data and routes,Design recipe schema and REST routes.,1,Schema and route list
+PRJ-C024-01-M02,PRJ-C024-01,2,Build the API,Implement CRUD routes with validation.,3,Express API
+PRJ-C024-01-M03,PRJ-C024-01,3,Build React UI,"Create list, detail and form pages and connect to API.",4,Working frontend
+PRJ-C024-01-M04,PRJ-C024-01,4,Search and deploy,Add search/filter and deploy frontend and backend.,2,Live app
+PRJ-C024-02-M01,PRJ-C024-02,1,Auth backend,Implement register/login with hashed passwords and JWT.,4,Auth API
+PRJ-C024-02-M02,PRJ-C024-02,2,Posts and ownership,Add post CRUD with owner-only edit/delete.,3,Post API
+PRJ-C024-02-M03,PRJ-C024-02,3,Comments and pagination,Add nested comments and paginated lists using aggregation.,4,Comments and pagination
+PRJ-C024-02-M04,PRJ-C024-02,4,Frontend integration,"Build React pages, protected routes and token handling.",5,Working UI
+PRJ-C024-02-M05,PRJ-C024-02,5,Security and deployment,"Add Helmet, CORS rules and rate limits; deploy.",3,Hardened live app
+PRJ-C024-03-M01,PRJ-C024-03,1,Architecture and schema,"Design product, order and user schemas and API surface.",3,Architecture notes
+PRJ-C024-03-M02,PRJ-C024-03,2,Catalogue and cart,"Build catalogue API, filters and cart state management.",5,Catalogue and cart
+PRJ-C024-03-M03,PRJ-C024-03,3,Checkout and webhooks,Integrate Stripe Checkout and confirm orders via webhook.,5,Working test payments
+PRJ-C024-03-M04,PRJ-C024-03,4,Admin panel,Add role-based admin for products and orders with image upload.,4,Admin features
+PRJ-C024-03-M05,PRJ-C024-03,5,Testing,Write API tests and Cypress E2E for checkout.,4,Test suites
+PRJ-C024-03-M06,PRJ-C024-03,6,Security and deploy,"Review OWASP risks, set env secrets and deploy.",3,Live store and security checklist
+PRJ-C025-01-M01,PRJ-C025-01,1,Plan screens and data,Write question JSON and sketch screens.,1,Question data and sketches
+PRJ-C025-01-M02,PRJ-C025-01,2,Render questions,Use DOM manipulation to show questions and handle answers.,3,Playable quiz
+PRJ-C025-01-M03,PRJ-C025-01,3,Timer and scoring,"Add timer, score logic and results screen.",2,Scoring features
+PRJ-C025-01-M04,PRJ-C025-01,4,Persist and publish,Store high scores in Web Storage and publish via GitHub Pages.,2,Live site
+PRJ-C025-02-M01,PRJ-C025-02,1,Information architecture,"Plan page types, URLs and content outline.",2,Sitemap and wireframes
+PRJ-C025-02-M02,PRJ-C025-02,2,Build the site,Implement layouts and content collections in Astro.,5,Working multi-page site
+PRJ-C025-02-M03,PRJ-C025-02,3,On-page SEO,"Add titles, meta, structured data, sitemap and robots.",3,SEO implementation
+PRJ-C025-02-M04,PRJ-C025-02,4,Performance tuning,"Optimise images, fonts and JavaScript; measure Core Web Vitals.",4,Before/after Lighthouse report
+PRJ-C025-02-M05,PRJ-C025-02,5,Deploy and monitor,Deploy and document performance checks.,2,Live site
+PRJ-C025-03-M01,PRJ-C025-03,1,Architecture,"Decide data model, sync strategy and caching approach.",3,Architecture notes
+PRJ-C025-03-M02,PRJ-C025-03,2,App shell and UI,Build notes UI with local persistence.,5,Working offline UI
+PRJ-C025-03-M03,PRJ-C025-03,3,Service worker,Precache the shell and implement runtime caching strategies.,5,Offline-ready app
+PRJ-C025-03-M04,PRJ-C025-03,4,Backend and sync,Create small API and sync queued changes with conflict handling.,6,Sync feature
+PRJ-C025-03-M05,PRJ-C025-03,5,"Install, audit and test","Add manifest, test installability and run Lighthouse audit.",3,Audit results
+PRJ-C025-03-M06,PRJ-C025-03,6,Demo and document,Record offline demo and document limitations.,2,Demo and README
+PRJ-C026-01-M01,PRJ-C026-01,1,Model resources,"List resources, relationships and URLs; choose status codes.",1,Resource model
+PRJ-C026-01-M02,PRJ-C026-01,2,Write the OpenAPI spec,"Describe endpoints, schemas and errors in OpenAPI.",2,Valid OpenAPI file
+PRJ-C026-01-M03,PRJ-C026-01,3,Implement the API,Implement endpoints matching the contract.,3,Running API
+PRJ-C026-01-M04,PRJ-C026-01,4,Test and document,Write Postman tests and publish Swagger documentation.,2,Collection and docs
+PRJ-C026-02-M01,PRJ-C026-02,1,Schema design,"Design types, queries and mutations.",2,GraphQL schema
+PRJ-C026-02-M02,PRJ-C026-02,2,Resolvers and data layer,Implement resolvers backed by a database.,4,Working queries
+PRJ-C026-02-M03,PRJ-C026-02,3,Fix N+1,Add batching (DataLoader pattern) and measure query counts.,3,Before/after query counts
+PRJ-C026-02-M04,PRJ-C026-02,4,Authentication and authorisation,Protect mutations with JWT and field-level rules.,3,Secured API
+PRJ-C026-02-M05,PRJ-C026-02,5,Compare and document,Write REST vs GraphQL trade-off note.,2,Comparison note
+PRJ-C026-03-M01,PRJ-C026-03,1,Threat model and design,"List abuse cases and design auth, limits and versions.",3,Threat model and design doc
+PRJ-C026-03-M02,PRJ-C026-03,2,Auth server,Implement OAuth 2.0 flow and scoped API keys.,6,Working auth
+PRJ-C026-03-M03,PRJ-C026-03,3,Rate limiting,Add token-bucket limits with Redis and proper headers.,4,Rate-limit middleware
+PRJ-C026-03-M04,PRJ-C026-03,4,Versioning and docs,Provide v1/v2 with deprecation headers and OpenAPI docs.,3,Versioned API and docs
+PRJ-C026-03-M05,PRJ-C026-03,5,Webhook delivery,Implement signed webhooks with retries and delivery logs.,5,Reliable webhooks
+PRJ-C026-03-M06,PRJ-C026-03,6,Security testing,Test against OWASP API Top 10 and fix findings.,4,Security report
+PRJ-C027-01-M01,PRJ-C027-01,1,Learn the basics,Blink an LED and print to serial; read datasheet for sensor.,1,Working blink and serial output
+PRJ-C027-01-M02,PRJ-C027-01,2,Read the sensor,Convert sensor readings to temperature and filter noise.,2,Sensor reading code
+PRJ-C027-01-M03,PRJ-C027-01,3,Show on LCD,Use I2C to display values and a buzzer/LED alert.,3,Display and alert
+PRJ-C027-01-M04,PRJ-C027-01,4,Document,Create wiring diagram and README with calibration notes.,1,Diagram and README
+PRJ-C027-02-M01,PRJ-C027-02,1,Task design,"Identify tasks, priorities and shared resources.",2,Task diagram
+PRJ-C027-02-M02,PRJ-C027-02,2,Sensor task,Read sensors periodically with accurate timing.,3,Sensor task
+PRJ-C027-02-M03,PRJ-C027-02,3,Queues and logging,Send readings to a logging task over a queue and print via UART.,3,Queue-based logging
+PRJ-C027-02-M04,PRJ-C027-02,4,Synchronisation,Protect shared peripherals with mutexes and test for priority issues.,3,Synchronisation tests
+PRJ-C027-02-M05,PRJ-C027-02,5,Measure and report,Measure task timings and stack usage and document.,3,Timing report
+PRJ-C027-03-M01,PRJ-C027-03,1,Environment and hello-world,Install Zephyr toolchain and run sample on QEMU or board.,4,Working build environment
+PRJ-C027-03-M02,PRJ-C027-03,2,Bootloader basics,Build MCUboot and understand flash layout and image slots.,4,Flash map documentation
+PRJ-C027-03-M03,PRJ-C027-03,3,Signed images,"Sign images, and confirm tampered images are rejected.",4,Signature verification test
+PRJ-C027-03-M04,PRJ-C027-03,4,Update and rollback,Implement update with confirm/revert flow.,5,Update and rollback demo
+PRJ-C027-03-M05,PRJ-C027-03,5,Failure testing,"Test power-loss, bad-image and downgrade scenarios.",4,Test log
+PRJ-C027-03-M06,PRJ-C027-03,6,Design write-up,"Explain threat model, limitations and next steps.",2,Write-up
+PRJ-C028-01-M01,PRJ-C028-01,1,Sensor and Wi-Fi,Read moisture sensor and connect to Wi-Fi.,2,Sensor and connectivity
+PRJ-C028-01-M02,PRJ-C028-01,2,Local broker,Install Mosquitto and design topic structure.,2,Broker and topic note
+PRJ-C028-01-M03,PRJ-C028-01,3,Publish telemetry,Publish JSON readings with reconnect logic.,3,Publisher
+PRJ-C028-01-M04,PRJ-C028-01,4,Subscribe and alert,Subscribe on a laptop and show alert when soil is dry.,2,End-to-end demo
+PRJ-C028-02-M01,PRJ-C028-02,1,Architecture,"Design topics, flows and storage schema.",2,Architecture diagram
+PRJ-C028-02-M02,PRJ-C028-02,2,Device simulators or sensors,Publish temperature/humidity from real or simulated devices.,3,Data publishers
+PRJ-C028-02-M03,PRJ-C028-02,3,Pipeline with Node-RED,"Subscribe, transform and write to InfluxDB.",4,Working pipeline
+PRJ-C028-02-M04,PRJ-C028-02,4,Dashboards and alerts,Build Grafana panels and alert rules.,4,Dashboard
+PRJ-C028-02-M05,PRJ-C028-02,5,Package and harden,"Run with Docker Compose, add broker authentication.",3,Compose stack
+PRJ-C028-03-M01,PRJ-C028-03,1,Design and cost plan,"Design ingestion pipeline, topic policy and cost estimate.",3,Design doc
+PRJ-C028-03-M02,PRJ-C028-03,2,Device provisioning,"Create things, certificates and least-privilege policies.",4,Provisioned devices
+PRJ-C028-03-M03,PRJ-C028-03,3,Simulator,Write Python simulator of 50 devices with realistic telemetry.,4,Fleet simulator
+PRJ-C028-03-M04,PRJ-C028-03,4,Ingestion and storage,Route messages via rules/Lambda into TimescaleDB.,5,Working ingestion
+PRJ-C028-03-M05,PRJ-C028-03,5,Dashboards and alerts,Visualise fleet health and add threshold/anomaly alerts.,4,Dashboard and alerts
+PRJ-C028-03-M06,PRJ-C028-03,6,Security review,"Review policies, rotation and failure handling; document.",3,Security notes
+PRJ-C029-01-M01,PRJ-C029-01,1,Game loop and player,"Create window, loop and player movement.",2,Moving player
+PRJ-C029-01-M02,PRJ-C029-01,2,Enemies and shooting,"Add enemy spawning, bullets and collisions.",3,Core gameplay
+PRJ-C029-01-M03,PRJ-C029-01,3,"Score, levels and sound","Add scoring, difficulty and audio.",2,Complete game
+PRJ-C029-01-M04,PRJ-C029-01,4,Polish and share,Add start/game-over screens and a gameplay clip.,1,Release package
+PRJ-C029-02-M01,PRJ-C029-02,1,Design the level,Write a one-page design with mechanics and win condition.,2,Design document
+PRJ-C029-02-M02,PRJ-C029-02,2,Player controller,"Implement movement, camera and interaction.",4,Playable character
+PRJ-C029-02-M03,PRJ-C029-02,3,Puzzle mechanics,"Create physics puzzles (pressure plates, movable objects).",5,Puzzle elements
+PRJ-C029-02-M04,PRJ-C029-02,4,Enemy AI and UI,"Add NavMesh patrol enemy, health UI and menus.",5,Complete level
+PRJ-C029-02-M05,PRJ-C029-02,5,Profile and build,Profile frame time and export a build.,3,Playable build
+PRJ-C029-03-M01,PRJ-C029-03,1,Networking design,Choose authority model and define synchronised state.,3,Network design doc
+PRJ-C029-03-M02,PRJ-C029-03,2,Connect and lobby,Implement host/join and a simple lobby.,4,Connection flow
+PRJ-C029-03-M03,PRJ-C029-03,3,Synchronise gameplay,Sync player movement and actions with server authority.,6,Synced gameplay
+PRJ-C029-03-M04,PRJ-C029-03,4,Latency handling,Add interpolation/prediction and test with simulated latency.,5,Latency test results
+PRJ-C029-03-M05,PRJ-C029-03,5,Profile and optimise,Profile bandwidth and CPU and fix issues.,4,Profiling report
+PRJ-C029-03-M06,PRJ-C029-03,6,Playtest and document,Run a two-player test and document findings.,3,Playtest notes
+PRJ-C030-01-M01,PRJ-C030-01,1,Learn the basics,Write and run a simple contract in Remix.,1,Remix experiment
+PRJ-C030-01-M02,PRJ-C030-01,2,Token contract,Extend OpenZeppelin ERC-20 with minting limits and ownership rules.,2,Token contract
+PRJ-C030-01-M03,PRJ-C030-01,3,Tests,"Write Hardhat tests for transfers, allowances and access control.",3,Passing test suite
+PRJ-C030-01-M04,PRJ-C030-01,4,Deploy,Deploy locally and to a testnet and verify the contract.,2,Deployment script and address list
+PRJ-C030-02-M01,PRJ-C030-02,1,Design the contract,"Define voting phases, roles and events.",2,Contract design
+PRJ-C030-02-M02,PRJ-C030-02,2,Implement and test,Write the contract and thorough Hardhat tests.,5,Contract and tests
+PRJ-C030-02-M03,PRJ-C030-02,3,Frontend connection,"Connect wallet, read proposals and submit votes.",5,Working UI
+PRJ-C030-02-M04,PRJ-C030-02,4,Edge cases and security,"Test double-voting, timing and reentrancy risks.",3,Security test notes
+PRJ-C030-02-M05,PRJ-C030-02,5,Deploy and document,Deploy to testnet and write user guide.,2,Live dApp
+PRJ-C030-03-M01,PRJ-C030-03,1,Design marketplace,"Define listing, escrow, fee and royalty flows.",3,Design with threat model
+PRJ-C030-03-M02,PRJ-C030-03,2,Core contracts,Implement listing and purchase with escrow.,6,Marketplace contracts
+PRJ-C030-03-M03,PRJ-C030-03,3,Fuzz and invariant tests,Write Foundry fuzz and invariant tests.,5,Test suite
+PRJ-C030-03-M04,PRJ-C030-03,4,Static analysis and fixes,"Run Slither, triage and fix findings.",4,Slither report and fixes
+PRJ-C030-03-M05,PRJ-C030-03,5,Frontend and IPFS metadata,Build minimal UI and store metadata on IPFS.,5,Working frontend
+PRJ-C030-03-M06,PRJ-C030-03,6,Audit-style report,"Write findings, risks and recommendations.",3,Audit report

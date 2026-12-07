@@ -15,102 +15,24 @@ from fastapi import FastAPI, File, UploadFile, Form, HTTPException, Depends, Hea
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse, Response
-from sqlalchemy import inspect, text
 from sqlalchemy.orm import Session
 from pydantic import BaseModel, Field
 
 import models
-from database import engine, get_db
+from database import DatabaseConnectionError, check_database_connection, get_db
 from engine.pipeline import GoalMateEngine
 
 if os.name == "nt" and hasattr(asyncio, "WindowsSelectorEventLoopPolicy"):
     asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
 
-def ensure_schema():
-    models.Base.metadata.create_all(bind=engine)
-    inspector = inspect(engine)
-    if "roadmap_items" in inspector.get_table_names():
-        existing = {column["name"] for column in inspector.get_columns("roadmap_items")}
-        roadmap_columns = {
-            "roadmap_id": "INTEGER",
-            "recommendation_id": "INTEGER",
-            "semester": "INTEGER DEFAULT 1",
-            "category": "VARCHAR DEFAULT 'skill'",
-            "source": "VARCHAR DEFAULT 'generated'",
-        }
-        with engine.begin() as conn:
-            for column, definition in roadmap_columns.items():
-                if column not in existing:
-                    conn.execute(text(f"ALTER TABLE roadmap_items ADD COLUMN {column} {definition}"))
-    if "daily_plan_items" in inspector.get_table_names():
-        existing = {column["name"] for column in inspector.get_columns("daily_plan_items")}
-        if "task_id" not in existing:
-            with engine.begin() as conn:
-                conn.execute(text("ALTER TABLE daily_plan_items ADD COLUMN task_id INTEGER"))
-    if "user_projects" in inspector.get_table_names():
-        existing = {column["name"] for column in inspector.get_columns("user_projects")}
-        project_columns = {
-            "source_project_id": "VARCHAR",
-            "completed_at": "DATETIME",
-            "difficulty": "VARCHAR DEFAULT 'Intermediate'",
-            "technologies": "TEXT DEFAULT '[]'",
-            "required_skills": "TEXT DEFAULT '[]'",
-            "estimated_hours": "FLOAT DEFAULT 20.0",
-            "github_url": "VARCHAR DEFAULT ''",
-            "demo_url": "VARCHAR DEFAULT ''",
-            "submission_description": "TEXT DEFAULT ''",
-            "screenshot_urls": "TEXT DEFAULT '[]'",
-            "submitted_at": "DATETIME",
-        }
-        with engine.begin() as conn:
-            for column, definition in project_columns.items():
-                if column not in existing:
-                    conn.execute(text(f"ALTER TABLE user_projects ADD COLUMN {column} {definition}"))
-    if "project_tasks" in inspector.get_table_names():
-        existing = {column["name"] for column in inspector.get_columns("project_tasks")}
-        with engine.begin() as conn:
-            if "milestone_id" not in existing:
-                conn.execute(text("ALTER TABLE project_tasks ADD COLUMN milestone_id INTEGER"))
-    if "project_milestones" in inspector.get_table_names():
-        existing = {column["name"] for column in inspector.get_columns("project_milestones")}
-        milestone_columns = {
-            "objective": "TEXT DEFAULT ''",
-            "instructions": "TEXT DEFAULT '[]'",
-            "expected_output": "TEXT DEFAULT ''",
-            "completion_criteria": "TEXT DEFAULT '[]'",
-            "notes": "TEXT DEFAULT ''",
-        }
-        with engine.begin() as conn:
-            for column, definition in milestone_columns.items():
-                if column not in existing:
-                    conn.execute(text(f"ALTER TABLE project_milestones ADD COLUMN {column} {definition}"))
-    if "learning_logs" in inspector.get_table_names():
-        existing = {column["name"] for column in inspector.get_columns("learning_logs")}
-        learning_columns = {
-            "resource_id": "VARCHAR",
-            "status": "VARCHAR DEFAULT 'completed'",
-        }
-        with engine.begin() as conn:
-            for column, definition in learning_columns.items():
-                if column not in existing:
-                    conn.execute(text(f"ALTER TABLE learning_logs ADD COLUMN {column} {definition}"))
-    # Keep recommendations and generated roadmap tasks idempotent at the DB boundary too.
-    with engine.begin() as conn:
-        conn.execute(text("CREATE UNIQUE INDEX IF NOT EXISTS uq_user_source_project_idx ON user_projects(user_id, source_project_id) WHERE source_project_id IS NOT NULL"))
-        conn.execute(text("CREATE UNIQUE INDEX IF NOT EXISTS uq_project_milestone_task_title_idx ON project_tasks(project_id, milestone_id, title)"))
-        conn.execute(text('CREATE UNIQUE INDEX IF NOT EXISTS uq_project_milestone_order_idx ON project_milestones(project_id, "order")'))
-        conn.execute(text("UPDATE user_projects SET status='in_progress' WHERE status='active'"))
-        conn.execute(text("UPDATE user_projects SET status='selected' WHERE status IN ('saved', 'not_started')"))
-        learning_index_sql = conn.execute(text("SELECT sql FROM sqlite_master WHERE type='index' AND name='uq_learning_log_student_resource_idx'")).scalar()
-        if not learning_index_sql or "status != 'session'" not in learning_index_sql:
-            conn.execute(text("DROP INDEX IF EXISTS uq_learning_log_student_resource_idx"))
-            conn.execute(text("CREATE UNIQUE INDEX uq_learning_log_student_resource_idx ON learning_logs(user_id, resource_id) WHERE resource_id IS NOT NULL AND status != 'session'"))
-
-
-# Create DB tables and apply tiny additive migrations for existing SQLite DBs.
-ensure_schema()
-
 app = FastAPI(title="GoalMate Backend")
+
+
+@app.on_event("startup")
+def verify_database_on_startup():
+    # Schema creation is deliberately handled by init_postgres.py, not by
+    # serverless cold starts. This check only confirms connectivity.
+    check_database_connection()
 
 # Enable CORS
 app.add_middleware(
@@ -124,6 +46,10 @@ app.add_middleware(
 # ── Health check ──
 @app.get("/api/health")
 def health_check():
+    try:
+        check_database_connection()
+    except DatabaseConnectionError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
     return {"status": "ok"}
 
 def hash_password(password: str) -> str:
@@ -3352,7 +3278,7 @@ def get_learning_stats(user=Depends(current_user), db: Session = Depends(get_db)
     }
 
 # Mount frontend static files correctly at root
-frontend_dir = Path(__file__).resolve().parent.parent / "frontend"
+frontend_dir = Path(__file__).resolve().parent.parent / "site"
 if frontend_dir.exists():
     app.mount("/", StaticFiles(directory=str(frontend_dir), html=True), name="frontend")
 

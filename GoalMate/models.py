@@ -80,6 +80,8 @@ class StudentRoadmap(Base):
     target_role_id = Column(String, default="")
     target_role_name = Column(String, default="")
     current_semester = Column(Integer, default=1)
+    # Retained for compatibility with existing GoalMate SQLite schemas.
+    active_plan_semester = Column(Integer, default=1, server_default="1")
     branch_id = Column(String, default="")
     version = Column(Integer, default=1)
     is_current = Column(Boolean, default=True)
@@ -111,7 +113,16 @@ class StudentRecommendation(Base):
     priority = Column(Integer, default=3)
     source = Column(String, default="engine")
     status = Column(String, default="pending")
-    roadmap_item_id = Column(Integer, ForeignKey("roadmap_items.id"))
+    # This back-reference completes a cycle with RoadmapItem.recommendation_id.
+    # Add it after both tables exist so SQLAlchemy can sort table creation cleanly.
+    roadmap_item_id = Column(
+        Integer,
+        ForeignKey(
+            "roadmap_items.id",
+            use_alter=True,
+            name="fk_student_recommendations_roadmap_item_id",
+        ),
+    )
     recommended_at = Column(DateTime, default=datetime.utcnow)
     accepted_at = Column(DateTime)
     completed_at = Column(DateTime)

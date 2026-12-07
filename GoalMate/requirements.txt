@@ -5,6 +5,7 @@ PyMuPDF
 python-docx
 pandas
 sqlalchemy
+psycopg[binary]
 passlib
 bcrypt
 pydantic

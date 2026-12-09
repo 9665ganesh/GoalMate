@@ -1,9 +1,10 @@
 import os
 import asyncio
 import tempfile
-import shutil
 import hashlib
 import secrets
+import threading
+import time
 import json
 import re
 import csv
@@ -11,10 +12,11 @@ from functools import lru_cache
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlparse
-from fastapi import FastAPI, File, UploadFile, Form, HTTPException, Depends, Header
+from fastapi import FastAPI, File, UploadFile, Form, HTTPException, Depends, Header, Cookie, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
-from fastapi.responses import FileResponse, Response
+from fastapi.responses import FileResponse
+from sqlalchemy import func
 from sqlalchemy.orm import Session
 from pydantic import BaseModel, Field
 
@@ -27,6 +29,17 @@ if os.name == "nt" and hasattr(asyncio, "WindowsSelectorEventLoopPolicy"):
 
 app = FastAPI(title="GoalMate Backend")
 
+SESSION_COOKIE = "goalmate_session"
+SESSION_DAYS = 14
+MAX_UPLOAD_BYTES = 4 * 1024 * 1024
+PASSWORD_MIN_LENGTH = 12
+PASSWORD_MAX_LENGTH = 128
+PBKDF2_ITERATIONS = 600_000
+LOGIN_RATE_WINDOW_SECONDS = 15 * 60
+LOGIN_RATE_MAX_FAILURES = 5
+_login_failures = {}
+_login_failures_lock = threading.Lock()
+
 
 @app.on_event("startup")
 def verify_database_on_startup():
@@ -34,14 +47,30 @@ def verify_database_on_startup():
     # serverless cold starts. This check only confirms connectivity.
     check_database_connection()
 
-# Enable CORS
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-)
+def _trusted_origins():
+    return {origin.strip().rstrip("/") for origin in os.getenv("GOALMATE_CORS_ORIGINS", "").split(",") if origin.strip()}
+
+
+_configured_origins = _trusted_origins()
+if _configured_origins:
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=sorted(_configured_origins),
+        allow_credentials=True,
+        allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+        allow_headers=["Content-Type", "Authorization"],
+    )
+
+
+@app.middleware("http")
+async def same_origin_cookie_guard(request: Request, call_next):
+    if request.method in {"POST", "PUT", "PATCH", "DELETE"} and request.cookies.get(SESSION_COOKIE):
+        origin = request.headers.get("origin")
+        if origin:
+            request_origin = f"{request.url.scheme}://{request.url.netloc}".rstrip("/")
+            if origin.rstrip("/") != request_origin and origin.rstrip("/") not in _trusted_origins():
+                return Response("{\"detail\":\"Request origin is not allowed\"}", status_code=403, media_type="application/json")
+    return await call_next(request)
 
 # ── Health check ──
 @app.get("/api/health")
@@ -49,18 +78,22 @@ def health_check():
     try:
         check_database_connection()
     except DatabaseConnectionError as exc:
-        raise HTTPException(status_code=503, detail=str(exc)) from exc
+        raise HTTPException(status_code=503, detail="Database is temporarily unavailable") from exc
     return {"status": "ok"}
 
 def hash_password(password: str) -> str:
     salt = secrets.token_hex(16)
-    key = hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), salt.encode("utf-8"), 100000)
-    return f"{salt}${key.hex()}"
+    key = hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), salt.encode("utf-8"), PBKDF2_ITERATIONS)
+    return f"pbkdf2_sha256${PBKDF2_ITERATIONS}${salt}${key.hex()}"
 
 def verify_password(plain_password: str, hashed_password: str) -> bool:
     try:
         if not hashed_password:
             return False
+        if hashed_password.startswith("pbkdf2_sha256$"):
+            _, iterations, salt, key_hex = hashed_password.split("$", 3)
+            key = hashlib.pbkdf2_hmac("sha256", plain_password.encode("utf-8"), salt.encode("utf-8"), int(iterations))
+            return secrets.compare_digest(key.hex(), key_hex)
         if "$" in hashed_password:
             salt, key_hex = hashed_password.split("$", 1)
             key = hashlib.pbkdf2_hmac("sha256", plain_password.encode("utf-8"), salt.encode("utf-8"), 100000)
@@ -95,12 +128,12 @@ CAREER_ALIASES = {
 
 # Pydantic models for Auth
 class SignupRequest(BaseModel):
-    name: str
-    email: str
-    password: str
-    year: str
-    branch: str
-    target: str
+    name: str = Field(min_length=1, max_length=120)
+    email: str = Field(min_length=3, max_length=254)
+    password: str = Field(min_length=PASSWORD_MIN_LENGTH, max_length=PASSWORD_MAX_LENGTH)
+    year: str = Field(min_length=1, max_length=40)
+    branch: str = Field(min_length=1, max_length=120)
+    target: str = Field(min_length=1, max_length=160)
 
 class SkillInput(BaseModel):
     name: str
@@ -110,8 +143,9 @@ class SkillsUpdateRequest(BaseModel):
     skills: list[SkillInput] = []
 
 class LoginRequest(BaseModel):
-    email: str
-    password: str
+    email: str = Field(min_length=3, max_length=254)
+    # Keep room for accounts created before the new signup length rule.
+    password: str = Field(min_length=1, max_length=1024)
 
 class RoadmapItemInput(BaseModel):
     title: str
@@ -243,18 +277,93 @@ class ProjectMilestonePatch(BaseModel):
 class DailyPlanTaskInput(BaseModel):
     plan_date: str = ""
 
+def _token_digest(token: str) -> str:
+    return "sha256$" + hashlib.sha256(token.encode("utf-8")).hexdigest()
+
+
 def make_session(user, db):
     token = secrets.token_urlsafe(32)
-    db.add(models.SessionToken(user_id=user.id, token=token, expires_at=datetime.utcnow() + timedelta(days=14)))
+    expires_at = datetime.now(timezone.utc).replace(tzinfo=None) + timedelta(days=SESSION_DAYS)
+    db.add(models.SessionToken(user_id=user.id, token=_token_digest(token), expires_at=expires_at))
     db.commit()
     return token
 
-def current_user(authorization: str | None = Header(default=None), db: Session = Depends(get_db)):
-    token = (authorization or "").removeprefix("Bearer ").strip()
-    session = db.query(models.SessionToken).filter(models.SessionToken.token == token).first()
-    if not session or session.expires_at < datetime.utcnow():
+
+def set_session_cookie(response: Response, token: str, request: Request):
+    secure = os.getenv("COOKIE_SECURE", "").lower() == "true" or bool(os.getenv("VERCEL")) or request.url.scheme == "https"
+    response.set_cookie(
+        SESSION_COOKIE, token, max_age=SESSION_DAYS * 24 * 60 * 60, httponly=True,
+        secure=secure, samesite="lax", path="/",
+    )
+
+
+def current_user(
+    request: Request,
+    response: Response,
+    authorization: str | None = Header(default=None),
+    cookie_token: str | None = Cookie(default=None, alias=SESSION_COOKIE),
+    db: Session = Depends(get_db),
+):
+    token = (cookie_token or "").strip()
+    if not token and authorization:
+        scheme, _, supplied = authorization.partition(" ")
+        if scheme.lower() == "bearer":
+            token = supplied.strip()
+    if not token:
         raise HTTPException(status_code=401, detail="Sign in to continue")
-    return db.query(models.User).filter(models.User.id == session.user_id).first()
+
+    session = db.query(models.SessionToken).filter(models.SessionToken.token == _token_digest(token)).first()
+    legacy_token = False
+    if not session:
+        session = db.query(models.SessionToken).filter(models.SessionToken.token == token).first()
+        legacy_token = bool(session)
+    now = datetime.now(timezone.utc).replace(tzinfo=None)
+    if not session or session.expires_at.replace(tzinfo=None) < now:
+        raise HTTPException(status_code=401, detail="Sign in to continue")
+    user = db.query(models.User).filter(models.User.id == session.user_id).first()
+    if not user:
+        raise HTTPException(status_code=401, detail="Sign in to continue")
+    if legacy_token:
+        session.token = _token_digest(token)
+        db.commit()
+        set_session_cookie(response, token, request)
+    return user
+
+
+def _normalized_email(email: str) -> str:
+    normalized = email.strip().lower()
+    if not re.fullmatch(r"[^\s@]+@[^\s@]+\.[^\s@]+", normalized):
+        raise HTTPException(status_code=422, detail="Enter a valid email address")
+    return normalized
+
+
+def _login_rate_key(request: Request, email: str) -> str:
+    return f"{request.client.host if request.client else 'unknown'}:{email}"
+
+
+def _check_login_rate_limit(request: Request, email: str):
+    key = _login_rate_key(request, email)
+    now = time.monotonic()
+    with _login_failures_lock:
+        for stale_key, (count, first_seen) in list(_login_failures.items()):
+            if now - first_seen >= LOGIN_RATE_WINDOW_SECONDS:
+                _login_failures.pop(stale_key, None)
+        attempts = _login_failures.get(key)
+        if attempts and attempts[0] >= LOGIN_RATE_MAX_FAILURES:
+            raise HTTPException(status_code=429, detail="Too many login attempts. Try again later.")
+    return key
+
+
+def _record_login_failure(key: str):
+    now = time.monotonic()
+    with _login_failures_lock:
+        count, first_seen = _login_failures.get(key, (0, now))
+        _login_failures[key] = (count + 1, first_seen)
+
+
+def _clear_login_failures(key: str):
+    with _login_failures_lock:
+        _login_failures.pop(key, None)
 
 def notify(db, user_id, title, message, entity_type="", entity_id=""):
     db.add(models.Notification(user_id=user_id, title=title, message=message,
@@ -1714,15 +1823,16 @@ def build_career_journey(user, db, profile=None):
     })
 
 @app.post("/api/signup")
-def signup(req: SignupRequest, db: Session = Depends(get_db)):
-    user = db.query(models.User).filter(models.User.email == req.email).first()
+def signup(req: SignupRequest, request: Request, response: Response, db: Session = Depends(get_db)):
+    email = _normalized_email(req.email)
+    user = db.query(models.User).filter(func.lower(models.User.email) == email).first()
     if user:
         raise HTTPException(status_code=409, detail="This email is already registered. Please log in instead.")
     
     hashed_password = hash_password(req.password)
     new_user = models.User(
         name=req.name,
-        email=req.email,
+        email=email,
         password_hash=hashed_password,
         year=req.year,
         branch=req.branch,
@@ -1731,28 +1841,66 @@ def signup(req: SignupRequest, db: Session = Depends(get_db)):
         learning_hours=0.0
     )
     db.add(new_user)
-    db.commit()
+    try:
+        db.commit()
+    except Exception as exc:
+        db.rollback()
+        # A concurrent duplicate signup may win between the lookup and insert.
+        if db.query(models.User).filter(func.lower(models.User.email) == email).first():
+            raise HTTPException(status_code=409, detail="This email is already registered. Please log in instead.") from exc
+        raise HTTPException(status_code=500, detail="Could not create account") from exc
     db.refresh(new_user)
     
     token = make_session(new_user, db)
-    return {"token": token, "user": {"id": new_user.id, "name": new_user.name, "email": new_user.email, "target": new_user.target_career, "branch": new_user.branch, "year": new_user.year}}
+    set_session_cookie(response, token, request)
+    return {"user": {"id": new_user.id, "name": new_user.name, "email": new_user.email, "target": new_user.target_career, "branch": new_user.branch, "year": new_user.year}}
 
 @app.get("/api/bootstrap")
 def bootstrap():
     return {"careers": all_careers()}
 
 @app.post("/api/login")
-def login(req: LoginRequest, db: Session = Depends(get_db)):
-    user = db.query(models.User).filter(models.User.email == req.email).first()
+def login(req: LoginRequest, request: Request, response: Response, db: Session = Depends(get_db)):
+    email = _normalized_email(req.email)
+    rate_key = _check_login_rate_limit(request, email)
+    user = db.query(models.User).filter(func.lower(models.User.email) == email).first()
     if not user or not verify_password(req.password, user.password_hash):
+        _record_login_failure(rate_key)
         raise HTTPException(status_code=400, detail="Invalid email or password")
-    
+    _clear_login_failures(rate_key)
+    if not user.password_hash.startswith("pbkdf2_sha256$"):
+        user.password_hash = hash_password(req.password)
+        db.commit()
     token = make_session(user, db)
-    return {"token": token, "user": {"id": user.id, "name": user.name, "email": user.email, "target": user.target_career, "branch": user.branch, "year": user.year}}
+    set_session_cookie(response, token, request)
+    return {"user": {"id": user.id, "name": user.name, "email": user.email, "target": user.target_career, "branch": user.branch, "year": user.year}}
+
+
+@app.post("/api/logout")
+def logout(
+    request: Request,
+    response: Response,
+    authorization: str | None = Header(default=None),
+    cookie_token: str | None = Cookie(default=None, alias=SESSION_COOKIE),
+    db: Session = Depends(get_db),
+):
+    token = (cookie_token or "").strip()
+    if not token and authorization:
+        scheme, _, supplied = authorization.partition(" ")
+        if scheme.lower() == "bearer":
+            token = supplied.strip()
+    if token:
+        session = db.query(models.SessionToken).filter(models.SessionToken.token.in_([token, _token_digest(token)])).first()
+        if session:
+            db.delete(session)
+            db.commit()
+    response.delete_cookie(SESSION_COOKIE, path="/", httponly=True, secure=bool(os.getenv("VERCEL")) or request.url.scheme == "https", samesite="lax")
+    return {"status": "ok"}
 
 @app.get("/api/dashboard/{user_id}")
-def get_dashboard(user_id: int, db: Session = Depends(get_db)):
-    user = db.query(models.User).filter(models.User.id == user_id).first()
+def get_dashboard(user_id: int, user=Depends(current_user), db: Session = Depends(get_db)):
+    if user_id != user.id:
+        raise HTTPException(status_code=404, detail="User not found")
     if not user:
         raise HTTPException(status_code=404, detail="User not found")
         
@@ -1776,16 +1924,18 @@ def get_dashboard(user_id: int, db: Session = Depends(get_db)):
     }
 
 @app.get("/api/profile/{user_id}")
-def get_learning_profile(user_id: int, db: Session = Depends(get_db)):
-    user = db.query(models.User).filter(models.User.id == user_id).first()
+def get_learning_profile(user_id: int, user=Depends(current_user), db: Session = Depends(get_db)):
+    if user_id != user.id:
+        raise HTTPException(status_code=404, detail="User not found")
     if not user:
         raise HTTPException(status_code=404, detail="User not found")
 
     return build_learning_profile(user, db)
 
 @app.put("/api/profile/{user_id}/skills")
-def update_profile_skills(user_id: int, req: SkillsUpdateRequest, db: Session = Depends(get_db)):
-    user = db.query(models.User).filter(models.User.id == user_id).first()
+def update_profile_skills(user_id: int, req: SkillsUpdateRequest, user=Depends(current_user), db: Session = Depends(get_db)):
+    if user_id != user.id:
+        raise HTTPException(status_code=404, detail="User not found")
     if not user:
         raise HTTPException(status_code=404, detail="User not found")
 
@@ -1811,8 +1961,9 @@ def update_profile_skills(user_id: int, req: SkillsUpdateRequest, db: Session = 
     return build_learning_profile(user, db)
 
 @app.get("/api/projects/{user_id}")
-def get_projects(user_id: int, db: Session = Depends(get_db)):
-    user = db.query(models.User).filter(models.User.id == user_id).first()
+def get_projects(user_id: int, user=Depends(current_user), db: Session = Depends(get_db)):
+    if user_id != user.id:
+        raise HTTPException(status_code=404, detail="User not found")
     if not user:
         raise HTTPException(status_code=404, detail="User not found")
         
@@ -1829,7 +1980,7 @@ def get_projects(user_id: int, db: Session = Depends(get_db)):
     except:
         recommended_projects = []
         
-    return {"projects": recommended_projects}
+    return sanitize_nan({"projects": recommended_projects})
 
 @app.get("/api/me/project-recommendations")
 def get_my_project_recommendations(user=Depends(current_user), db: Session = Depends(get_db)):
@@ -1957,25 +2108,24 @@ async def analyze_cv(
         if suffix.lower() not in [".pdf", ".doc", ".docx", ".txt"]:
             raise HTTPException(status_code=400, detail="Unsupported file format. Please upload PDF, DOCX or TXT.")
 
-        # Read entire file into memory first (async-safe on Windows)
-        # Using shutil.copyfileobj with sync file.file causes wsarecv stream
-        # abort errors on Windows when the upload isn't fully buffered yet.
-        file_bytes = await file.read()
-        if not file_bytes:
-            raise HTTPException(status_code=400, detail="Uploaded file is empty.")
-
         fd, temp_path = tempfile.mkstemp(suffix=suffix)
-        try:
-            os.write(fd, file_bytes)
-        finally:
-            os.close(fd)
+        total_bytes = 0
+        with os.fdopen(fd, "wb") as target:
+            while chunk := await file.read(64 * 1024):
+                total_bytes += len(chunk)
+                if total_bytes > MAX_UPLOAD_BYTES:
+                    raise HTTPException(status_code=413, detail="File is too large. Maximum upload size is 4 MB.")
+                target.write(chunk)
+
+        if total_bytes == 0:
+            raise HTTPException(status_code=400, detail="Uploaded file is empty.")
 
         result = goalmate_engine.analyze_cv(temp_path, resolve_career_name(target_career))
         return sanitize_nan(result)
     except HTTPException:
         raise
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+    except Exception:
+        raise HTTPException(status_code=500, detail="Could not analyze this file. Please check the file and try again.")
     finally:
         try:
             await file.close()

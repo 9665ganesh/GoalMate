@@ -12,6 +12,7 @@ GOALMATE_DIR = Path(__file__).resolve().parent
 if str(GOALMATE_DIR) not in sys.path:
     sys.path.insert(0, str(GOALMATE_DIR))
 
+import test_database_config  # noqa: E402,F401
 import models  # noqa: E402,F401
 from database import (  # noqa: E402
     Base,

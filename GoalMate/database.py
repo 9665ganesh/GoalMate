@@ -25,12 +25,18 @@ SQLALCHEMY_DATABASE_URL = normalize_database_url(
     _configured_database_url or f"sqlite:///{BASE_DIR / 'goalmate.db'}"
 )
 IS_SQLITE = SQLALCHEMY_DATABASE_URL.startswith("sqlite:")
+if os.getenv("VERCEL") and IS_SQLITE:
+    raise RuntimeError("DATABASE_URL must point to PostgreSQL on Vercel.")
 
-engine = create_engine(
-    SQLALCHEMY_DATABASE_URL,
-    connect_args={"check_same_thread": False} if IS_SQLITE else {},
-    pool_pre_ping=True,
-)
+engine_options = {
+    "connect_args": {"check_same_thread": False} if IS_SQLITE else {},
+    "pool_pre_ping": True,
+}
+if not IS_SQLITE:
+    # Keep warm Vercel instances to one pooled connection and avoid bursty
+    # serverless fan-out exhausting the managed database connection limit.
+    engine_options.update(pool_size=1, max_overflow=0, pool_timeout=10, pool_recycle=300)
+engine = create_engine(SQLALCHEMY_DATABASE_URL, **engine_options)
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
 
 Base = declarative_base()

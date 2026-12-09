@@ -9,14 +9,17 @@ const STORAGE_KEY = "goalmateUser";
 const LEGACY_STORAGE_KEY = "skillpathUser";
 
 function saveUserState() {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    const { password, token, ...safeState } = state;
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(safeState));
     localStorage.removeItem(LEGACY_STORAGE_KEY);
 }
+
+function isAuthenticated() { return Boolean(state.authenticated || state.token); }
+let pendingSignupPassword = "";
 
 let state = {
     name: "",
     email: "",
-    password: "",
     year: "",
     branch: "",
     target: "",
@@ -260,6 +263,11 @@ function startOnboarding() {
         return;
     }
 
+    if (password.length < 12 || password.length > 128) {
+        showToast("Use a password between 12 and 128 characters.");
+        return;
+    }
+
     if (password !== confirmPassword) {
         showToast("Passwords do not match");
         return;
@@ -270,7 +278,7 @@ function startOnboarding() {
 
     state.name = name;
     state.email = email;
-    state.password = password;
+    pendingSignupPassword = password;
 
 
     // Move to academic information
@@ -281,10 +289,17 @@ function startOnboarding() {
 // LOGOUT
 // ===============================
 
-function logoutUser() {
+async function logoutUser() {
+    try { await fetch(API_BASE_URL + "/api/logout", { method: "POST", credentials: "same-origin", headers: authHeaders() }); } catch (_) { /* local sign-out still completes */ }
+    clearLocalSession();
+    showToast("You have been logged out successfully.");
+}
+
+function clearLocalSession() {
     localStorage.removeItem(STORAGE_KEY);
     localStorage.removeItem(LEGACY_STORAGE_KEY);
-    state = { name: "", email: "", password: "", year: "", branch: "", target: "", targetCareer: "", skills: undefined, cvUploaded: false };
+    pendingSignupPassword = "";
+    state = { name: "", email: "", year: "", branch: "", target: "", targetCareer: "", skills: undefined, cvUploaded: false };
     onboarding = { file: null, extractedSkills: [], processing: false };
     profileCache = null;
     app.classList.add("hidden");
@@ -293,7 +308,6 @@ function logoutUser() {
     const sidebar = document.getElementById("sidebar");
     if (sidebar) sidebar.classList.remove("open");
     window.scrollTo({ top: 0, behavior: "instant" });
-    showToast("You have been logged out successfully.");
 }
 
 // ===============================
@@ -694,14 +708,16 @@ async function persistProfileAndOpenDashboard() {
     try {
         const res = await fetch(API_BASE_URL + "/api/signup", {
             method: "POST",
+            credentials: "same-origin",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ ...state, target: state.target })
+            body: JSON.stringify({ ...state, password: pendingSignupPassword, target: state.target })
         });
         if (!res.ok) {
             const err = await res.json().catch(() => ({}));
             throw new Error(err.detail || "Signup failed or email exists");
         }
         adoptAuthPayload(await res.json());
+        pendingSignupPassword = "";
         accountCreated = true;
     } catch (error) {
         if (btn) { btn.disabled = false; btn.textContent = "Confirm Skills"; }
@@ -725,7 +741,7 @@ async function syncSkillsToBackend() {
         name: skill.name || skill.skill_name,
         proficiency: Number(skill.proficiency || 0)
     }));
-    if (state.token) {
+    if (isAuthenticated()) {
         const responseData = await apiMe("/api/me/skills", {
             method: "PUT",
             body: JSON.stringify({ skills: skillsList })
@@ -734,13 +750,7 @@ async function syncSkillsToBackend() {
         return;
     }
     if (!state.id || !/^\d+$/.test(String(state.id))) return;
-    const response = await fetch(API_BASE_URL + "/api/profile/" + state.id + "/skills", {
-        method: "PUT",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ skills: skillsList })
-    });
-    if (!response.ok) throw new Error("Could not save skills to the recommendation profile");
-    profileCache = applySavedSkills(await response.json());
+    throw new Error("Sign in is required before syncing skills.");
 }
 
 
@@ -761,7 +771,7 @@ function openDashboard() {
     if (miniCourse) miniCourse.textContent = `${state.branch || "Engineering"} · ${state.year || ""}`.replace(/ · $/, "");
     if (miniAvatar) miniAvatar.textContent = initials;
     if (topAvatar) topAvatar.textContent = initials;
-    const syncSavedSkills = Array.isArray(state.skills) && state.token
+    const syncSavedSkills = Array.isArray(state.skills) && isAuthenticated()
         ? syncSkillsToBackend().then(() => {
             profileCache = null;
             if (document.querySelector('.nav[data-page="dashboard"]')?.classList.contains("active")) go("dashboard");
@@ -790,6 +800,7 @@ async function loginUser() {
     try {
         const res = await fetch(API_BASE_URL + '/api/login', {
             method: 'POST',
+            credentials: 'same-origin',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ email, password })
         });
@@ -816,30 +827,33 @@ async function loginUser() {
 // AUTO LOGIN
 // ===============================
 
-function checkSavedUser() {
-
-    const savedUser =
-        localStorage.getItem(STORAGE_KEY) || localStorage.getItem(LEGACY_STORAGE_KEY);
-
-
+async function checkSavedUser() {
+    const savedUser = localStorage.getItem(STORAGE_KEY) || localStorage.getItem(LEGACY_STORAGE_KEY);
     if (savedUser) {
-
-        state =
-            JSON.parse(savedUser);
-        saveUserState();
-
+        try { state = JSON.parse(savedUser) || state; }
+        catch (_) { localStorage.removeItem(STORAGE_KEY); localStorage.removeItem(LEGACY_STORAGE_KEY); }
         state.target = state.target || state.targetCareer || "";
         state.targetCareer = state.targetCareer || state.target;
-
-        // A saved profile without an active server session cannot load private roadmap data.
-        if (state.id && state.token) {
-            openDashboard();
-            return;
-        }
-
+    }
+    try {
+        const response = await fetch(API_BASE_URL + "/api/me", {
+            cache: "no-store",
+            credentials: "same-origin",
+            headers: state.token ? { Authorization: `Bearer ${state.token}` } : {}
+        });
+        if (!response.ok) throw new Error("Session expired");
+        adoptAuthPayload(await response.json());
+        state.authenticated = true;
+        delete state.token;
+        delete state.password;
+        saveUserState();
+        openDashboard();
+        return true;
+    } catch (_) {
         localStorage.removeItem(STORAGE_KEY);
         localStorage.removeItem(LEGACY_STORAGE_KEY);
-        state = { name: "", email: "", password: "", year: "", branch: "", target: "", targetCareer: "", skills: undefined, cvUploaded: false };
+        state = { name: "", email: "", year: "", branch: "", target: "", targetCareer: "", skills: undefined, cvUploaded: false };
+        return false;
     }
 }
 
@@ -875,7 +889,8 @@ function adoptAuthPayload(data) {
         targetCareer: user.target ?? data.target ?? state.targetCareer,
         branch: user.branch ?? data.branch ?? state.branch,
         year: user.year ?? data.year ?? state.year,
-        token: data.token ?? state.token
+        authenticated: Boolean(user.id ?? data.id ?? state.id),
+        token: data.token
     };
 }
 
@@ -890,9 +905,15 @@ async function apiMe(path, options = {}) {
     const response = await fetch(API_BASE_URL + path, {
         ...options,
         cache: options.cache || "no-store",
+        credentials: "same-origin",
         headers: { ...authHeaders(!!options.body), ...(options.headers || {}) }
     });
     const data = await response.json().catch(() => ({}));
+    if (response.status === 401) {
+        clearLocalSession();
+        showToast("Your session expired. Please log in again.");
+        throw new Error("Your session expired. Please log in again.");
+    }
     if (!response.ok) throw new Error(data.detail || "Could not update learning workspace");
     return data;
 }
@@ -944,11 +965,7 @@ async function loadProfile(force = false) {
     if (profileCache && !force) return profileCache;
 
     try {
-        const data = state.token ? await apiMe("/api/me/profile") : await (async () => {
-            const res = await fetch(API_BASE_URL + '/api/profile/' + state.id);
-            if (!res.ok) throw new Error("Profile not available");
-            return res.json();
-        })();
+        const data = await apiMe("/api/me/profile");
         profileCache = applySavedSkills(data);
         return profileCache;
     } catch (e) {
@@ -984,7 +1001,7 @@ function firstName() {
 
 async function dashboard() {
     let d = null;
-    try { if (state.token) d = await apiMe('/api/me/dashboard'); }
+    try { if (isAuthenticated()) d = await apiMe('/api/me/dashboard'); }
     catch (error) { console.error('Dashboard fetch error:', error); }
     if (!d) {
         const profile = await loadProfile(true);
@@ -1026,7 +1043,7 @@ async function completeDashboardFocus(id, checked) {
 }
 
 async function roadmap() {
-    if (!state.token) return shell("YOUR CAREER JOURNEY", "Career Roadmap", "Login is required to load your saved journey") + `<div class="card empty-state">Please login again so your progress can sync with the database.</div>`;
+    if (!isAuthenticated()) return shell("YOUR CAREER JOURNEY", "Career Roadmap", "Login is required to load your saved journey") + `<div class="card empty-state">Please login again so your progress can sync with the database.</div>`;
     let data;
     try { data = await apiMe("/api/me/roadmap"); }
     catch (error) { return shell("YOUR CAREER JOURNEY", "Career Roadmap", "Your saved, personalized plan") + `<div class="card empty-state">${esc(error.message)}</div>`; }
@@ -1150,7 +1167,7 @@ async function recalculateRoadmap() {
 async function skillsPage() {
     let profile;
     try {
-        profile = state.token ? applySavedSkills(await apiMe("/api/me/profile")) : await loadProfile(true);
+        profile = isAuthenticated() ? applySavedSkills(await apiMe("/api/me/profile")) : await loadProfile(true);
         profileCache = profile;
     } catch (error) {
         return shell("SKILL INTELLIGENCE", "My Skills", "Track your skills against your target role", "<button class='btn secondary' onclick='refreshSkills()'>↻ Refresh</button>") + `<div class="card empty-state" role="alert">${esc(error.message || "Your skills could not be loaded.")} Please refresh to try again.</div>`;
@@ -1223,7 +1240,7 @@ async function addProfileSkill() {
     try {
         await syncSkillsToBackend();
         saveUserState();
-        if (state.token) {
+        if (isAuthenticated()) {
             try { await apiMe("/api/me/roadmap/recalculate", { method: "POST" }); }
             catch (error) { console.warn("Skill saved, roadmap refresh failed", error); }
             await updateNotificationBadges();
@@ -1248,7 +1265,7 @@ async function setSkillProficiency(skillName, proficiency) {
     try {
         await syncSkillsToBackend();
         saveUserState();
-        if (state.token) {
+        if (isAuthenticated()) {
             try { await apiMe("/api/me/roadmap/recalculate", { method: "POST" }); }
             catch (error) { console.warn("Skill saved, roadmap refresh failed", error); }
             await updateNotificationBadges();
@@ -1291,7 +1308,7 @@ async function projectsPage() {
     plannerSkillCache = [...missingRows(profile).map(skill => skill.skill_name), ...skillRows(profile).map(skill => skill.skill_name)].filter(Boolean);
 
     let recommendations = [], userProjects = [], recommendationError = "", trackingError = "";
-    if (state.token) {
+    if (isAuthenticated()) {
         const results = await Promise.allSettled([
             apiMe("/api/me/project-recommendations"),
             apiMe("/api/me/user-projects"),
@@ -1611,7 +1628,7 @@ async function learning() {
 }
 
 async function progress() {
-    if (state.token) return achievements();
+    if (isAuthenticated()) return achievements();
     return shell("ANALYTICS", "Your Progress", "See how consistently you're moving toward your career goal") + `<div class="grid stats">${stats("◔", "Roadmap Complete", "42%", "↑ 8% this month")}${stats("◷", "Learning Hours", "34.5h", "↑ 6.2h this week")}${stats("✓", "Tasks Completed", "38", "12 this month")}${stats("🔥", "Current Streak", "7 days", "Keep going!")}</div><div class="grid two" style="margin-top:15px"><div class="card">${head("Weekly learning activity", "Hours spent learning")}<div class="chart">${[35, 55, 40, 78, 62, 90, 47].map((v, i) => `<div class="col"><i style="height:${v}%"></i><span>${"MTWTFSS"[i]}</span></div>`).join("")}</div></div><div class="card">${head("Semester progress", "8-semester journey")}${[["Sem 1", 100], ["Sem 2", 100], ["Sem 3", 58], ["Sem 4", 0], ["Sem 5", 0]].map(x => `<div style="margin:13px 0"><div style="display:flex;justify-content:space-between;font-size:8px;margin-bottom:5px">${x[0]}<b>${x[1]}%</b></div>${bar(x[1])}</div>`).join("")}</div></div>`
 }
 
@@ -1684,7 +1701,7 @@ async function handleCVUpload(event) {
             state.skills = Array.from(byName.values());
             state.cvUploaded = true;
             saveUserState();
-            if (state.token || /^\d+$/.test(String(state.id || ""))) {
+            if (isAuthenticated() || /^\d+$/.test(String(state.id || ""))) {
                 try {
                     await syncSkillsToBackend();
                     profileCache = null;
@@ -1708,7 +1725,7 @@ async function handleCVUpload(event) {
 
 let notificationBadgeRequest = null;
 function updateNotificationBadges() {
-    if (!state.token) return;
+    if (!isAuthenticated()) return;
     if (notificationBadgeRequest) return notificationBadgeRequest;
     notificationBadgeRequest = (async () => {
         try {
@@ -1756,7 +1773,7 @@ async function markAllNotificationsRead() {
 }
 
 async function notifications() {
-    if (!state.token) {
+    if (!isAuthenticated()) {
         return shell("UPDATES", "Notifications", "Real-time updates from your roadmap and skill tracking") +
             `<div class="card empty-state">Login is required to view your live notification updates.</div>`;
     }
@@ -1851,7 +1868,7 @@ async function saveProfileEdit() {
     };
     try {
         let updatedProfile = null;
-        if (state.token) {
+        if (isAuthenticated()) {
             updatedProfile = await apiMe("/api/me/profile", { method: "PUT", body: JSON.stringify(payload) });
         }
         state.name = payload.name;
@@ -1861,7 +1878,7 @@ async function saveProfileEdit() {
         state.targetCareer = state.target;
         saveUserState();
         profileCache = null;
-        if (state.token && target !== previousTarget) {
+        if (isAuthenticated() && target !== previousTarget) {
             await updateNotificationBadges();
         }
         closeModal();
@@ -2017,7 +2034,7 @@ async function saveLearningResource(resourceId, forcedStatus = null) {
     const notes = document.getElementById("resourceProgressNotes")?.value || "";
     if (!Number.isInteger(minutes) || minutes < 0 || minutes > 1440) { minutesInput?.focus(); showToast("Enter learning time from 0 to 1440 minutes."); return; }
     if (status === "completed" && minutes < 1 && resource.status !== "completed") { minutesInput?.focus(); showToast("Record at least one minute before completing this resource."); return; }
-    if (!state.token) { showToast("Please log in to save learning progress."); return; }
+    if (!isAuthenticated()) { showToast("Please log in to save learning progress."); return; }
     try {
         await apiMe(`/api/me/learning-hub/resources/${encodeURIComponent(resourceId)}`, { method: "PATCH", body: JSON.stringify({ resource_id: resource.resource_id, skill_name: resource.skill_name, title: resource.title, activity_type: resource.content_type, resource_url: resource.url, duration_minutes: minutes, notes, status }) });
         closeModal();
@@ -2033,7 +2050,7 @@ function startLearning(skill, activityType, title, url, dayPlanId, projectId, ta
 
 async function completeLearning() {
     if (!pendingLearning) return;
-    if (!state.token) { showToast("Please login again to save completion."); return; }
+    if (!isAuthenticated()) { showToast("Please login again to save completion."); return; }
     const minutes = Number(document.getElementById("learningMinutes")?.value || 0);
     const notes = document.getElementById("learningNotes")?.value || "";
     if (!Number.isInteger(minutes) || minutes < 1 || minutes > 1440) { document.getElementById("learningMinutes")?.focus(); showToast("Enter learning time from 1 to 1440 minutes."); return; }
@@ -2170,12 +2187,13 @@ async function markProjectComplete(projectId) {
 
 async function downloadProgressReport() {
     try {
-        if (!state.token) {
+        if (!isAuthenticated()) {
             showToast("Please login to download your progress report.");
             return;
         }
         showToast("Generating PDF report...");
         const response = await fetch(API_BASE_URL + "/api/me/progress-report", {
+            credentials: "same-origin",
             headers: authHeaders()
         });
         if (!response.ok) {
@@ -2269,19 +2287,18 @@ document.addEventListener("keydown", e => { if ((e.ctrlKey || e.metaKey) && e.ke
 // Dummy event listener removed for dynamic CV integration
 
 // Start after the page registry and navigation handlers are ready.
-checkSavedUser();
-if (!state.id || !state.token) {
-    showAuth("login");
-} else {
-    updateNotificationBadges();
-}
+(async () => {
+    const restored = await checkSavedUser();
+    if (!restored) showAuth("login");
+    else updateNotificationBadges();
+})();
 
 // Background notification polling pauses while the tab is hidden.
 setInterval(() => {
-    if (state.token && !document.hidden) {
+    if (isAuthenticated() && !document.hidden) {
         updateNotificationBadges();
     }
 }, 30000);
 document.addEventListener("visibilitychange", () => {
-    if (!document.hidden && state.token) updateNotificationBadges();
+    if (!document.hidden && isAuthenticated()) updateNotificationBadges();
 });

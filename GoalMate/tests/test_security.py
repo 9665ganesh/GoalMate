@@ -386,7 +386,10 @@ class GoalMateSecurityTests(unittest.TestCase):
         spec.loader.exec_module(wrapper)
         with TestClient(wrapper.app) as wrapper_client:
             self.assertEqual(wrapper_client.get("/api/health").status_code, 200)
-            self.assertEqual(wrapper_client.get("/").status_code, 200)
+            root_response = wrapper_client.get("/")
+            self.assertEqual(root_response.status_code, 200)
+            expected_index = (project_root / "site" / "index.html").read_text(encoding="utf-8")
+            self.assertEqual(root_response.text.replace("\r\n", "\n"), expected_index)
 
     def test_cookie_authenticated_write_rejects_untrusted_origin(self):
         self.signup()

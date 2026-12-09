@@ -3,7 +3,8 @@
   "regions": ["sin1"],
   "functions": {
     "app.py": {
-      "maxDuration": 60
+      "maxDuration": 60,
+      "includeFiles": "site/**"
     }
   }
 }

@@ -3429,8 +3429,10 @@ def get_learning_stats(user=Depends(current_user), db: Session = Depends(get_db)
 
 # Mount frontend static files correctly at root
 frontend_dir = Path(__file__).resolve().parent.parent / "site"
-if frontend_dir.exists():
+if frontend_dir.is_dir():
     app.mount("/", StaticFiles(directory=str(frontend_dir), html=True), name="frontend")
+elif os.getenv("VERCEL"):
+    raise RuntimeError(f"Required frontend directory is missing from the Vercel deployment: {frontend_dir}")
 
 if __name__ == "__main__":
     import uvicorn

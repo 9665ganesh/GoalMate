@@ -1,5 +1,56 @@
-GoalMate/venv/
-GoalMate/__pycache__/
-GoalMate/engine/__pycache__/
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+
+# Python environments and bytecode
+venv/
+.venv/
+venv*/
+.venv*/
+env/
+ENV/
+**/venv/
+**/.venv/
+**/venv*/
+**/.venv*/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Local databases and transient files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.tmp
+*.temp
+*.log
+*.bak
+~$*
+
+# Test, build, editor, and operating-system artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Existing local app environment
 GoalMate/goalmate.db
-*.pyc

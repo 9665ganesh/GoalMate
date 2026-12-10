@@ -2,8 +2,10 @@
 
 import hashlib
 import importlib.util
+import json
 import re
 import sys
+import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -390,6 +392,61 @@ class GoalMateSecurityTests(unittest.TestCase):
             self.assertEqual(root_response.status_code, 200)
             expected_index = (project_root / "site" / "index.html").read_text(encoding="utf-8")
             self.assertEqual(root_response.text.replace("\r\n", "\n"), expected_index)
+
+    def test_frontend_resolution_prefers_vercel_project_root(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            project_root = Path(temp_dir)
+            project_site = project_root / "site"
+            project_site.mkdir()
+            local_site = project_root / "GoalMate" / "site"
+            local_site.mkdir(parents=True)
+
+            resolved = goalmate_app.resolve_frontend_dir(
+                cwd=project_root,
+                module_file=project_root / "GoalMate" / "app.py",
+                vercel=True,
+            )
+
+            self.assertEqual(resolved, project_site)
+
+    def test_frontend_resolution_uses_module_relative_local_fallback(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            project_root = Path(temp_dir)
+            local_site = project_root / "site"
+            local_site.mkdir()
+            module_file = project_root / "GoalMate" / "app.py"
+
+            resolved = goalmate_app.resolve_frontend_dir(
+                cwd=project_root / "GoalMate",
+                module_file=module_file,
+                vercel=False,
+            )
+
+            self.assertEqual(resolved, local_site)
+
+    def test_missing_frontend_raises_clear_vercel_startup_error(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            project_root = Path(temp_dir)
+            module_file = project_root / "GoalMate" / "app.py"
+
+            message = "Required frontend directory is missing from the Vercel deployment"
+            with self.assertRaisesRegex(RuntimeError, message) as error:
+                goalmate_app.resolve_frontend_dir(
+                    cwd=project_root,
+                    module_file=module_file,
+                    vercel=True,
+                )
+
+            self.assertIn(str(project_root / "site"), str(error.exception))
+
+    def test_vercel_function_config_matches_entrypoint_and_frontend(self):
+        project_root = Path(__file__).resolve().parents[2]
+        config = json.loads((project_root / "vercel.json").read_text(encoding="utf-8"))
+
+        self.assertIn("app.py", config["functions"])
+        self.assertEqual(config["functions"]["app.py"]["includeFiles"], "site/**")
+        self.assertTrue((project_root / "app.py").is_file())
+        self.assertTrue((project_root / "site").is_dir())
 
     def test_cookie_authenticated_write_rejects_untrusted_origin(self):
         self.signup()

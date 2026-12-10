@@ -3427,30 +3427,7 @@ def get_learning_stats(user=Depends(current_user), db: Session = Depends(get_db)
         "achievements": achievements,
     }
 
-# Vercel runs the Python function with the project root as its working directory.
-# In local development the module lives under GoalMate/, so retain that layout as
-# a fallback when the project root does not contain the frontend.
-def resolve_frontend_dir(cwd=None, module_file=None, vercel=None):
-    cwd = Path.cwd() if cwd is None else Path(cwd)
-    module_file = Path(__file__).resolve() if module_file is None else Path(module_file)
-    candidates = (cwd / "site", module_file.resolve().parent.parent / "site")
-    for candidate in candidates:
-        if candidate.is_dir():
-            return candidate
-
-    is_vercel = bool(os.getenv("VERCEL")) if vercel is None else vercel
-    if is_vercel:
-        checked = ", ".join(str(path) for path in candidates)
-        raise RuntimeError(
-            "Required frontend directory is missing from the Vercel deployment; "
-            f"checked: {checked}"
-        )
-    return candidates[0]
-
-
-frontend_dir = resolve_frontend_dir()
-if frontend_dir.is_dir():
-    app.mount("/", StaticFiles(directory=str(frontend_dir), html=True), name="frontend")
+app.mount("/", StaticFiles(directory="site", html=True), name="frontend")
 
 if __name__ == "__main__":
     import uvicorn
